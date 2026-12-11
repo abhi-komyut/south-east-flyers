@@ -79,7 +79,11 @@ export default function Home() {
 
       <PageHero
         h1="South East Flyers: local flyer distribution for Melbourne's south-east and east"
-        lead="South East Flyers is a local flyer distribution service for businesses in Melbourne's south-east and eastern suburbs, from Port Melbourne to Box Hill. We deliver your flyers exclusively, never bundled with other advertisers, and every run is GPS-tracked, with a map of the streets covered. You supply the printed flyers; we do not print. Local flyer delivery starts at $180 per 1,000 flyers. Call 0402 824 070 or request a free quote."
+        lead={
+          <>
+            South East Flyers is a local flyer distribution service for businesses in Melbourne&apos;s south-east and eastern suburbs, from Port Melbourne to Box Hill. We deliver your flyers exclusively, never bundled with other advertisers, and every run is GPS-tracked, with a map of the streets covered. You supply the printed flyers; we do not print. Local flyer delivery starts at $180 per 1,000 flyers. Call 0402 824 070 or request a free quote. We handle flyer distribution Melbourne, Melbourne flyer distribution, flyer delivery Melbourne and leaflet distribution Melbourne across the south-east and east. For <Link href="/services/letterbox-distribution" className="text-white underline underline-offset-2 hover:text-white/70">letterbox drops Melbourne</Link>, start here.
+          </>
+        }
         image={{ src: "/images/redesign/walker-foot.jpg", alt: "A South East Flyers walker posting a flyer into a letterbox on a sunny Melbourne street" }}
       />
 

@@ -210,7 +210,12 @@ export default function SouthEastMelbourne() {
             Every drop is exclusive, with no other advertisers&rsquo; flyers in the run, across all eight councils. Get
             a price on the <TextLink href="/letterbox-drop-cost">letterbox drop cost</TextLink> page, read the{" "}
             <TextLink href="/industries/local-businesses">local business</TextLink> guide, or see our wider{" "}
-            <TextLink href="/melbourne/flyer-distribution-melbourne">Melbourne service area</TextLink>.
+            <TextLink href="/melbourne/flyer-distribution-melbourne">Melbourne service area</TextLink>. For{" "}
+            <TextLink href="/">flyer distribution Melbourne</TextLink>, start on the homepage. For{" "}
+            <TextLink href="/services/letterbox-distribution">letterbox drops Melbourne</TextLink>, start on the
+            letterbox distribution page. For <TextLink href="/letterbox-drop-cost">letterbox drop</TextLink> and{" "}
+            <TextLink href="/letterbox-drop-cost">letter box drop</TextLink> pricing, start on the letterbox drop cost
+            page.
           </p>
         </Callout>
       </div>

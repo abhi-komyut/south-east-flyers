@@ -103,7 +103,7 @@ export default function LetterboxDistribution() {
       <PageHero
         crumbs={[{ name: "Home", href: "/" }, { name: "Letterbox distribution" }]}
         h1="Letterbox drops in Melbourne's south-east and east"
-        lead="A letterbox drop puts your flyer in residential letterboxes on its own, not in a shared bundle with other advertisers. South East Flyers plans letterbox drops across Melbourne's south-east and east, tracks every run by GPS, and sends you a map of the streets covered. You supply the printed flyers; we do not print. Letterbox distribution, including letterbox flyer distribution, starts at $180 per 1,000 flyers."
+        lead="A letterbox drop puts your flyer in residential letterboxes on its own, not in a shared bundle with other advertisers. South East Flyers plans letterbox drops across Melbourne's south-east and east, tracks every run by GPS, and sends you a map of the streets covered. You supply the printed flyers; we do not print. Letterbox distribution, including letterbox flyer distribution, starts at $180 per 1,000 flyers. This is the page for letterbox drops Melbourne, letterbox drop Melbourne and letterbox distribution Melbourne: exclusive, GPS-tracked drops you plan by suburb."
         image={{ src: "/images/redesign/walker-street.jpg", alt: "A walker checking flyers beside a brick letterbox on a leafy street" }}
       />
 
@@ -180,7 +180,10 @@ export default function LetterboxDistribution() {
             <TextLink href="/services/flyer-distribution">flyer distribution</TextLink>,{" "}
             <TextLink href="/services/pamphlet-delivery">pamphlet delivery</TextLink> and{" "}
             <TextLink href="/services/targeted-flyer-distribution">targeted distribution</TextLink>. Get a price on the{" "}
-            <TextLink href="/letterbox-drop-cost">letterbox drop cost</TextLink> page.
+            <TextLink href="/letterbox-drop-cost">letterbox drop cost</TextLink> page. For{" "}
+            <TextLink href="/">flyer distribution Melbourne</TextLink>, start on the homepage. For{" "}
+            <TextLink href="/letterbox-drop-cost">letterbox drop</TextLink> and{" "}
+            <TextLink href="/letterbox-drop-cost">letter box drop</TextLink> pricing, start on the letterbox drop cost page.
           </p>
         </Callout>
       </div>

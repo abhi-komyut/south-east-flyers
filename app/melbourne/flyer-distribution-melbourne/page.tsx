@@ -17,8 +17,8 @@ import {
 const PAGE_PATH = "/melbourne/flyer-distribution-melbourne";
 
 export const metadata: Metadata = buildMeta({
-    title: "Flyer Distribution Melbourne",
-    description: "Flyer distribution Melbourne: exclusive, GPS-tracked letterbox drops across our service suburbs, from 1,000 flyers. Free quote today.",
+    title: "Melbourne Suburbs We Cover",
+    description: "56 suburbs across Melbourne's south-east and east for exclusive, GPS-tracked letterbox drops, grouped by area. Choose your suburb or request a quote.",
     path: PAGE_PATH,
 });
 
@@ -202,7 +202,7 @@ const industries: { title: string; body: string; href: string }[] = [
 
 const faqs = [
   {
-    question: "How much does flyer distribution cost in Melbourne?",
+    question: "How much does a letterbox drop cost in these suburbs?",
     answer:
       "Cost depends on your flyer quantity and the suburbs you want to cover, delivered exclusively and GPS-tracked. See our letterbox drop cost page for a quote.",
   },
@@ -212,7 +212,7 @@ const faqs = [
       "As a rough guide, one flyer covers one letterbox, so a few thousand flyers covers a decent pocket of a suburb rather than the whole thing. If you tell us the suburb and your goal, we'll help you work out a sensible quantity, so you don't have to guess.",
   },
   {
-    question: "Is there a flyer distribution service near me in the south-east?",
+    question: "Do you cover my suburb in the south-east?",
     answer:
       "Likely, yes. We service the bayside and inner south (St Kilda, Brighton, South Yarra, Caulfield, Malvern), the Monash and eastern suburbs (Glen Waverley, Box Hill, Blackburn), Boroondara and Manningham (Balwyn, Doncaster) and more. The full confirmed list is in the coverage section above.",
   },
@@ -227,7 +227,7 @@ const faqs = [
       "Every distribution run is GPS-tracked in real time using the Strava app. After the campaign you receive a report showing the streets covered and a map of the route, so you can see where your flyers went rather than taking it on trust.",
   },
   {
-    question: "How long does a Melbourne flyer campaign take?",
+    question: "How long does a suburb drop take?",
     answer:
       "We offer a 48-hour turnaround for urgent campaigns. For standard campaigns we usually begin distribution within 3 to 5 business days of receiving your flyers, then complete the run to the schedule we agree.",
   },
@@ -251,9 +251,9 @@ export default function FlyerDistributionMelbourne() {
       <JsonLd data={serviceLd} />
 
       <PageHero
-        crumbs={[{ name: "Home", href: "/" }, { name: "Flyer Distribution Melbourne" }]}
-        h1="Flyer Distribution Melbourne"
-        lead="Get your flyers into letterboxes across Melbourne's south-east and east with GPS-tracked flyer distribution."
+        crumbs={[{ name: "Home", href: "/" }, { name: "Melbourne suburbs we cover" }]}
+        h1="Melbourne suburbs we cover"
+        lead="See the 56 suburbs we cover for exclusive, GPS-tracked letterbox drops across Melbourne's south-east and east. Pick a suburb to start, or request a quote for a wider run."
         image={{ src: "/images/redesign/walker-ebike.jpg", alt: "A South East Flyers e-bike rider delivering flyers on a Melbourne street" }}
       />
 
@@ -266,33 +266,32 @@ export default function FlyerDistributionMelbourne() {
         ]}
       />
 
-      <Section title="Flyer distribution across Melbourne" first>
+      <Section title="Suburbs we cover across Melbourne" first>
         <p>
-          South East Flyers is a flyer distribution service Melbourne businesses use for solo delivery, not a bundle.
-          We&rsquo;re a flyer distribution company Melbourne clients choose for exclusive, GPS-tracked drops. Give us
-          your printed flyers and we deliver them letterbox by letterbox, from the bayside around St Kilda and Brighton
-          to the Monash and eastern suburbs like Glen Waverley, Box Hill and Doncaster.
+          South East Flyers covers 56 suburbs across Melbourne&rsquo;s south-east and east with exclusive, GPS-tracked
+          letterbox drops. Give us your printed flyers and we deliver them letterbox by letterbox, from the bayside
+          around St Kilda and Brighton to the Monash and eastern suburbs like Glen Waverley, Box Hill and Doncaster.
         </p>
         <p>
           Every flyer goes in on its own, never bundled. We skip every letterbox marked &lsquo;No Junk Mail&rsquo;.
-          Each run is tracked in Strava, so you get a clear report once the campaign is done. That&rsquo;s leaflet
-          distribution Melbourne businesses can rely on, from a small test run up to a metro-wide push.
+          Each run is tracked in Strava, so you get a clear report once the campaign is done, from a small test run up
+          to a wider push across the suburbs we cover.
         </p>
         <p>
-          Looking for flyer delivery in Melbourne, not just a generic run? We plan the suburbs, walk the streets, and
+          Looking for a suburb-by-suburb drop, not a generic city-wide run? We plan the suburbs, walk the streets, and
           send you a GPS map of the letterboxes covered. You supply the flyers; we do not print.
         </p>
       </Section>
 
-      <Section title="Flyer delivery Melbourne businesses can track">
+      <Section title="GPS-tracked drops across the suburbs we cover">
         <p>
-          Flyer delivery in Melbourne works best when you can see where the run went. Every South East Flyers drop is
-          exclusive, never bundled with other advertisers, and recorded so you get a street-by-street report. If you
-          only need a few Bayside or eastern suburbs, we will target those streets rather than the whole city.
+          A suburb drop works best when you can see where the run went. Every South East Flyers drop is exclusive,
+          never bundled with other advertisers, and recorded so you get a street-by-street report. If you only need a
+          few Bayside or eastern suburbs, we will target those streets rather than the whole city.
         </p>
       </Section>
 
-      <Section title="Why Melbourne businesses use flyer distribution">
+      <Section title="Why Melbourne businesses book a suburb-by-suburb drop">
         <Bullets
           items={whyUseIt.map((item) => (
             <>
@@ -342,7 +341,7 @@ export default function FlyerDistributionMelbourne() {
         </div>
       </Section>
 
-      <Section title="Who uses flyer distribution in Melbourne">
+      <Section title="Who books drops in these suburbs">
         <Bullets
           items={industries.map((i) => (
             <>
@@ -353,13 +352,15 @@ export default function FlyerDistributionMelbourne() {
       </Section>
 
       <div className="max-w-[1144px] mx-auto px-[clamp(20px,4vw,48px)] pt-14">
-        <Callout title="Flyer distribution across Melbourne">
+        <Callout title="Plan a drop in the suburbs we cover">
           <p className="m-0">
             Every drop is exclusive, with no other advertisers&rsquo; flyers in the run. Get a price on the{" "}
             <TextLink href="/letterbox-drop-cost">letterbox drop cost</TextLink> page, see our{" "}
             <TextLink href="/services/pamphlet-delivery">pamphlet delivery</TextLink> page, browse the{" "}
             <TextLink href="/melbourne/flyer-distribution-south-east-melbourne">south-east Melbourne</TextLink> suburbs,
-            or see the <TextLink href="/industries">industries we work with</TextLink>.
+            or see the <TextLink href="/industries">industries we work with</TextLink>. For{" "}
+            <TextLink href="/">flyer distribution Melbourne</TextLink>, start on the homepage. For{" "}
+            <TextLink href="/services/letterbox-distribution">letterbox drops Melbourne</TextLink>, start here.
           </p>
         </Callout>
       </div>
@@ -367,14 +368,14 @@ export default function FlyerDistributionMelbourne() {
       <HowItWorks />
 
       <QuickQuoteForm
-        heading="Planning a Melbourne flyer campaign?"
+        heading="Planning a drop in your suburb?"
         lead="Tell us the suburbs you want to reach and how many flyers you have. We'll put together a free, no-obligation quote."
       />
 
       <FAQSection
         items={faqs}
-        title="Melbourne Flyer Distribution FAQs"
-        subtitle="Common questions about distributing flyers across Melbourne."
+        title="Melbourne suburbs FAQs"
+        subtitle="Common questions about letterbox drops in the suburbs we cover."
       />
     </>
   );
