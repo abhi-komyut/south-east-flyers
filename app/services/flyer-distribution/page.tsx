@@ -117,6 +117,12 @@ export default function FlyerDistribution() {
         <p>
           This is also the page for leaflet distribution and for flyer delivery if you already have the print ready.
         </p>
+        <p>
+          For <TextLink href="/">flyer distribution Melbourne</TextLink>,{" "}
+          <TextLink href="/">Melbourne flyer distribution</TextLink>,{" "}
+          <TextLink href="/">flyer delivery Melbourne</TextLink> and{" "}
+          <TextLink href="/">leaflet distribution Melbourne</TextLink>, start on the homepage.
+        </p>
       </Section>
 
       <HowItWorks
@@ -167,7 +173,7 @@ export default function FlyerDistribution() {
             We&rsquo;ll map a practical area.
           </p>
           <p className="m-0">
-            See <TextLink href="/services/letterbox-distribution">letterbox drop</TextLink> and{" "}
+            See <TextLink href="/services/letterbox-distribution">letterbox drops Melbourne</TextLink> and{" "}
             <TextLink href="/services/pamphlet-delivery">pamphlet delivery</TextLink>, get a price on the{" "}
             <TextLink href="/letterbox-drop-cost">letterbox drop cost</TextLink> page, or browse the{" "}
             <TextLink href="/melbourne/flyer-distribution-melbourne">Melbourne service area</TextLink>.

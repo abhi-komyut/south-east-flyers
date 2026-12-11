@@ -16,7 +16,18 @@ export async function generateMetadata(): Promise<Metadata> {
     robots: { index: false, follow: true },
     openGraph: {
       title: TITLE,
+      description: DESCRIPTION,
       url: `${SITE_URL}${pathname}`,
+      siteName: "South East Flyers & Marketing Solutions",
+      locale: "en_AU",
+      type: "website",
+      images: [{ url: `${SITE_URL}/og-logo.jpg`, width: 1200, height: 630, alt: "South East Flyers & Marketing Solutions" }],
+    },
+    twitter: {
+      card: "summary_large_image",
+      title: TITLE,
+      description: DESCRIPTION,
+      images: [`${SITE_URL}/og-logo.jpg`],
     },
   };
 }

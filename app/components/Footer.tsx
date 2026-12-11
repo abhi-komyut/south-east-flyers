@@ -54,7 +54,12 @@ export default function Footer() {
           </nav>
         </div>
 
-        <div className="flex flex-wrap justify-between gap-4 pt-[26px] border-t border-line text-[13px] text-muted">
+        <div className="flex flex-wrap gap-x-6 gap-y-2 pt-[26px] border-t border-line text-[13px] text-muted">
+          <Link href="/" className="text-body no-underline">Flyer distribution Melbourne</Link>
+          <Link href="/services/letterbox-distribution" className="text-body no-underline">Letterbox drops Melbourne</Link>
+        </div>
+
+        <div className="flex flex-wrap justify-between gap-4 text-[13px] text-muted">
           <p className="m-0">&copy; {new Date().getFullYear()} South East Flyers and Marketing Solutions</p>
           <div className="flex gap-[22px]">
             <a href="https://www.facebook.com/southeastflyers" target="_blank" rel="noopener noreferrer" className="text-body no-underline">Facebook</a>

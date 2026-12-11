@@ -35,6 +35,12 @@ const jsonLd = {
   telephone: "+61402824070",
   image: "https://www.southeastflyers.com.au/og-logo.jpg",
   logo: "https://www.southeastflyers.com.au/logo.png",
+  sameAs: [
+    "https://www.facebook.com/southeastflyers",
+    "https://www.instagram.com/southeastflyers",
+    "https://www.linkedin.com/company/southeastflyers",
+    "https://share.google/NDbYcJL09e4EJj05G",
+  ],
   openingHoursSpecification: {
     "@type": "OpeningHoursSpecification",
     dayOfWeek: ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
@@ -79,7 +85,11 @@ export default function Home() {
 
       <PageHero
         h1="South East Flyers: local flyer distribution for Melbourne's south-east and east"
-        lead="South East Flyers is a local flyer distribution service for businesses in Melbourne's south-east and eastern suburbs, from Port Melbourne to Box Hill. We deliver your flyers exclusively, never bundled with other advertisers, and every run is GPS-tracked, with a map of the streets covered. You supply the printed flyers; we do not print. Local flyer delivery starts at $180 per 1,000 flyers. Call 0402 824 070 or request a free quote."
+        lead={
+          <>
+            South East Flyers is a local flyer distribution service for businesses in Melbourne&apos;s south-east and eastern suburbs, from Port Melbourne to Box Hill. We deliver your flyers exclusively, never bundled with other advertisers, and every run is GPS-tracked, with a map of the streets covered. You supply the printed flyers; we do not print. Local flyer delivery starts at $180 per 1,000 flyers. Call 0402 824 070 or request a free quote. We handle flyer distribution Melbourne, Melbourne flyer distribution, flyer delivery Melbourne and leaflet distribution Melbourne across the south-east and east. For <Link href="/services/letterbox-distribution" className="text-white underline underline-offset-2 hover:text-white/70">letterbox drops Melbourne</Link>, start here.
+          </>
+        }
         image={{ src: "/images/redesign/walker-foot.jpg", alt: "A South East Flyers walker posting a flyer into a letterbox on a sunny Melbourne street" }}
       />
 
@@ -329,7 +339,7 @@ export default function Home() {
       <div className="pt-14">
         <Section title="Local flyer delivery, planned around your suburbs" first>
           <p>
-            If you need local flyer delivery rather than a city-wide run, tell us the suburbs or streets that matter. We plan the walk, deliver to those letterboxes only, and send you the GPS report afterwards. For suburbs we already cover in detail, start with the <TextLink href="/melbourne/flyer-distribution-melbourne">Melbourne page</TextLink>, or jump to <TextLink href="/melbourne/flyer-distribution-brighton">Brighton</TextLink>, <TextLink href="/melbourne/flyer-distribution-kew">Kew</TextLink>, <TextLink href="/melbourne/flyer-distribution-glen-waverley">Glen Waverley</TextLink> or <TextLink href="/melbourne/flyer-distribution-box-hill">Box Hill</TextLink>.
+            If you need local flyer delivery rather than a city-wide run, tell us the suburbs or streets that matter. We plan the walk, deliver to those letterboxes only, and send you the GPS report afterwards. For suburbs we already cover in detail, start with the <TextLink href="/melbourne/flyer-distribution-melbourne">Melbourne page</TextLink>, or jump to <TextLink href="/melbourne/flyer-distribution-brighton">Brighton</TextLink>, <TextLink href="/melbourne/flyer-distribution-kew">Kew</TextLink>, <TextLink href="/melbourne/flyer-distribution-glen-waverley">Glen Waverley</TextLink> or <TextLink href="/melbourne/flyer-distribution-box-hill">Box Hill</TextLink>. Have pamphlets or brochures instead of a single-sheet flyer? See <TextLink href="/services/pamphlet-delivery">pamphlet delivery</TextLink>.
           </p>
         </Section>
       </div>

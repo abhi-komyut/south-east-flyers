@@ -71,7 +71,7 @@ export default function LetterboxDropCost() {
       <PageHero
         crumbs={[{ name: "Home", href: "/" }, { name: "Letterbox drop cost" }]}
         h1="How much does a letterbox drop cost in Melbourne?"
-        lead="Flyer distribution starts at $180 per 1,000 flyers. The total depends on your quantity and the suburbs you want to cover, and every drop is delivered exclusively, never bundled, with a GPS map of every street. Tell us your numbers for a free, no-obligation quote."
+        lead="Flyer distribution starts at $180 per 1,000 flyers. The total depends on your quantity and the suburbs you want to cover, and every drop is delivered exclusively, never bundled, with a GPS map of every street. Tell us your numbers for a free, no-obligation quote. This page covers letterbox drop and letter box drop pricing for Melbourne, starting at $180 per 1,000 flyers."
         rightSlot={<PricingCalculator />}
       />
 
@@ -188,11 +188,12 @@ export default function LetterboxDropCost() {
       <div className="max-w-[1144px] mx-auto px-[clamp(20px,4vw,48px)] pt-14">
         <Callout title="What your quote covers">
           <p className="m-0">
-            Every drop is exclusive, with no other advertisers&rsquo; flyers in the run. See how a{" "}
-            <TextLink href="/services/letterbox-distribution">letterbox drop</TextLink> works, send your quantity and
-            suburbs for a price, see where we deliver on the{" "}
+            Every drop is exclusive, with no other advertisers&rsquo; flyers in the run. See how{" "}
+            <TextLink href="/services/letterbox-distribution">letterbox drops Melbourne</TextLink> work, send your
+            quantity and suburbs for a price, see where we deliver on the{" "}
             <TextLink href="/melbourne/flyer-distribution-melbourne">Melbourne service area</TextLink>, or start with a
-            single suburb like <TextLink href="/melbourne/flyer-distribution-brighton">Brighton</TextLink>.
+            single suburb like <TextLink href="/melbourne/flyer-distribution-brighton">Brighton</TextLink>. For{" "}
+            <TextLink href="/">flyer distribution Melbourne</TextLink>, start on the homepage.
           </p>
         </Callout>
       </div>

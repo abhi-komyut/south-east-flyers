@@ -88,8 +88,8 @@ export default function PamphletDelivery() {
 
       <Section title="When a flyer isn't enough" first>
         <p>
-          Pamphlet delivery, sometimes called pamphlet distribution, is how we get your pamphlets and brochures into
-          letterboxes on their own, not in a shared bundle. Some messages need more than one page. An open day needs a
+          Pamphlet delivery &mdash; sometimes called pamphlet distribution &mdash; is how we get your pamphlets and
+          brochures into letterboxes on their own, not in a shared bundle. Some messages need more than one page. An open day needs a
           map and a timetable; a new childcare centre needs its hours, rooms and fees; a services business needs to
           explain what it does. A folded pamphlet gives that room, and pamphlet distribution puts the whole story in the
           letterbox.
