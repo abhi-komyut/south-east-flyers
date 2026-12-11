@@ -91,9 +91,8 @@ const organizationLd = {
     "Exclusive, GPS-tracked flyer distribution and letterbox drops across Melbourne's south-east and eastern suburbs. Never bundled.",
   telephone: "+61402824070",
   sameAs: [
-    "https://www.facebook.com/southeastflyers",
-    "https://www.instagram.com/southeastflyers",
-    "https://www.linkedin.com/company/southeastflyers",
+    "https://www.linkedin.com/company/south-east-flyers-and-marketing-solutions",
+    "https://www.google.com/maps?cid=8544824952808222739",
   ],
   areaServed: [{ "@type": "City", name: "Melbourne", addressCountry: "AU" }],
   contactPoint: {
