@@ -35,6 +35,12 @@ const jsonLd = {
   telephone: "+61402824070",
   image: "https://www.southeastflyers.com.au/og-logo.jpg",
   logo: "https://www.southeastflyers.com.au/logo.png",
+  sameAs: [
+    "https://www.facebook.com/southeastflyers",
+    "https://www.instagram.com/southeastflyers",
+    "https://www.linkedin.com/company/southeastflyers",
+    "https://share.google/NDbYcJL09e4EJj05G",
+  ],
   openingHoursSpecification: {
     "@type": "OpeningHoursSpecification",
     dayOfWeek: ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
@@ -333,7 +339,7 @@ export default function Home() {
       <div className="pt-14">
         <Section title="Local flyer delivery, planned around your suburbs" first>
           <p>
-            If you need local flyer delivery rather than a city-wide run, tell us the suburbs or streets that matter. We plan the walk, deliver to those letterboxes only, and send you the GPS report afterwards. For suburbs we already cover in detail, start with the <TextLink href="/melbourne/flyer-distribution-melbourne">Melbourne page</TextLink>, or jump to <TextLink href="/melbourne/flyer-distribution-brighton">Brighton</TextLink>, <TextLink href="/melbourne/flyer-distribution-kew">Kew</TextLink>, <TextLink href="/melbourne/flyer-distribution-glen-waverley">Glen Waverley</TextLink> or <TextLink href="/melbourne/flyer-distribution-box-hill">Box Hill</TextLink>.
+            If you need local flyer delivery rather than a city-wide run, tell us the suburbs or streets that matter. We plan the walk, deliver to those letterboxes only, and send you the GPS report afterwards. For suburbs we already cover in detail, start with the <TextLink href="/melbourne/flyer-distribution-melbourne">Melbourne page</TextLink>, or jump to <TextLink href="/melbourne/flyer-distribution-brighton">Brighton</TextLink>, <TextLink href="/melbourne/flyer-distribution-kew">Kew</TextLink>, <TextLink href="/melbourne/flyer-distribution-glen-waverley">Glen Waverley</TextLink> or <TextLink href="/melbourne/flyer-distribution-box-hill">Box Hill</TextLink>. Have pamphlets or brochures instead of a single-sheet flyer? See <TextLink href="/services/pamphlet-delivery">pamphlet delivery</TextLink>.
           </p>
         </Section>
       </div>

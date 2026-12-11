@@ -161,7 +161,7 @@ const services: { title: string; body: string; href: string }[] = [
     href: "/services/flyer-distribution",
   },
   {
-    title: "Letterbox Distribution",
+    title: "Letterbox drop",
     body: "Suburb-by-suburb letterbox drops planned around the areas and household types you want to reach.",
     href: "/services/letterbox-distribution",
   },
