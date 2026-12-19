@@ -35,11 +35,11 @@ const jsonLd = {
   telephone: "+61402824070",
   image: "https://www.southeastflyers.com.au/og-logo.jpg",
   logo: "https://www.southeastflyers.com.au/logo.png",
+  hasMap: "https://www.google.com/maps?cid=8544824952808222739",
+  parentOrganization: { "@id": "https://www.southeastflyers.com.au/#organization" },
   sameAs: [
-    "https://www.facebook.com/southeastflyers",
-    "https://www.instagram.com/southeastflyers",
-    "https://www.linkedin.com/company/southeastflyers",
-    "https://share.google/NDbYcJL09e4EJj05G",
+    "https://www.linkedin.com/company/south-east-flyers-and-marketing-solutions",
+    "https://www.google.com/maps?cid=8544824952808222739",
   ],
   openingHoursSpecification: {
     "@type": "OpeningHoursSpecification",
@@ -67,6 +67,27 @@ const jsonLd = {
     "Real estate flyer distribution",
   ],
 };
+
+const GOOGLE_BUSINESS_PROFILE_URL = "https://www.google.com/maps?cid=8544824952808222739";
+
+// Copied word for word from our Google Business Profile reviews -- do not edit the quote text.
+const clientReviews: { quote: string; name: string }[] = [
+  {
+    quote:
+      "We used South East Flyers & Marketing Solutions to distribute approximately 20,000 flyers for our window cleaning business across Kew, Toorak and Malvern. The results were fantastic. We received numerous quote requests following the letterbox drops, which generated enough work to keep us busy for approximately 45 days. Abhishek and his team were professional, reliable and easy to communicate with throughout the campaign. Highly recommend South East Flyers & Marketing Solutions to any local business looking for effective letterbox distribution and flyer marketing in Melbourne.",
+    name: "pure shine",
+  },
+  {
+    quote:
+      "Best marketing and advertising solution and quality letter drops managed by Mr. Abhi. Highly recommended whether it's real-estate business or any trade promotion or any local or small businesses, provides good quotes and quality work at the same time. Highly Recommended",
+    name: "Manav Patel",
+  },
+  {
+    quote:
+      "Excellent flyer distribution service! The team is professional, reliable and efficient. They provide quality letterbox drops and flyer distribution, ensuring flyers are delivered across the targeted areas on time. Great communication, attention to detail and a smooth overall experience. Highly recommended for anyone looking for a trustworthy flyer distribution service!",
+    name: "Vrushii",
+  },
+];
 
 const comparisonRows: { feature: string; bundled: string; sef: string }[] = [
   { feature: "In the letterbox", bundled: "Inside a pack of other ads", sef: "Your flyer, on its own" },
@@ -107,6 +128,39 @@ export default function Home() {
       </p>
 
       <LogoWall />
+
+      {/* Client reviews, copied word for word from Google -- see clientReviews above */}
+      <section aria-labelledby="reviews-title" className="py-[clamp(64px,8vw,104px)] px-[clamp(20px,4vw,48px)]">
+        <div className="max-w-[1144px] mx-auto flex flex-col gap-10">
+          <h2 id="reviews-title" className="m-0 font-display font-medium text-[clamp(30px,3.2vw,42px)] leading-[1.1] tracking-[-0.015em]">
+            What our clients say
+          </h2>
+          <div className="flex flex-wrap gap-8">
+            {clientReviews.map((review) => (
+              <figure key={review.name} className="flex-[1_1_300px] flex flex-col gap-4 pt-6 border-t border-line">
+                <div aria-hidden="true" className="text-navy text-lg leading-none tracking-[0.1em]">
+                  ★★★★★
+                </div>
+                <blockquote className="m-0 text-[15px] leading-relaxed text-body">
+                  &ldquo;{review.quote}&rdquo;
+                </blockquote>
+                <figcaption className="font-heading font-semibold text-sm text-ink">{review.name}</figcaption>
+              </figure>
+            ))}
+          </div>
+          <Link
+            href={GOOGLE_BUSINESS_PROFILE_URL}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-flex items-center gap-2 font-heading font-semibold text-[15px] text-navy no-underline min-h-11 w-fit"
+          >
+            Read all our Google reviews
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+              <path d="M5 12h14M13 6l6 6-6 6" />
+            </svg>
+          </Link>
+        </div>
+      </section>
 
       {/* Exclusive vs bundled comparison */}
       <section aria-labelledby="exclusive-title" className="bg-cream py-[clamp(80px,9vw,128px)] px-[clamp(20px,4vw,48px)]">
