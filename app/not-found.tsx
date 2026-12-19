@@ -18,10 +18,10 @@ export async function generateMetadata(): Promise<Metadata> {
       title: TITLE,
       description: DESCRIPTION,
       url: `${SITE_URL}${pathname}`,
-      siteName: "South East Flyers & Marketing Solutions",
+      siteName: "South East Flyers and Marketing Solutions",
       locale: "en_AU",
       type: "website",
-      images: [{ url: `${SITE_URL}/og-logo.jpg`, width: 1200, height: 630, alt: "South East Flyers & Marketing Solutions" }],
+      images: [{ url: `${SITE_URL}/og-logo.jpg`, width: 1200, height: 630, alt: "South East Flyers and Marketing Solutions" }],
     },
     twitter: {
       card: "summary_large_image",

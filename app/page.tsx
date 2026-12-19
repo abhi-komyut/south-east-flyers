@@ -28,7 +28,7 @@ const jsonLd = {
   "@context": "https://schema.org",
   "@type": "LocalBusiness",
   "@id": "https://www.southeastflyers.com.au/#localbusiness",
-  name: "South East Flyers & Marketing Solutions",
+  name: "South East Flyers and Marketing Solutions",
   description:
     "Exclusive, GPS-tracked flyer distribution and letterbox drops across Melbourne's south-east and eastern suburbs. Never bundled.",
   url: "https://www.southeastflyers.com.au/",

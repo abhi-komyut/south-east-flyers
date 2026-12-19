@@ -59,7 +59,7 @@ export const metadata: Metadata = {
     description:
       "Exclusive, GPS-tracked flyer distribution and letterbox drops across Melbourne's south-east and eastern suburbs. Never bundled, from 1,000 flyers.",
     url: "https://www.southeastflyers.com.au",
-    siteName: "South East Flyers & Marketing Solutions",
+    siteName: "South East Flyers and Marketing Solutions",
     locale: "en_AU",
     type: "website",
     images: [
@@ -67,7 +67,7 @@ export const metadata: Metadata = {
         url: "/og-logo.jpg",
         width: 1200,
         height: 630,
-        alt: "South East Flyers & Marketing Solutions",
+        alt: "South East Flyers and Marketing Solutions",
       },
     ],
   },
@@ -83,7 +83,7 @@ const organizationLd = {
   "@context": "https://schema.org",
   "@type": "Organization",
   "@id": `${SITE_URL}/#organization`,
-  name: "South East Flyers & Marketing Solutions",
+  name: "South East Flyers and Marketing Solutions",
   url: SITE_URL,
   logo: `${SITE_URL}/logo.png`,
   image: `${SITE_URL}/og-logo.jpg`,
@@ -109,7 +109,7 @@ const websiteLd = {
   "@type": "WebSite",
   "@id": `${SITE_URL}/#website`,
   url: SITE_URL,
-  name: "South East Flyers & Marketing Solutions",
+  name: "South East Flyers and Marketing Solutions",
   publisher: { "@id": `${SITE_URL}/#organization` },
   inLanguage: "en-AU",
 };
