@@ -16,7 +16,7 @@ export const SITE_URL = "https://www.southeastflyers.com.au";
 export const PHONE_DISPLAY = "0402 824 070";
 export const PHONE_TEL = "tel:+61402824070";
 
-const SITE_NAME = "South East Flyers & Marketing Solutions";
+const SITE_NAME = "South East Flyers and Marketing Solutions";
 const OG_IMAGE = {
   url: `${SITE_URL}/og-logo.jpg`,
   width: 1200,
