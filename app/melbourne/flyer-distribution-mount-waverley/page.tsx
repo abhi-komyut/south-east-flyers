@@ -76,7 +76,7 @@ export default function MountWaverley() {
       <PageHero
         crumbs={[
           { name: "Home", href: "/" },
-          { name: "Melbourne", href: "/melbourne/flyer-distribution-melbourne" },
+          { name: "Melbourne suburbs", href: "/melbourne/flyer-distribution-melbourne" },
           { name: "Mount Waverley" },
         ]}
         h1="Flyer Distribution & Letterbox Drops in Mount Waverley"

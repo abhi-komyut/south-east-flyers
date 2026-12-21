@@ -236,10 +236,10 @@ const faqs = [
 const serviceLd = {
   "@context": "https://schema.org",
   "@type": "Service",
-  name: "Flyer Distribution Melbourne",
-  serviceType: "Flyer Distribution",
+  name: "Melbourne suburbs we cover",
+  serviceType: "Letterbox distribution",
   description:
-    "Professional flyer and letterbox distribution across Melbourne. GPS-tracked delivery, no junk mail compliant, suburb-level targeting and full campaign reporting.",
+    "Exclusive, GPS-tracked letterbox drops across 56 suburbs in Melbourne's south-east and east, grouped by area.",
   url: `${SITE_URL}${PAGE_PATH}`,
   provider: { "@id": `${SITE_URL}/#organization` },
   areaServed: { "@type": "City", name: "Melbourne", addressCountry: "AU" },
@@ -301,7 +301,7 @@ export default function FlyerDistributionMelbourne() {
         />
       </Section>
 
-      <Section title="Our Melbourne distribution services">
+      <Section title="Our services in these suburbs">
         <Bullets
           items={services.map((s) => (
             <>

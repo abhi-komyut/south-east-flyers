@@ -76,7 +76,7 @@ export default function BrightonEast() {
       <PageHero
         crumbs={[
           { name: "Home", href: "/" },
-          { name: "Melbourne", href: "/melbourne/flyer-distribution-melbourne" },
+          { name: "Melbourne suburbs", href: "/melbourne/flyer-distribution-melbourne" },
           { name: "Brighton East" },
         ]}
         h1="Flyer Distribution & Letterbox Drops in Brighton East"
