@@ -229,7 +229,7 @@ export default function LocalAdvertisingGuide() {
       <div className="max-w-[1144px] mx-auto px-[clamp(20px,4vw,48px)] pt-14">
         <Callout title="Local advertising in Melbourne's south-east">
           <p className="m-0">
-            If a letterbox drop fits your business, we cover 56 suburbs across{" "}
+            If a letterbox drop fits your business, we cover 56 key suburbs across{" "}
             <TextLink href="/melbourne/flyer-distribution-south-east-melbourne">south-east and eastern Melbourne</TextLink>.
             Every drop is exclusive, with no other advertisers&rsquo; flyers in the run, and you get a GPS map of every
             street covered.

@@ -128,7 +128,7 @@ export default function LetterboxDistribution() {
         </p>
         <p>
           Every South East Flyers drop is exclusive. A walker carries only your flyer on the route, so it lands on its
-          own instead of inside a pile of catalogues. It costs a little more and gets read far more, which matters most
+          own instead of inside a pile of catalogues. It costs a little more than a shared drop, which is worth it
           when you need the phone to ring.
         </p>
       </Section>
@@ -139,7 +139,7 @@ export default function LetterboxDistribution() {
           { title: "Select your suburbs", body: "Choose the suburbs and areas you want to reach. We'll help you shape the most practical coverage for your quantity and budget." },
           { title: "We plan the drop", body: "We map the streets and routes across your target area and confirm the schedule for your campaign." },
           { title: "We deliver door to door", body: "Walkers and e-bike distributors work street by street, placing one flyer in each letterbox and skipping every “No Junk Mail” sign." },
-          { title: "You receive reporting", body: "Each run is tracked via the Strava app, and you get a report showing the streets covered and letterboxes delivered to." },
+          { title: "You receive reporting", body: "Each run is tracked via the Strava app, and you get a report with the route map and the streets covered." },
         ]}
       />
 

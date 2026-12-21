@@ -88,7 +88,8 @@ export default function CatalogueDelivery() {
 
       <Section title="Your catalogue, not one of six" first>
         <p>
-          Most catalogue delivery in Melbourne is shared. Several retailers&rsquo; catalogues are bundled and dropped
+          We deliver catalogues across Melbourne&rsquo;s south-east and east, exclusive and GPS-tracked. Most catalogue
+          delivery in Melbourne is shared. Several retailers&rsquo; catalogues are bundled and dropped
           together, so yours lands in a stack with supermarkets, hardware and furniture stores, and has to compete with all
           of them for attention.
         </p>
@@ -157,7 +158,7 @@ export default function CatalogueDelivery() {
             <TextLink href="/letterbox-drop-cost">letterbox drop cost</TextLink> page. We cover the suburbs on our{" "}
             <TextLink href="/melbourne/flyer-distribution-south-east-melbourne">south-east Melbourne</TextLink> page, and
             for folded leaflets see{" "}
-            <TextLink href="/services/pamphlet-delivery">pamphlet and brochure distribution</TextLink>. For{" "}
+            <TextLink href="/services/pamphlet-delivery">pamphlet delivery</TextLink>. For{" "}
             <TextLink href="/">flyer distribution Melbourne</TextLink>, start on the homepage. For{" "}
             <TextLink href="/services/letterbox-distribution">letterbox drops Melbourne</TextLink>, start on the
             letterbox distribution page. For <TextLink href="/letterbox-drop-cost">letterbox drop</TextLink> and{" "}

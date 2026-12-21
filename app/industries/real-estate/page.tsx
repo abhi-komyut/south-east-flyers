@@ -108,7 +108,8 @@ export default function RealEstate() {
       <Section title="Why agents use real estate letterbox drops" first>
         <p>
           The people most likely to sell next are the neighbours of the house you just listed. A real estate letterbox
-          drop in those streets reaches them with your name on it.
+          drop in those streets reaches them with your name on it. Every drop is exclusive, so your flyer arrives on its
+          own, never in a bundle with other agents&rsquo; material.
         </p>
         <p>
           It also shows vendors the marketing is happening. A GPS map of every street covered beats an impression count

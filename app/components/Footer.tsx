@@ -62,9 +62,7 @@ export default function Footer() {
         <div className="flex flex-wrap justify-between gap-4 text-[13px] text-muted">
           <p className="m-0">&copy; {new Date().getFullYear()} South East Flyers and Marketing Solutions</p>
           <div className="flex gap-[22px]">
-            <a href="https://www.facebook.com/southeastflyers" target="_blank" rel="noopener noreferrer" className="text-body no-underline">Facebook</a>
-            <a href="https://www.instagram.com/southeastflyers" target="_blank" rel="noopener noreferrer" className="text-body no-underline">Instagram</a>
-            <a href="https://www.linkedin.com/company/southeastflyers" target="_blank" rel="noopener noreferrer" className="text-body no-underline">LinkedIn</a>
+            <a href="https://www.linkedin.com/company/south-east-flyers-and-marketing-solutions" target="_blank" rel="noopener noreferrer" className="text-body no-underline">LinkedIn</a>
           </div>
         </div>
       </div>

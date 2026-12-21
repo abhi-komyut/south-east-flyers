@@ -18,7 +18,7 @@ const PAGE_PATH = "/melbourne/flyer-distribution-melbourne";
 
 export const metadata: Metadata = buildMeta({
     title: "Melbourne Suburbs We Cover",
-    description: "56 suburbs across Melbourne's south-east and east for exclusive, GPS-tracked letterbox drops, grouped by area. Choose your suburb or request a quote.",
+    description: "56 key suburbs across Melbourne's south-east and east for exclusive, GPS-tracked letterbox drops, grouped by area. Choose your suburb or request a quote.",
     path: PAGE_PATH,
 });
 
@@ -81,7 +81,7 @@ const coverageGroups: { region: string; suburbs: string[] }[] = [
   },
   {
     region: "Bayside / South-East",
-    suburbs: ["Mentone", "Cheltenham", "Seaford", "Frankston"],
+    suburbs: ["Mentone", "Cheltenham"],
   },
   {
     region: "Monash / South-East",
@@ -128,10 +128,6 @@ const coverageGroups: { region: string; suburbs: string[] }[] = [
       "Mont Albert",
       "Mont Albert North",
     ],
-  },
-  {
-    region: "North-East",
-    suburbs: ["Hurstbridge"],
   },
 ];
 
@@ -253,7 +249,7 @@ export default function FlyerDistributionMelbourne() {
       <PageHero
         crumbs={[{ name: "Home", href: "/" }, { name: "Melbourne suburbs we cover" }]}
         h1="Melbourne suburbs we cover"
-        lead="See the 56 suburbs we cover for exclusive, GPS-tracked letterbox drops across Melbourne's south-east and east. Pick a suburb to start, or request a quote for a wider run."
+        lead="See the 56 key suburbs we cover for exclusive, GPS-tracked letterbox drops across Melbourne's south-east and east. Pick a suburb to start, or request a quote for a wider run."
         image={{ src: "/images/redesign/walker-ebike.jpg", alt: "A South East Flyers e-bike rider delivering flyers on a Melbourne street" }}
       />
 
@@ -268,7 +264,7 @@ export default function FlyerDistributionMelbourne() {
 
       <Section title="Suburbs we cover across Melbourne" first>
         <p>
-          South East Flyers covers 56 suburbs across Melbourne&rsquo;s south-east and east with exclusive, GPS-tracked
+          South East Flyers covers 56 key suburbs across Melbourne&rsquo;s south-east and east with exclusive, GPS-tracked
           letterbox drops. Give us your printed flyers and we deliver them letterbox by letterbox, from the bayside
           around St Kilda and Brighton to the Monash and eastern suburbs like Glen Waverley, Box Hill and Doncaster.
         </p>

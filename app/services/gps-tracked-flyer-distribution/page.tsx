@@ -34,7 +34,7 @@ const tracked: { title: string; body: string; icon: React.ReactNode }[] = [
   },
   {
     title: "Campaign progress",
-    body: "Because runs are logged as they happen, we can see how a campaign is progressing across the scheduled area.",
+    body: "We can tell you how your campaign is going while it runs, not just at the end.",
     icon: <><path d="M3 17 9 11 13 15 21 7" /><path d="M21 7h-6M21 7v6" /></>,
   },
   {
@@ -66,9 +66,9 @@ const faqs = [
       "Distribution has a reputation problem: not every operator delivers what they're paid for. GPS tracking is how we stay accountable: you're not just trusting the work was done, you can see the routes it took.",
   },
   {
-    question: "Can I see how the campaign is progressing?",
+    question: "Can I find out how the campaign is going?",
     answer:
-      "Yes. Because runs are logged as they happen, we can see progress across the scheduled area during the campaign, not just at the end.",
+      "Yes. We can tell you how it's going during the campaign, and you get the route map of the streets covered at the end.",
   },
 ];
 

@@ -222,7 +222,7 @@ export default function Home() {
               Every walker records their route on Strava. When the run is finished, you get the map and a summary, so you know exactly where your budget went.
             </p>
             <ul className="list-none m-0 mt-1.5 p-0 flex flex-col gap-3.5">
-              {["A route map for every run", "The streets and suburbs covered", "Drops completed against your order"].map((item) => (
+              {["A route map for every run", "The streets and suburbs covered"].map((item) => (
                 <li key={item} className="flex gap-3.5 items-start text-base leading-snug">
                   <svg width="22" height="22" viewBox="0 0 24 24" fill="none" className="text-navy shrink-0 mt-px" stroke="currentColor" strokeWidth={2} strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
                     <circle cx="12" cy="12" r="9.5" />
@@ -250,16 +250,16 @@ export default function Home() {
               Proof it still works
             </h2>
             <p className="m-0 text-[17px] leading-[1.7] text-body">
-              Letterbox marketing still earns its place. Steady response rates, GPS proof and a strict No Junk Mail rule
-              back it up.
+              Letterbox marketing still earns its place. Australians still check their letterboxes, every run is GPS-tracked,
+              and No Junk Mail signs are always respected.
             </p>
           </Reveal>
           <div className="flex flex-wrap gap-10 gap-x-14">
             {[
               {
-                value: "1 to 3%",
-                title: "Response rates have held steady for years.",
-                body: "Australia Post and direct marketing research puts letterbox response at 1 to 3%.",
+                value: "83%",
+                title: "of Australians check their letterbox daily.",
+                body: "And 42% bought something because of letterbox advertising in the past 12 months (Australia Post research, 2014).",
               },
               {
                 value: "100%",
@@ -292,7 +292,7 @@ export default function Home() {
               Real people on Melbourne footpaths
             </h2>
             <p className="m-0 text-[17px] leading-[1.7] text-body">
-              Walkers and e-bike riders cover the bayside, inner-south and eastern suburbs every day, from Port Melbourne out to Box Hill.
+              Walkers and e-bike riders cover the bayside, inner-south and eastern suburbs, from Port Melbourne out to Box Hill.
             </p>
           </Reveal>
           <div className="flex flex-wrap gap-5">

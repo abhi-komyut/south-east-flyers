@@ -136,7 +136,7 @@ export default function SouthEastMelbourne() {
           { name: "South East Melbourne" },
         ]}
         h1="Letterbox Drops Across South East & Eastern Melbourne"
-        lead="Get your flyers into letterboxes across 56 suburbs with GPS-tracked flyer distribution, from St Kilda to Box Hill."
+        lead="Get your flyers into letterboxes across 56 key suburbs with GPS-tracked flyer distribution, from St Kilda to Box Hill."
         image={{ src: "/images/redesign/suburb-map.jpg", alt: "Map of Melbourne's suburbs showing the areas South East Flyers covers" }}
       />
 
