@@ -170,7 +170,7 @@ export function PageHero({
         </div>
       </div>
       {image && (
-        <div className="flex-[1_1_480px] relative min-h-[clamp(320px,40vw,620px)] bg-[#DCE7E6] overflow-hidden">
+        <div className="flex-[1_1_480px] relative min-h-[clamp(320px,40vw,620px)] bg-teal-deep/10 overflow-hidden">
           <Image src={image.src} alt={image.alt} fill sizes="(min-width: 1024px) 50vw, 100vw" className="object-cover" priority />
         </div>
       )}
@@ -190,9 +190,11 @@ export function FactsStrip({ stats }: { stats: { value: string; label: string }[
         {stats.map((s, i) => (
           <div
             key={s.label}
-            className={`flex-[1_1_240px] px-[34px] py-8 flex flex-col gap-1.5 ${i > 0 ? "border-l border-line" : ""}`}
+            className={`px-[34px] py-9 flex flex-col gap-2 ${
+              i === 0 ? "flex-[1.3_1_260px] bg-cream/55 rounded-l-card" : "flex-[1_1_230px] border-l border-line"
+            }`}
           >
-            <p className="m-0 font-display font-medium text-[38px] leading-[1.1] text-navy [font-variant-numeric:tabular-nums]">
+            <p className="m-0 font-display font-medium text-[clamp(40px,4.2vw,56px)] leading-[1.02] tracking-[-0.01em] text-navy [font-variant-numeric:tabular-nums]">
               {s.value}
             </p>
             <p className="m-0 text-[15px] leading-snug text-muted">{s.label}</p>
@@ -226,7 +228,7 @@ export function Section({
       <h2 className="m-0 font-display font-medium text-[clamp(28px,2.8vw,38px)] leading-[1.15]">
         {title}
       </h2>
-      <div className="max-w-[760px] flex flex-col gap-[18px] text-[17px] leading-[1.75] text-body">
+      <div className="max-w-[68ch] flex flex-col gap-[18px] text-[17px] leading-[1.75] text-body">
         {children}
       </div>
     </Reveal>
@@ -365,21 +367,24 @@ export function HowItWorks({
 }
 
 /** Single-colour client logos, no labels, used on Home and the industries hub. */
+// Heights are tuned for consistent OPTICAL weight, not identical pixels: wide
+// wordmarks sit lower, compact badges/squares sit a little taller, all within a
+// tight 24-40px band so no single mark dominates the row.
 export const ALL_CLIENT_LOGOS: { src: string; alt: string; height: number }[] = [
-  { src: "/images/redesign/logo-marshallwhite.png", alt: "Marshall White", height: 18 },
-  { src: "/images/redesign/logo-mcgrath.png", alt: "McGrath", height: 26 },
-  { src: "/images/redesign/logo-belle.png", alt: "Belle Property", height: 58 },
-  { src: "/images/redesign/logo-barryplant.png", alt: "Barry Plant", height: 17 },
+  { src: "/images/redesign/logo-marshallwhite.png", alt: "Marshall White", height: 26 },
+  { src: "/images/redesign/logo-mcgrath.png", alt: "McGrath", height: 28 },
+  { src: "/images/redesign/logo-belle.png", alt: "Belle Property", height: 40 },
+  { src: "/images/redesign/logo-barryplant.png", alt: "Barry Plant", height: 24 },
   { src: "/images/redesign/logo-buxton.png", alt: "Buxton", height: 28 },
-  { src: "/images/redesign/logo-scottkim.png", alt: "Scott Kim Real Estate", height: 34 },
-  { src: "/images/redesign/logo-raywhite.jpg", alt: "Ray White", height: 72 },
-  { src: "/images/redesign/logo-highdental.png", alt: "High Dental Melbourne", height: 50 },
-  { src: "/images/redesign/logo-stormshield.png", alt: "Storm Shield Roofing", height: 50 },
-  { src: "/images/redesign/logo-apexroofing.png", alt: "Apex Roofing Melbourne", height: 50 },
-  { src: "/images/redesign/logo-renovatepro.png", alt: "Renovate Pro", height: 34 },
-  { src: "/images/redesign/logo-yellowbrickroad.png", alt: "YellowBrickRoad Home Loans", height: 32 },
-  { src: "/images/redesign/logo-bubbles.jpg", alt: "Bubble's Dog Salon", height: 82 },
-  { src: "/images/redesign/logo-chn.png", alt: "CHN Group", height: 38 },
+  { src: "/images/redesign/logo-scottkim.png", alt: "Scott Kim Real Estate", height: 32 },
+  { src: "/images/redesign/logo-raywhite.jpg", alt: "Ray White", height: 36 },
+  { src: "/images/redesign/logo-highdental.png", alt: "High Dental Melbourne", height: 38 },
+  { src: "/images/redesign/logo-stormshield.png", alt: "Storm Shield Roofing", height: 38 },
+  { src: "/images/redesign/logo-apexroofing.png", alt: "Apex Roofing Melbourne", height: 38 },
+  { src: "/images/redesign/logo-renovatepro.png", alt: "Renovate Pro", height: 30 },
+  { src: "/images/redesign/logo-yellowbrickroad.png", alt: "YellowBrickRoad Home Loans", height: 30 },
+  { src: "/images/redesign/logo-bubbles.jpg", alt: "Bubble's Dog Salon", height: 38 },
+  { src: "/images/redesign/logo-chn.png", alt: "CHN Group", height: 34 },
 ];
 
 export function LogoWall({
@@ -392,7 +397,7 @@ export function LogoWall({
   return (
     <section aria-label={heading} className="py-[88px] px-[clamp(20px,4vw,48px)]">
       <div className="max-w-[1144px] mx-auto flex flex-col items-center gap-10">
-        <h2 className="m-0 font-heading font-semibold text-[15px] text-muted text-center">{heading}</h2>
+        <h2 className="m-0 font-heading font-semibold text-[15px] sm:text-base text-ink/90 text-center">{heading}</h2>
         <Reveal className="flex flex-wrap justify-center items-center gap-x-16 gap-y-9 opacity-[0.82]">
           {logos.map((l) => (
             <Image key={l.alt} src={l.src} alt={l.alt} width={160} height={l.height} style={{ height: l.height, width: "auto" }} />

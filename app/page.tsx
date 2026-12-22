@@ -108,7 +108,7 @@ export default function Home() {
         h1="South East Flyers: local flyer distribution for Melbourne's south-east and east"
         lead={
           <>
-            South East Flyers is a local flyer distribution service for businesses in Melbourne&apos;s south-east and eastern suburbs, from Port Melbourne to Box Hill. We deliver your flyers exclusively, never bundled with other advertisers, and every run is GPS-tracked, with a map of the streets covered. You supply the printed flyers; we do not print. Local flyer delivery starts at $180 per 1,000 flyers. Call 0402 824 070 or request a free quote. We handle flyer distribution Melbourne, Melbourne flyer distribution, flyer delivery Melbourne and leaflet distribution Melbourne across the south-east and east. For <Link href="/services/letterbox-distribution" className="text-white underline underline-offset-2 hover:text-white/70">letterbox drops Melbourne</Link>, start here.
+            South East Flyers is a local flyer distribution service for businesses across Melbourne&apos;s south-east and east, from Port Melbourne to Box Hill. Your flyer goes in on its own, never bundled with other advertisers, and every run is GPS-tracked, with a map of the streets covered. You supply the printed flyers; we deliver. Local flyer delivery starts at $180 per 1,000 flyers. Call 0402 824 070 or request a free quote. For <Link href="/services/letterbox-distribution" className="text-white underline underline-offset-2 hover:text-white/70">letterbox drops Melbourne</Link>, start here.
           </>
         }
         image={{ src: "/images/redesign/walker-foot.jpg", alt: "A South East Flyers walker posting a flyer into a letterbox on a sunny Melbourne street" }}
@@ -141,7 +141,7 @@ export default function Home() {
                 <div aria-hidden="true" className="text-navy text-lg leading-none tracking-[0.1em]">
                   ★★★★★
                 </div>
-                <blockquote className="m-0 text-[15px] leading-relaxed text-body">
+                <blockquote className="m-0 text-base leading-relaxed text-body">
                   &ldquo;{review.quote}&rdquo;
                 </blockquote>
                 <figcaption className="font-heading font-semibold text-sm text-ink">{review.name}</figcaption>
@@ -152,7 +152,7 @@ export default function Home() {
             href={GOOGLE_BUSINESS_PROFILE_URL}
             target="_blank"
             rel="noopener noreferrer"
-            className="inline-flex items-center gap-2 font-heading font-semibold text-[15px] text-navy no-underline min-h-11 w-fit"
+            className="arrow-link inline-flex items-center gap-2 font-heading font-semibold text-[15px] text-navy no-underline min-h-11 w-fit"
           >
             Read all our Google reviews
             <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
@@ -172,28 +172,33 @@ export default function Home() {
             <p className="m-0 text-[17px] leading-[1.7] text-body max-w-[470px]">
               Bundled drops put your flyer inside a pack of other advertisers&rsquo; catalogues. Ours go in by themselves, so the household sees your offer first and only.
             </p>
-            <Link href="/services/letterbox-distribution" className="inline-flex items-center gap-2 font-heading font-semibold text-[15px] text-navy no-underline min-h-11">
+            <Link href="/services/letterbox-distribution" className="arrow-link inline-flex items-center gap-2 font-heading font-semibold text-[15px] text-navy no-underline min-h-11">
               How our letterbox drops work
               <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
                 <path d="M5 12h14M13 6l6 6-6 6" />
               </svg>
             </Link>
           </Reveal>
-          <Reveal delay={100} className="flex-[1.2_1_460px] bg-white rounded-card overflow-hidden">
-            <div className="grid grid-cols-[minmax(0,1.1fr)_minmax(0,1fr)_minmax(0,1fr)] text-[15px] leading-snug">
-              <div className="px-6 py-5" />
-              <div className="px-6 py-5 font-heading text-[13px] font-semibold text-muted">Bundled drops</div>
-              <div className="px-6 py-5 font-heading text-[13px] font-bold text-white bg-navy">South East Flyers</div>
+          <Reveal delay={100} className="flex-[1.2_1_460px] bg-white rounded-card overflow-hidden ring-1 ring-line">
+            <div className="grid grid-cols-[minmax(0,1.05fr)_minmax(0,1fr)_minmax(0,1.05fr)] text-base leading-snug">
+              <div className="px-4 sm:px-6 py-5 font-heading text-[13px] font-semibold text-muted">The difference</div>
+              <div className="px-4 sm:px-6 py-5 font-heading text-[13px] font-semibold text-muted">Bundled drops</div>
+              <div className="px-4 sm:px-6 py-5 font-heading text-[13px] font-bold text-white bg-navy">South East Flyers</div>
               {comparisonRows.map((row) => (
                 <Fragment key={row.feature}>
-                  <div className="px-6 py-5 border-t border-line font-heading font-semibold">
+                  <div className="px-4 sm:px-6 py-5 border-t border-line font-heading font-semibold">
                     {row.feature}
                   </div>
-                  <div className="px-6 py-5 border-t border-line text-muted">
+                  <div className="px-4 sm:px-6 py-5 border-t border-line text-muted">
                     {row.bundled}
                   </div>
-                  <div className="px-6 py-5 border-t border-line bg-navy/[0.07]">
-                    {row.sef}
+                  <div className="px-4 sm:px-6 py-5 border-t border-line bg-navy/[0.09] text-ink font-medium">
+                    <span className="flex gap-2">
+                      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" className="text-navy shrink-0 mt-0.5" stroke="currentColor" strokeWidth={2.4} strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                        <path d="M5 12.5l4.5 4.5L19 7.5" />
+                      </svg>
+                      <span>{row.sef}</span>
+                    </span>
                   </div>
                 </Fragment>
               ))}
@@ -205,7 +210,7 @@ export default function Home() {
       {/* GPS proof */}
       <section aria-labelledby="gps-title" className="py-[clamp(80px,9vw,128px)] px-[clamp(20px,4vw,48px)]">
         <div className="max-w-[1144px] mx-auto flex flex-wrap gap-14 gap-x-[88px] items-center">
-          <Reveal className="flex-[1.15_1_440px] relative rounded-card overflow-hidden aspect-[1/0.86] bg-[#E9EDEC]">
+          <Reveal className="flex-[1.15_1_440px] relative rounded-card overflow-hidden aspect-[1/0.86] bg-teal-deep/[0.06] ring-1 ring-navy/10">
             <Image
               src="/images/redesign/gps-strava.jpg"
               alt="Three phone screens showing Strava route maps recorded during a South East Flyers letterbox run"
@@ -232,7 +237,7 @@ export default function Home() {
                 </li>
               ))}
             </ul>
-            <Link href="/services/gps-tracked-flyer-distribution" className="inline-flex items-center gap-2 font-heading font-semibold text-[15px] text-navy no-underline min-h-11">
+            <Link href="/services/gps-tracked-flyer-distribution" className="arrow-link inline-flex items-center gap-2 font-heading font-semibold text-[15px] text-navy no-underline min-h-11">
               See how GPS tracking works
               <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
                 <path d="M5 12h14M13 6l6 6-6 6" />
@@ -277,7 +282,7 @@ export default function Home() {
                   {item.value}
                 </p>
                 <h3 className="m-0 font-heading font-semibold text-lg leading-snug">{item.title}</h3>
-                <p className="m-0 text-[15px] leading-relaxed text-body">{item.body}</p>
+                <p className="m-0 text-base leading-relaxed text-body">{item.body}</p>
               </Reveal>
             ))}
           </div>
@@ -352,7 +357,7 @@ export default function Home() {
                 </div>
                 <div className="flex flex-col gap-2">
                   <h3 className="m-0 font-heading font-semibold text-xl">Real estate</h3>
-                  <p className="m-0 text-[15px] leading-snug text-body max-w-[440px]">Just listed, just sold and appraisal drops around every listing, timed to your open homes.</p>
+                  <p className="m-0 text-base leading-snug text-body max-w-[440px]">Just listed, just sold and appraisal drops around every listing, timed to your open homes.</p>
                 </div>
               </Link>
             </Reveal>
@@ -364,7 +369,7 @@ export default function Home() {
                   </div>
                   <div className="flex-[1_1_160px] flex flex-col gap-2 pt-1.5">
                     <h3 className="m-0 font-heading font-semibold text-lg">Trades and home services</h3>
-                    <p className="m-0 text-[15px] leading-snug text-body">Roofers, plumbers and electricians reaching the streets they already work in.</p>
+                    <p className="m-0 text-base leading-snug text-body">Roofers, plumbers and electricians reaching the streets they already work in.</p>
                   </div>
                 </Link>
               </Reveal>
@@ -375,11 +380,11 @@ export default function Home() {
                   </div>
                   <div className="flex-[1_1_160px] flex flex-col gap-2 pt-1.5">
                     <h3 className="m-0 font-heading font-semibold text-lg">Healthcare</h3>
-                    <p className="m-0 text-[15px] leading-snug text-body">Dental and allied health clinics introducing themselves to nearby households.</p>
+                    <p className="m-0 text-base leading-snug text-body">Dental and allied health clinics introducing themselves to nearby households.</p>
                   </div>
                 </Link>
               </Reveal>
-              <Link href="/industries" className="inline-flex items-center gap-2 font-heading font-semibold text-[15px] text-navy no-underline min-h-11">
+              <Link href="/industries" className="arrow-link inline-flex items-center gap-2 font-heading font-semibold text-[15px] text-navy no-underline min-h-11">
                 All industries we work with
                 <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
                   <path d="M5 12h14M13 6l6 6-6 6" />

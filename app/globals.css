@@ -46,6 +46,42 @@
   p {
     text-wrap: pretty;
   }
+
+  /* Placeholder text must clear WCAG AA; the UA default renders ink at ~54%
+     (~3:1). Use the muted token, which passes AA on white and beige. */
+  input::placeholder,
+  textarea::placeholder {
+    color: var(--color-muted);
+    opacity: 1;
+  }
+
+  /* Browser surfaces themed from the palette, not left at UA defaults. */
+  ::selection {
+    background: color-mix(in srgb, var(--color-navy) 20%, transparent);
+    color: var(--color-ink);
+  }
+  :where(a, button, [role="button"], summary, [tabindex]):focus-visible {
+    outline: 2px solid var(--color-navy);
+    outline-offset: 3px;
+    border-radius: 6px;
+  }
+  html {
+    scrollbar-color: var(--color-navy) var(--color-cream);
+  }
+}
+
+/* Trailing-arrow links nudge their arrow on hover/focus (GPU-only). */
+.arrow-link svg {
+  transition: transform 0.2s cubic-bezier(0.23, 1, 0.32, 1);
+}
+.arrow-link:hover svg,
+.arrow-link:focus-visible svg {
+  transform: translateX(3px);
+}
+@media (prefers-reduced-motion: reduce) {
+  .arrow-link svg {
+    transition: none;
+  }
 }
 
 .press {
@@ -148,25 +184,3 @@
   }
 }
 
-@keyframes scroll {
-  0% {
-    transform: translateX(0);
-  }
-  100% {
-    transform: translateX(-50%);
-  }
-}
-
-.animate-scroll {
-  animation: scroll 30s linear infinite;
-}
-
-.animate-scroll:hover {
-  animation-play-state: paused;
-}
-
-@media (max-width: 640px) {
-  .animate-scroll {
-    animation-duration: 20s;
-  }
-}

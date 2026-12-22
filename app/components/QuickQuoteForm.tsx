@@ -15,7 +15,8 @@ export default function QuickQuoteForm({
   lead?: string;
   suburbHint?: string;
 }) {
-  const [submitted, setSubmitted] = useState(false);
+  const [status, setStatus] = useState<"idle" | "sent" | "blocked">("idle");
+  const [waUrl, setWaUrl] = useState("");
 
   function onSubmit(e: React.FormEvent<HTMLFormElement>) {
     e.preventDefault();
@@ -34,23 +35,27 @@ export default function QuickQuoteForm({
       flyers && `Number of flyers: ${flyers}`,
       suburb && `Suburb: ${suburb}`,
     ].filter(Boolean);
-    const waUrl = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(lines.join("\n"))}`;
+    const url = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(lines.join("\n"))}`;
+    setWaUrl(url);
 
-    // Open WhatsApp immediately, inside the direct click handler, so the
-    // browser doesn't treat it as a blocked popup (that only works while
-    // still synchronous with the user gesture — do this before any await).
-    window.open(waUrl, "_blank", "noopener,noreferrer");
+    // Open WhatsApp synchronously inside the click handler so it isn't treated
+    // as a blocked popup. If the browser blocks it anyway, window.open returns
+    // null and we show a manual link rather than claim we opened it.
+    const win = window.open(url, "_blank", "noopener,noreferrer");
+
     trackEvent("form_submit", { form_name: "quick_quote" });
     trackEvent("generate_lead", { form_name: "quick_quote" });
     trackEvent("whatsapp_followup", { form_name: "quick_quote" });
 
+    // Record the lead to the sheet as a backup to the WhatsApp message; log
+    // failures instead of swallowing them silently.
     fetch("/api/lead-sheet", {
       method: "POST",
       headers: { "Content-Type": "application/json" },
       body: JSON.stringify({ name, contact, company, flyers, suburb }),
-    }).catch(() => {});
+    }).catch((err) => console.error("lead-sheet post failed", err));
 
-    setSubmitted(true);
+    setStatus(win ? "sent" : "blocked");
   }
 
   return (
@@ -79,17 +84,33 @@ export default function QuickQuoteForm({
         </Reveal>
 
         <Reveal delay={100} className="flex-[1_1_420px] bg-white text-ink rounded-card p-7 sm:p-11 shadow-[0_30px_60px_-32px_rgba(2,30,30,0.6)]">
-          {submitted ? (
+          {status !== "idle" ? (
             <div className="text-center py-7 flex flex-col items-center gap-4">
               <svg width="48" height="48" viewBox="0 0 24 24" fill="none" className="text-navy" stroke="currentColor" strokeWidth={2} strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
                 <path d="M5 13l4 4L19 7" />
               </svg>
               <div>
                 <h3 className="m-0 font-heading font-semibold text-lg mb-1.5">Quote request received</h3>
-                <p className="m-0 text-sm text-muted">
-                  We&rsquo;ve opened WhatsApp for you and we&rsquo;ll get back to you with a quick turnaround on a detailed quote.
-                </p>
+                {status === "sent" ? (
+                  <p className="m-0 text-sm text-muted">
+                    We&rsquo;ve opened WhatsApp for you and we&rsquo;ll get back to you with a quick turnaround on a detailed quote.
+                  </p>
+                ) : (
+                  <p className="m-0 text-sm text-muted">
+                    Your browser blocked the WhatsApp window. Tap below to send your details, and we&rsquo;ll reply with a quick turnaround.
+                  </p>
+                )}
               </div>
+              {status === "blocked" && (
+                <a
+                  href={waUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="press inline-flex items-center justify-center min-h-[50px] px-6 rounded-full bg-cta text-ink no-underline font-heading font-bold text-base hover:bg-cta-hover transition-colors"
+                >
+                  Open WhatsApp
+                </a>
+              )}
             </div>
           ) : (
             <form onSubmit={onSubmit} className="flex flex-col gap-5">
