@@ -88,7 +88,7 @@ export default function RealEstate() {
         ]}
         h1="Real Estate Letterbox Drops for Melbourne Agents"
         lead="Get your real estate flyers into letterboxes around every listing with GPS-tracked flyer distribution."
-        image={{ src: "/images/redesign/ind-realestate.jpg", alt: "A real estate agent standing in front of a For Sale sign" }}
+        image={{ src: "/images/redesign/ind-realestate-crop.jpg", alt: "A real estate agent outside a home" }}
       />
 
       <FactsStrip
@@ -127,9 +127,9 @@ export default function RealEstate() {
         </p>
       </Section>
 
-      <div className="max-w-[1144px] mx-auto px-[clamp(20px,4vw,48px)] pt-14">
+      <div className="max-w-[1344px] mx-auto px-[clamp(20px,4vw,48px)] pt-10 pb-[clamp(76px,8.4vw,124px)]">
         <Reveal as="section" className="bg-cream rounded-card p-9 sm:p-16 flex flex-col gap-9">
-          <h2 className="m-0 font-display font-medium text-[clamp(28px,2.8vw,38px)] leading-[1.15]">
+          <h2 className="m-0 font-display text-[clamp(28px,2.8vw,38px)] leading-[1.15]">
             Campaigns we deliver for agents
           </h2>
           <dl className="m-0 flex flex-wrap gap-7 gap-x-14">
@@ -143,9 +143,9 @@ export default function RealEstate() {
         </Reveal>
       </div>
 
-      <section aria-labelledby="four-drops" className="max-w-[1144px] mx-auto px-[clamp(20px,4vw,48px)] pt-14 flex flex-col gap-10">
+      <section aria-labelledby="four-drops" className="max-w-[1344px] mx-auto px-[clamp(20px,4vw,48px)] py-[clamp(56px,6vw,88px)] flex flex-col gap-10">
         <div className="flex flex-wrap gap-4 gap-x-[88px] items-baseline">
-          <h2 id="four-drops" className="flex-[1_1_300px] m-0 font-display font-medium text-[clamp(28px,2.8vw,38px)] leading-[1.15]">
+          <h2 id="four-drops" className="flex-[1_1_300px] m-0 font-display text-[clamp(28px,2.8vw,38px)] leading-[1.15]">
             One listing, four drops
           </h2>
           <p className="flex-[1.7_1_480px] m-0 text-[17px] leading-[1.75] text-body">
@@ -172,7 +172,7 @@ export default function RealEstate() {
         </ol>
       </section>
 
-      <section aria-labelledby="just-sold" className="max-w-[1144px] mx-auto px-[clamp(20px,4vw,48px)] pt-14 border-t border-line flex flex-wrap gap-10 gap-x-[72px] items-center">
+      <section aria-labelledby="just-sold" className="max-w-[1344px] mx-auto px-[clamp(20px,4vw,48px)] py-[clamp(56px,6vw,88px)] border-t border-line flex flex-wrap gap-10 gap-x-[72px] items-center">
         <Reveal className="flex-[1_1_340px] rounded-card overflow-hidden h-[420px]">
           <Image
             src="/images/redesign/letterbox-hand.jpg"
@@ -183,7 +183,7 @@ export default function RealEstate() {
           />
         </Reveal>
         <Reveal delay={100} className="flex-[1.3_1_440px] flex flex-col gap-5">
-          <h2 id="just-sold" className="m-0 font-display font-medium text-[clamp(28px,2.8vw,38px)] leading-[1.15]">
+          <h2 id="just-sold" className="m-0 font-display text-[clamp(28px,2.8vw,38px)] leading-[1.15]">
             Just Sold and appraisal flyers
           </h2>
           <p className="m-0 text-[17px] leading-[1.75] text-body">
@@ -200,7 +200,7 @@ export default function RealEstate() {
         </Reveal>
       </section>
 
-      <div className="max-w-[1144px] mx-auto px-[clamp(20px,4vw,48px)] pt-14">
+      <div className="max-w-[1344px] mx-auto px-[clamp(20px,4vw,48px)] pt-10 pb-[clamp(76px,8.4vw,124px)]">
         <Callout title="Real estate drops across Melbourne">
           <p className="m-0">
             Every drop is exclusive, with no other advertisers&rsquo; flyers in the run. We work agents&rsquo; patches

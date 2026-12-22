@@ -1,10 +1,12 @@
 "use client";
 
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import { trackEvent } from "../lib/gtag";
 import Reveal from "./Reveal";
+import { QUOTE_PREFILL_EVENT, type QuotePrefill } from "./QuoteBar";
 
 const WHATSAPP_NUMBER = "61402824070";
+const QUANTITIES = [1000, 2500, 5000, 10000, 20000];
 
 export default function QuickQuoteForm({
   heading = "Get a quote with a quick turnaround.",
@@ -17,6 +19,19 @@ export default function QuickQuoteForm({
 }) {
   const [status, setStatus] = useState<"idle" | "sent" | "blocked">("idle");
   const [waUrl, setWaUrl] = useState("");
+  const [flyers, setFlyers] = useState("");
+  const [suburb, setSuburb] = useState("");
+
+  // Answers given in the homepage QuoteBar land here.
+  useEffect(() => {
+    const onPrefill = (e: Event) => {
+      const { suburb, flyers } = (e as CustomEvent<QuotePrefill>).detail;
+      setSuburb(suburb);
+      setFlyers(flyers);
+    };
+    window.addEventListener(QUOTE_PREFILL_EVENT, onPrefill);
+    return () => window.removeEventListener(QUOTE_PREFILL_EVENT, onPrefill);
+  }, []);
 
   function onSubmit(e: React.FormEvent<HTMLFormElement>) {
     e.preventDefault();
@@ -24,9 +39,7 @@ export default function QuickQuoteForm({
     const name = (form.elements.namedItem("name") as HTMLInputElement).value;
     const contact = (form.elements.namedItem("contact") as HTMLInputElement).value;
     const company = (form.elements.namedItem("company") as HTMLInputElement).value;
-    const flyers = (form.elements.namedItem("flyers") as HTMLInputElement).value;
-    const suburb = (form.elements.namedItem("suburb") as HTMLInputElement).value;
-
+    
     const lines = [
       "Hi South East Flyers, I'd like a free quote.",
       `Name: ${name}`,
@@ -59,10 +72,10 @@ export default function QuickQuoteForm({
   }
 
   return (
-    <section id="quote" aria-labelledby="quote-title" className="bg-navy text-white py-[clamp(80px,9vw,120px)] px-[clamp(20px,4vw,48px)]">
-      <div className="max-w-[1144px] mx-auto flex flex-wrap gap-14 gap-x-[88px] items-center">
+    <section id="quote" aria-labelledby="quote-title" className="bg-navy text-white section-pad px-[clamp(20px,4vw,48px)]">
+      <div className="max-w-[1248px] mx-auto flex flex-wrap gap-14 gap-x-[88px] items-center">
         <Reveal className="flex-[1_1_400px] flex flex-col gap-6">
-          <h2 id="quote-title" className="m-0 font-display font-medium text-[clamp(36px,4vw,56px)] leading-[1.08] tracking-[-0.02em]">
+          <h2 id="quote-title" className="m-0 font-display text-[clamp(34px,4.3vw,60px)] leading-[1.08]">
             {heading}
           </h2>
           <p className="m-0 text-[17px] leading-[1.7] text-white/85 max-w-[460px]">{lead}</p>
@@ -106,7 +119,7 @@ export default function QuickQuoteForm({
                   href={waUrl}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="press inline-flex items-center justify-center min-h-[50px] px-6 rounded-full bg-cta text-ink no-underline font-heading font-bold text-base hover:bg-cta-hover transition-colors"
+                  className="press inline-flex items-center justify-center min-h-[50px] px-6 rounded-btn bg-cta text-ink no-underline font-heading font-bold text-base hover:bg-cta-hover transition-colors"
                 >
                   Open WhatsApp
                 </a>
@@ -114,6 +127,21 @@ export default function QuickQuoteForm({
             </div>
           ) : (
             <form onSubmit={onSubmit} className="flex flex-col gap-5">
+              <div role="group" aria-label="Pick a quantity" className="flex flex-wrap gap-2">
+                {QUANTITIES.map((n) => (
+                  <button
+                    key={n}
+                    type="button"
+                    onClick={() => setFlyers(String(n))}
+                    aria-pressed={flyers === String(n)}
+                    className={`press min-h-11 rounded-btn border px-3.5 text-[15px] font-semibold transition-colors ${
+                      flyers === String(n) ? "border-ink bg-ink text-white" : "border-field-border bg-white text-ink hover:border-ink"
+                    }`}
+                  >
+                    {n.toLocaleString("en-AU")}
+                  </button>
+                ))}
+              </div>
               <div className="flex flex-wrap gap-5">
                 <div className="flex-[1_1_200px] flex flex-col gap-2">
                   <label htmlFor="quote-name" className="font-heading text-sm font-semibold">
@@ -167,6 +195,8 @@ export default function QuickQuoteForm({
                     min={1000}
                     step={100}
                     placeholder="e.g. 1000"
+                    value={flyers}
+                    onChange={(e) => setFlyers(e.target.value)}
                     className="min-h-[50px] border border-field-border rounded-input px-3.5 text-base text-ink bg-white focus:outline-none focus:border-navy"
                   />
                 </div>
@@ -180,12 +210,14 @@ export default function QuickQuoteForm({
                   id="quote-suburb"
                   name="suburb"
                   placeholder={suburbHint}
+                  value={suburb}
+                  onChange={(e) => setSuburb(e.target.value)}
                   className="min-h-[50px] border border-field-border rounded-input px-3.5 text-base text-ink bg-white focus:outline-none focus:border-navy"
                 />
               </div>
               <button
                 type="submit"
-                className="press min-h-[54px] rounded-full bg-cta text-ink font-heading font-bold text-base hover:bg-cta-hover transition-colors disabled:opacity-50 mt-1"
+                className="press min-h-[54px] rounded-btn bg-cta text-ink font-heading font-bold text-base hover:bg-cta-hover transition-colors disabled:opacity-50 mt-1"
               >
                 Get a free quote
               </button>

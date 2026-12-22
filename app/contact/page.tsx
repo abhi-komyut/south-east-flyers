@@ -47,8 +47,8 @@ export default function Contact() {
   return (
     <>
       <section className="bg-teal-deep text-white px-[clamp(20px,4vw,48px)] pt-[clamp(64px,7vw,96px)] pb-[clamp(140px,13vw,180px)]">
-        <div className="hero-stagger max-w-[1144px] mx-auto flex flex-col gap-5">
-          <h1 className="m-0 font-display font-medium text-[clamp(40px,4.6vw,62px)] leading-[1.06] tracking-[-0.02em]">
+        <div className="hero-stagger max-w-[1248px] mx-auto flex flex-col gap-5">
+          <h1 className="m-0 font-display text-[clamp(40px,4.6vw,62px)] leading-[1.06]">
             Contact us
           </h1>
           <p className="m-0 text-[clamp(17px,1.4vw,19px)] leading-relaxed text-white/85 max-w-[560px]">
@@ -60,7 +60,7 @@ export default function Contact() {
       </section>
 
       <section className="px-[clamp(20px,4vw,48px)] pb-[clamp(80px,9vw,120px)]">
-        <div className="max-w-[1144px] mx-auto -mt-[110px] flex flex-wrap gap-10 gap-x-16 items-start">
+        <div className="max-w-[1248px] mx-auto -mt-[110px] flex flex-wrap gap-10 gap-x-16 items-start">
           <div className="flex-[1_1_320px] flex flex-col gap-7 pt-[140px]">
             <p className="m-0 text-[17px] leading-[1.7] text-body">
               Whether you need a one-off campaign or ongoing distribution, we&rsquo;re here to help plan your next
@@ -153,7 +153,7 @@ export default function Contact() {
                 <button
                   type="button"
                   onClick={sendOnWhatsApp}
-                  className="press inline-flex items-center gap-2.5 min-h-12 px-[22px] rounded-full border border-navy text-navy font-heading font-semibold text-[15px] hover:bg-navy hover:text-white transition-colors"
+                  className="press inline-flex items-center gap-2.5 min-h-12 px-[22px] rounded-btn border border-navy text-navy font-heading font-semibold text-[15px] hover:bg-navy hover:text-white transition-colors"
                 >
                   <svg className="w-4 h-4" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
                     <path d="M12.04 2c-5.52 0-10 4.48-10 10 0 1.77.46 3.43 1.26 4.87L2 22l5.27-1.38a9.93 9.93 0 004.77 1.22h.01c5.52 0 10-4.48 10-10s-4.48-10-10.01-10zm5.84 14.17c-.25.7-1.45 1.33-2 1.42-.51.08-1.15.11-1.86-.12a16.9 16.9 0 01-1.65-.61c-2.91-1.26-4.8-4.18-4.95-4.38-.14-.2-1.18-1.57-1.18-3 0-1.42.75-2.12 1.01-2.41.26-.28.57-.35.76-.35.19 0 .38 0 .55.01.17.01.41-.07.64.49.25.6.83 2.07.9 2.22.07.15.12.33.02.52-.1.19-.15.3-.3.47-.15.17-.31.37-.44.5-.15.14-.3.3-.13.6.17.3.77 1.27 1.65 2.06 1.14 1.01 2.1 1.33 2.42 1.48.32.15.5.13.7-.08.2-.2.8-.93 1.01-1.26.21-.32.42-.27.7-.16.28.1 1.79.84 2.1 1 .31.15.51.23.59.36.08.13.08.74-.17 1.44z" />
@@ -224,7 +224,7 @@ export default function Contact() {
 
                 <button
                   type="submit"
-                  className="press min-h-[54px] rounded-full bg-cta text-ink font-heading font-bold text-base hover:bg-cta-hover transition-colors disabled:opacity-50"
+                  className="press min-h-[54px] rounded-btn bg-cta text-ink font-heading font-bold text-base hover:bg-cta-hover transition-colors disabled:opacity-50"
                 >
                   Send on WhatsApp
                 </button>

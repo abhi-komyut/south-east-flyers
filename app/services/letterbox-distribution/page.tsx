@@ -142,7 +142,7 @@ export default function LetterboxDistribution() {
         ]}
       />
 
-      <section aria-labelledby="why-title" className="max-w-[1144px] mx-auto px-[clamp(20px,4vw,48px)] py-[clamp(80px,9vw,128px)] flex flex-wrap gap-12 gap-x-[88px] items-stretch">
+      <section aria-labelledby="why-title" className="max-w-[1344px] mx-auto px-[clamp(20px,4vw,48px)] section-pad flex flex-wrap gap-12 gap-x-[88px] items-stretch">
         <Reveal className="flex-[1_1_400px] rounded-card overflow-hidden min-h-[460px]">
           <Image
             src="/images/redesign/delivery-real.jpg"
@@ -153,7 +153,7 @@ export default function LetterboxDistribution() {
           />
         </Reveal>
         <Reveal delay={100} className="flex-[1.15_1_440px] flex flex-col gap-9 justify-center">
-          <h2 id="why-title" className="m-0 font-display font-medium text-[clamp(32px,3.4vw,46px)] leading-[1.1] tracking-[-0.015em]">
+          <h2 id="why-title" className="m-0 font-display text-[clamp(32px,3.4vw,46px)] leading-[1.1]">
             Why choose our letterbox distribution
           </h2>
           <div className="m-0 flex flex-col gap-7">
@@ -172,7 +172,7 @@ export default function LetterboxDistribution() {
         </Reveal>
       </section>
 
-      <div className="max-w-[1144px] mx-auto px-[clamp(20px,4vw,48px)] pb-[clamp(80px,9vw,128px)]">
+      <div className="max-w-[1344px] mx-auto px-[clamp(20px,4vw,48px)] pb-[clamp(80px,9vw,128px)]">
         <Callout title="Exclusive by default">
           <p className="m-0">
             Every drop is exclusive, with no other advertisers&rsquo; flyers in the run. It pairs with{" "}
@@ -192,7 +192,7 @@ export default function LetterboxDistribution() {
         lead="Tell us which suburbs you want to reach and how many flyers you have. We'll put together a free, no-obligation quote."
       />
 
-      <div className="pt-14">
+      <div>
         <Section title="Letterbox drops in Melbourne, priced clearly" first>
           <p>
             If you are comparing letterbox drop advertising or asking what a letterbox drop costs, start with our{" "}

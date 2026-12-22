@@ -11,7 +11,7 @@ Local business owners and marketing managers (real estate agencies, roofers, plu
 
 ## Business facts that constrain design (not just copy)
 - Melbourne-only. Never imply national/Sydney coverage.
-- $200 per 1,000 flyers, 1,000 minimum. Numbers shown must look like real, specific business figures (rounded suburb dwelling counts, "about $X"), never like SaaS pricing-tier cards.
+- From $180 per 1,000 flyers, 1,000 minimum. Numbers shown must look like real, specific business figures (rounded suburb dwelling counts, "about $X"), never like SaaS pricing-tier cards.
 - No invented stats, no animated-counter theatre that renders as "0" to crawlers — numbers must be real and server-rendered.
 - GST is never mentioned anywhere on the site.
 - Proof-of-delivery (GPS tracking, exclusivity) is the entire trust story. The design's job is to make that credible and concrete, not abstract.
@@ -29,9 +29,9 @@ No single named reference site. Trust judgment: closer to a premium local trade/
 
 ## Design principles (see DESIGN.md for the full token/type/spacing system)
 - Primary brand color: teal `#046B6B` (`--color-navy` token name is historical, value is teal). Full palette — `teal-deep`, `ink`, `body`, `muted`, `beige`, `orange`, `orange-hover`, `orange-on-dark`, `required`, `field-border`, `line` — lives in `DESIGN.md`, sourced from the October 2026 redesign.
-- Secondary: true beige `#EDE4D3` (`--color-cream` token), used as section background, not as pure off-white.
+- Secondary: pale grey-green tint `#EEF3F2` (`--color-cream` token, name is historical) for section bands.
 - CTA/accent: orange `#E97B1F`. CTA text is `ink` on orange, never white (white on `#E97B1F` is 2.9:1, fails WCAG AA).
-- Headings: Montserrat (sans, confident/geometric). Body: Roboto Slab (slab serif — deliberate "craft/local-trade" pairing, contrast axis against the sans heading). Display accent: Lora (serif, used for H1s and section H2s).
+- Type: Archivo for everything. Headings weight 650, tight tracking.
 - WCAG AA contrast is non-negotiable: opacity-based white (`white/80`–`/85`) on teal backgrounds, not fixed gray shades.
 - No em dashes in copy, no side-stripe borders, no gradient text, no glassmorphism, no identical card grids as default, no tiny uppercase eyebrow kickers repeated per section, no numbered 01/02/03 scaffolding unless a section is a genuine sequence, no animated counters that render "0" to crawlers.
 

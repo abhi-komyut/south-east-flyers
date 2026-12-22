@@ -81,7 +81,7 @@ export default function BoxHill() {
         ]}
         h1="Flyer Distribution & Letterbox Drops in Box Hill"
         lead="Get your flyers into letterboxes around Box Hill Central and across 3128 with GPS-tracked flyer distribution."
-        image={{ src: "/images/redesign/suburb-map.jpg", alt: "Map of Melbourne's suburbs showing the areas South East Flyers covers" }}
+        image={{ src: "/images/redesign/map-teal.jpg", alt: "Map of Melbourne's suburbs showing the areas South East Flyers covers" }}
       />
 
       <FactsStrip
@@ -132,7 +132,7 @@ export default function BoxHill() {
         </p>
       </Section>
 
-      <div className="max-w-[1144px] mx-auto px-[clamp(20px,4vw,48px)] pt-14">
+      <div className="max-w-[1344px] mx-auto px-[clamp(20px,4vw,48px)] pt-10 pb-[clamp(76px,8.4vw,124px)]">
         <Callout title="Box Hill and nearby suburbs">
           <p className="m-0">
             Every drop is exclusive, with no other advertisers&rsquo; flyers in the run. We also cover Blackburn,

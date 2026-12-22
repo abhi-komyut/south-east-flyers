@@ -9,8 +9,8 @@ export interface FAQItem {
  * Reusable FAQ block that also emits FAQPage JSON-LD for the questions it
  * renders. Keep the answers genuinely useful — the schema mirrors exactly
  * what's on the page, so don't add questions here that aren't shown.
- * Two-column layout: title left, all answers visible on the right (no
- * accordion — nothing here is long enough to need progressive disclosure).
+ * Two-column layout: title left, native <details> on the right (first one
+ * open). Closed answers are still in the server-rendered HTML.
  */
 export default function FAQSection({
   items,
@@ -35,26 +35,26 @@ export default function FAQSection({
   };
 
   return (
-    <section className="py-[clamp(80px,9vw,128px)] px-[clamp(20px,4vw,48px)]">
+    <section className="section-pad px-[clamp(20px,4vw,48px)]">
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
       />
-      <div className="max-w-[1144px] mx-auto flex flex-wrap gap-12 gap-x-[88px]">
+      <div className="max-w-[1248px] mx-auto flex flex-wrap gap-12 gap-x-[88px]">
         <Reveal className="flex-[1_1_300px] flex flex-col gap-[18px]">
-          <h2 className="m-0 font-display font-medium text-[clamp(32px,3.4vw,44px)] leading-[1.1] tracking-[-0.02em]">
+          <h2 className="m-0 font-display text-[clamp(34px,4.3vw,60px)] leading-[1.1]">
             {title}
           </h2>
           {subtitle && <p className="m-0 text-base leading-relaxed text-body">{subtitle}</p>}
         </Reveal>
-        <dl className="flex-[1.6_1_480px] m-0 flex flex-col gap-[30px]">
+        <div className="flex-[1.6_1_480px]">
           {items.map((faq, index) => (
-            <Reveal as="div" key={index} delay={Math.min(index, 4) * 60} className="flex flex-col gap-2.5 pt-[26px] border-t border-line">
-              <dt className="font-heading font-semibold text-lg">{faq.question}</dt>
-              <dd className="m-0 text-base leading-[1.7] text-body">{faq.answer}</dd>
-            </Reveal>
+            <details key={index} open={index === 0} className="faq-item border-t border-field-border last:border-b">
+              <summary className="py-[22px] text-[20px] font-semibold leading-[1.3]">{faq.question}</summary>
+              <p className="m-0 max-w-[68ch] pb-6 text-[17px] leading-[1.65] text-body">{faq.answer}</p>
+            </details>
           ))}
-        </dl>
+        </div>
       </div>
     </section>
   );

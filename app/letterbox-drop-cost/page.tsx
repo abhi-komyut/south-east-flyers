@@ -109,9 +109,9 @@ export default function LetterboxDropCost() {
         </p>
       </Section>
 
-      <div className="max-w-[1144px] mx-auto px-[clamp(20px,4vw,48px)] pt-14">
+      <div className="max-w-[1344px] mx-auto px-[clamp(20px,4vw,48px)] pt-10 pb-[clamp(76px,8.4vw,124px)]">
         <Reveal as="section" className="bg-cream rounded-card p-9 sm:p-16 flex flex-col gap-9">
-          <h2 className="m-0 font-display font-medium text-[clamp(28px,2.8vw,38px)] leading-[1.15]">
+          <h2 className="m-0 font-display text-[clamp(28px,2.8vw,38px)] leading-[1.15]">
             What&rsquo;s included
           </h2>
           <div className="m-0 flex flex-wrap gap-7 gap-x-14">
@@ -185,7 +185,7 @@ export default function LetterboxDropCost() {
         </p>
       </Section>
 
-      <div className="max-w-[1144px] mx-auto px-[clamp(20px,4vw,48px)] pt-14">
+      <div className="max-w-[1344px] mx-auto px-[clamp(20px,4vw,48px)] pt-10 pb-[clamp(76px,8.4vw,124px)]">
         <Callout title="What your quote covers">
           <p className="m-0">
             Every drop is exclusive, with no other advertisers&rsquo; flyers in the run. See how{" "}

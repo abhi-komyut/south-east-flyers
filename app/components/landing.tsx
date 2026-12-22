@@ -3,6 +3,7 @@ import Link from "next/link";
 import Image from "next/image";
 import Breadcrumbs, { type Crumb } from "./Breadcrumbs";
 import Reveal from "./Reveal";
+import LogoSlider from "./LogoSlider";
 
 /**
  * Shared building blocks for SEO landing pages (suburb, industry, hub and
@@ -92,6 +93,8 @@ export function PageHero({
   ctaLabel = "Get a free quote",
   image,
   rightSlot,
+  wide = false,
+  ctas = true,
 }: {
   crumbs?: Crumb[];
   h1: string;
@@ -100,17 +103,20 @@ export function PageHero({
   ctaLabel?: string;
   image?: { src: string; alt: string };
   rightSlot?: React.ReactNode;
+  /** Homepage treatment: larger photo area and headline. */
+  wide?: boolean;
+  /** Set false when a QuoteBar follows the hero. */
+  ctas?: boolean;
 }) {
-  const hasRight = Boolean(image || rightSlot);
 
   if (rightSlot && !image) {
     return (
       <section className="bg-teal-deep text-white px-[clamp(20px,4vw,48px)] py-10 sm:py-[clamp(40px,5vw,64px)]">
-        <div className="max-w-[1144px] mx-auto flex flex-col gap-10">
+        <div className="max-w-[1248px] mx-auto flex flex-col gap-10">
           {crumbs && <Breadcrumbs items={crumbs} />}
           <div className="flex flex-wrap gap-12 gap-x-20 items-center">
             <div className="hero-stagger flex-[1.1_1_440px] flex flex-col gap-6">
-              <h1 className="m-0 font-display font-medium text-[clamp(40px,4.6vw,62px)] leading-[1.06] tracking-[-0.02em]">
+              <h1 className="m-0 font-display text-[clamp(40px,4.6vw,62px)] leading-[1.06]">
                 {h1}
               </h1>
               <p className="m-0 text-[clamp(17px,1.4vw,19px)] leading-relaxed text-white/85 max-w-[520px]">{lead}</p>
@@ -119,13 +125,13 @@ export function PageHero({
                 <Link
                   href="/contact"
                   data-quote-cta
-                  className="press inline-flex items-center min-h-[54px] px-[30px] rounded-full bg-cta text-ink no-underline font-heading font-bold text-base hover:bg-cta-hover transition-colors"
+                  className="press inline-flex items-center min-h-[54px] px-[30px] rounded-btn bg-cta text-ink no-underline font-heading font-bold text-base hover:bg-cta-hover transition-colors"
                 >
                   {ctaLabel}
                 </Link>
                 <a
                   href={PHONE_TEL}
-                  className="press inline-flex items-center min-h-[54px] px-[26px] rounded-full border border-white/55 text-white no-underline font-heading font-semibold text-base [font-variant-numeric:tabular-nums] hover:bg-white/10 transition-colors"
+                  className="press inline-flex items-center min-h-[54px] px-[26px] rounded-btn border border-white/55 text-white no-underline font-heading font-semibold text-base [font-variant-numeric:tabular-nums] hover:bg-white/10 transition-colors"
                 >
                   Call {PHONE_DISPLAY}
                 </a>
@@ -139,40 +145,56 @@ export function PageHero({
   }
 
   return (
-    <section className="flex flex-wrap bg-teal-deep text-white">
-      <div
-        className={`flex justify-end px-[clamp(20px,4vw,64px)] sm:px-[clamp(20px,4vw,64px)] py-10 sm:py-[clamp(72px,9vw,120px)] ${
-          hasRight ? "flex-[1_1_560px] pb-[clamp(72px,9vw,160px)]" : "flex-1 pb-10 sm:pb-[clamp(72px,9vw,120px)]"
-        }`}
-      >
-        <div className={`hero-stagger w-full flex flex-col gap-6 ${hasRight ? "max-w-[600px]" : "max-w-3xl"}`}>
-          {crumbs && <Breadcrumbs items={crumbs} />}
-          <h1 className="m-0 font-display font-medium text-[clamp(40px,4.6vw,64px)] leading-[1.06] tracking-[-0.02em]">
-            {h1}
-          </h1>
-          <p className="m-0 text-[clamp(17px,1.4vw,19px)] leading-relaxed text-white/85 max-w-[540px]">{lead}</p>
-          {tagline && <p className="m-0 font-heading font-semibold text-base text-cta-on-dark">{tagline}</p>}
-          <div className="flex flex-wrap items-center gap-3.5">
-            <Link
-              href="/contact"
-              data-quote-cta
-              className="press inline-flex items-center min-h-[54px] px-[30px] rounded-full bg-cta text-ink no-underline font-heading font-bold text-base hover:bg-cta-hover transition-colors"
+    <section
+      {...(image ? { "data-hero-photo": "" } : {})}
+      className={`relative overflow-clip bg-teal-deep text-white ${wide ? "hero-wide" : ""}`}
+    >
+      <div className="relative z-[1] px-[clamp(20px,4vw,48px)]">
+        <div
+          className={`mx-auto flex max-w-[1248px] flex-col justify-center ${
+            image
+              ? `pt-[clamp(128px,11vw,168px)] pb-12 min-[901px]:pb-[140px] ${wide ? "min-[901px]:min-h-[764px]" : "min-[901px]:min-h-[620px]"}`
+              : "pt-[clamp(56px,6vw,88px)] pb-[clamp(72px,8vw,120px)]"
+          }`}
+        >
+          <div className={`hero-stagger flex flex-col gap-6 ${wide ? "max-w-[720px]" : image ? "max-w-[600px]" : "max-w-[860px]"}`}>
+            {crumbs && <Breadcrumbs items={crumbs} />}
+            <h1
+              className={`m-0 font-display leading-[1.0] ${
+                wide ? "text-[clamp(38px,4.9vw,70px)]" : "text-[clamp(38px,4.7vw,68px)]"
+              }`}
             >
-              {ctaLabel}
-            </Link>
-            <a
-              href={PHONE_TEL}
-              className="press inline-flex items-center min-h-[54px] px-[26px] rounded-full border border-white/55 text-white no-underline font-heading font-semibold text-base [font-variant-numeric:tabular-nums] hover:bg-white/10 transition-colors"
-            >
-              Call {PHONE_DISPLAY}
-            </a>
+              {h1}
+            </h1>
+            <p className={`m-0 text-white/90 ${wide ? "max-w-[600px] text-[17px] leading-[1.65]" : "max-w-[520px] text-[clamp(17px,1.45vw,21px)] leading-[1.55]"}`}>{lead}</p>
+            {tagline && <p className="m-0 text-[17px] font-semibold">{tagline}</p>}
+            {ctas && (
+              <div className="flex flex-wrap items-center gap-3">
+                <Link
+                  href="/contact"
+                  data-quote-cta
+                  className="press inline-flex min-h-[56px] items-center rounded-btn bg-cta px-[28px] text-[17px] font-bold text-ink no-underline transition-colors hover:bg-cta-hover"
+                >
+                  {ctaLabel}
+                </Link>
+                <a
+                  href={PHONE_TEL}
+                  className="press inline-flex min-h-[56px] items-center rounded-btn border border-white/70 px-[24px] text-[17px] font-semibold text-white no-underline transition-colors [font-variant-numeric:tabular-nums] hover:bg-white/10"
+                >
+                  Call {PHONE_DISPLAY}
+                </a>
+              </div>
+            )}
           </div>
         </div>
       </div>
       {image && (
-        <div className="flex-[1_1_480px] relative min-h-[clamp(320px,40vw,620px)] bg-teal-deep/10 overflow-hidden">
-          <Image src={image.src} alt={image.alt} fill sizes="(min-width: 1024px) 50vw, 100vw" className="object-cover" priority />
-        </div>
+        <>
+          <div className="hero-photo overflow-hidden">
+            <Image src={image.src} alt={image.alt} fill sizes={wide ? "(min-width: 901px) 88vw, 100vw" : "(min-width: 901px) 62vw, 100vw"} className="object-cover object-[50%_28%]" priority />
+          </div>
+          <div className="hero-scrim" aria-hidden="true" />
+        </>
       )}
     </section>
   );
@@ -186,7 +208,7 @@ export function PageHero({
 export function FactsStrip({ stats }: { stats: { value: string; label: string }[] }) {
   return (
     <section aria-label="At a glance" className="relative z-[2] px-[clamp(20px,4vw,48px)]">
-      <div className="max-w-[1144px] mx-auto -mt-20 bg-white rounded-card shadow-[0_24px_48px_-28px_rgba(4,60,60,0.45)] flex flex-wrap">
+      <div className="max-w-[1248px] mx-auto -mt-[76px] bg-white rounded-card shadow-[0_24px_48px_-28px_rgba(4,60,60,0.45)] flex flex-wrap">
         {stats.map((s, i) => (
           <div
             key={s.label}
@@ -194,7 +216,7 @@ export function FactsStrip({ stats }: { stats: { value: string; label: string }[
               i === 0 ? "flex-[1.3_1_260px] bg-cream/55 rounded-l-card" : "flex-[1_1_230px] border-l border-line"
             }`}
           >
-            <p className="m-0 font-display font-medium text-[clamp(40px,4.2vw,56px)] leading-[1.02] tracking-[-0.01em] text-navy [font-variant-numeric:tabular-nums]">
+            <p className="m-0 font-display text-[clamp(40px,4.2vw,56px)] leading-[1] text-navy [font-variant-numeric:tabular-nums]">
               {s.value}
             </p>
             <p className="m-0 text-[15px] leading-snug text-muted">{s.label}</p>
@@ -207,9 +229,9 @@ export function FactsStrip({ stats }: { stats: { value: string; label: string }[
 
 /** Sitewide proof strip (docs/seo/sef-page-build-context.md, section 2a). */
 /**
- * Editorial content section: H2 stacked above the body, with a hairline
- * top border between sections. Pass `first` on the first section in an
- * article to drop that border and its top padding.
+ * Editorial content section: H2 left, copy right (stacked on mobile), with a
+ * hairline between sections. Pass `first` on the first section after a hero
+ * or a coloured band to drop the hairline and get the larger top gap.
  */
 export function Section({
   title,
@@ -221,23 +243,22 @@ export function Section({
   first?: boolean;
 }) {
   return (
-    <Reveal
-      as="section"
-      className={`max-w-[1144px] mx-auto px-[clamp(20px,4vw,48px)] flex flex-col gap-3 ${first ? "" : "pt-14 border-t border-line"}`}
-    >
-      <h2 className="m-0 font-display font-medium text-[clamp(28px,2.8vw,38px)] leading-[1.15] tracking-[-0.02em]">
-        {title}
-      </h2>
-      <div className="max-w-[68ch] flex flex-col gap-[18px] text-[17px] leading-[1.75] text-body">
-        {children}
-      </div>
-    </Reveal>
+    <section className="px-[clamp(20px,4vw,48px)]">
+      <Reveal
+        className={`mx-auto grid max-w-[1248px] gap-x-[88px] gap-y-5 lg:grid-cols-[minmax(0,0.8fr)_minmax(0,1.2fr)] ${
+          first ? "pt-[clamp(76px,8.4vw,124px)]" : "border-t border-line pt-[clamp(48px,5vw,76px)]"
+        } pb-[clamp(48px,5vw,76px)]`}
+      >
+        <h2 className="m-0 font-display text-[clamp(28px,3vw,42px)] leading-[1.1]">{title}</h2>
+        <div className="flex max-w-[68ch] flex-col gap-[18px] text-[18px] leading-[1.65] text-body">{children}</div>
+      </Reveal>
+    </section>
   );
 }
 
 /**
- * Beige callout panel for cost breakdowns and "what you need to
- * provide" blocks: title + big Lora figures on the left, a paragraph
+ * Tinted callout panel for cost breakdowns and "what you need to
+ * provide" blocks: title + big figures on the left, a paragraph
  * on the right.
  */
 export function Callout({
@@ -255,7 +276,7 @@ export function Callout({
       className="bg-cream rounded-card p-9 sm:p-16 flex flex-wrap gap-8 gap-x-[72px] items-start"
     >
       <div className="flex-[1_1_300px] flex flex-col gap-[22px]">
-        <h2 className="m-0 font-display font-medium text-[clamp(28px,2.8vw,38px)] leading-[1.15]">{title}</h2>
+        <h2 className="m-0 font-display text-[clamp(28px,2.8vw,38px)] leading-[1.15]">{title}</h2>
         {figures && (
           <div className="flex flex-wrap gap-7 gap-x-12">
             {figures.map((f) => (
@@ -275,7 +296,7 @@ export function Callout({
 }
 
 /**
- * Dark teal band of numbered steps, used for "How it works" and
+ * Tinted band of numbered steps, used for "How it works" and
  * service-specific process explanations. The numbering is legitimate
  * here since each list genuinely is an ordered sequence.
  */
@@ -287,22 +308,16 @@ export function StepsBand({
   steps: { title: string; body: React.ReactNode }[];
 }) {
   return (
-    <section className="bg-teal-deep text-white py-[clamp(72px,8vw,112px)] px-[clamp(20px,4vw,48px)]">
-      <div className="max-w-[1144px] mx-auto flex flex-col gap-12">
-        <Reveal>
-          <h2 className="m-0 font-display font-medium text-[clamp(32px,3.4vw,44px)] leading-[1.1] tracking-[-0.02em] max-w-[620px]">
-            {title}
-          </h2>
-        </Reveal>
-        <ol className="list-none m-0 p-0 flex flex-wrap gap-9 gap-x-8">
+    <section className="section-pad bg-cream px-[clamp(20px,4vw,48px)]">
+      <div className="mx-auto flex max-w-[1248px] flex-col gap-[clamp(36px,4vw,56px)]">
+        <h2 className="m-0 max-w-[760px] font-display text-[clamp(34px,4.3vw,60px)] leading-[1.04]">{title}</h2>
+        <ol className="steps-row m-0 grid list-none gap-x-8 gap-y-9 p-0 sm:grid-cols-2 lg:grid-cols-[repeat(auto-fit,minmax(200px,1fr))]">
           {steps.map((s, i) => (
-            <Reveal as="li" key={s.title} delay={i * 80} className="flex-[1_1_220px] flex flex-col gap-3.5 pt-[22px] border-t border-white/20">
-              <span className="font-display text-[22px] text-cta-on-dark [font-variant-numeric:tabular-nums]">
-                {String(i + 1).padStart(2, "0")}
-              </span>
-              <h3 className="m-0 font-heading font-semibold text-[19px] leading-snug">{s.title}</h3>
-              <p className="m-0 text-base leading-relaxed text-white/85">{s.body}</p>
-            </Reveal>
+            <li key={s.title} className="step-line flex flex-col gap-2.5 pt-[22px]">
+              <span className="font-display text-[54px] leading-none text-navy">{String(i + 1).padStart(2, "0")}</span>
+              <h3 className="m-0 mt-2.5 text-[20px] font-semibold leading-[1.25]">{s.title}</h3>
+              <p className="m-0 text-[17px] leading-[1.55] text-body">{s.body}</p>
+            </li>
           ))}
         </ol>
       </div>
@@ -395,15 +410,15 @@ export function LogoWall({
   logos?: { src: string; alt: string; height: number }[];
 }) {
   return (
-    <section aria-label={heading} className="py-[88px] px-[clamp(20px,4vw,48px)]">
-      <div className="max-w-[1144px] mx-auto flex flex-col items-center gap-10">
-        <h2 className="m-0 font-heading font-semibold text-[15px] sm:text-base text-ink/90 text-center">{heading}</h2>
-        <Reveal className="flex flex-wrap justify-center items-center gap-x-16 gap-y-9 opacity-[0.82]">
-          {logos.map((l) => (
-            <Image key={l.alt} src={l.src} alt={l.alt} width={160} height={l.height} style={{ height: l.height, width: "auto" }} />
-          ))}
-        </Reveal>
+    <section aria-label={heading} className="pt-[clamp(56px,6vw,84px)]">
+      <div className="px-[clamp(20px,4vw,48px)]">
+        <p className="mx-auto mb-7 flex min-h-11 max-w-[1248px] items-center pr-16 font-semibold">
+          <span>
+            {heading}
+          </span>
+        </p>
       </div>
+      <LogoSlider logos={logos} />
     </section>
   );
 }

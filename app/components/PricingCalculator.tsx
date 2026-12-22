@@ -26,7 +26,7 @@ export default function PricingCalculator() {
             type="button"
             onClick={() => setIndex(i)}
             aria-pressed={i === index}
-            className={`press min-h-11 px-[18px] rounded-full font-heading font-semibold text-sm [font-variant-numeric:tabular-nums] border transition-colors ${
+            className={`press min-h-11 px-[18px] rounded-btn font-heading font-semibold text-sm [font-variant-numeric:tabular-nums] border transition-colors ${
               i === index ? "bg-navy text-white border-navy" : "bg-white text-ink border-field-border hover:border-navy"
             }`}
           >

@@ -37,7 +37,7 @@ export default function ClientFilter({ heading }: { heading: string }) {
   return (
     <div className="flex flex-col gap-9">
       <div className="flex flex-wrap justify-between items-center gap-5">
-        <h2 className="m-0 font-display font-medium text-[clamp(30px,3vw,40px)] leading-[1.1]">{heading}</h2>
+        <h2 className="m-0 font-display text-[clamp(30px,3vw,40px)] leading-[1.1]">{heading}</h2>
         <div role="group" aria-label="Filter by industry" className="flex flex-wrap gap-2.5">
           {TABS.map((t) => (
             <button
@@ -45,7 +45,7 @@ export default function ClientFilter({ heading }: { heading: string }) {
               type="button"
               onClick={() => setFilter(t.key)}
               aria-pressed={filter === t.key}
-              className={`press min-h-11 px-[18px] rounded-full font-heading font-semibold text-sm border transition-colors ${
+              className={`press min-h-11 px-[18px] rounded-btn font-heading font-semibold text-sm border transition-colors ${
                 filter === t.key ? "bg-navy text-white border-navy" : "bg-white text-ink border-field-border hover:border-navy"
               }`}
             >

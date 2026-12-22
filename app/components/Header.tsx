@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import Image from "next/image";
-import { useRef, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 
 const serviceLinks = [
   { href: "/services/flyer-distribution", label: "Flyer distribution" },
@@ -25,7 +25,15 @@ export default function Header() {
   const [open, setOpen] = useState(false);
   const [servicesOpen, setServicesOpen] = useState(false);
   const [mobileServicesOpen, setMobileServicesOpen] = useState(false);
+  const [scrolled, setScrolled] = useState(false);
   const servicesButtonRef = useRef<HTMLButtonElement>(null);
+
+  useEffect(() => {
+    const onScroll = () => setScrolled(window.scrollY > 24);
+    onScroll();
+    window.addEventListener("scroll", onScroll, { passive: true });
+    return () => window.removeEventListener("scroll", onScroll);
+  }, []);
 
   const closeMobile = () => {
     setOpen(false);
@@ -33,20 +41,20 @@ export default function Header() {
   };
 
   return (
-    <header className="sticky top-0 z-40 bg-white border-b border-line font-sans text-ink">
-      <div className="max-w-[1240px] mx-auto flex items-center gap-7 min-h-[76px] px-[clamp(20px,4vw,48px)] py-3.5">
+    <header className={`site-header sticky top-0 z-40 bg-teal-deep text-white transition-colors duration-300 ${scrolled || open ? "is-solid" : ""}`}>
+      <div className="max-w-[1344px] mx-auto flex items-center gap-7 min-h-[76px] px-[clamp(20px,4vw,48px)] py-3.5">
         <Link href="/" aria-label="South East Flyers home" className="flex items-center shrink-0">
           <Image
             src="/images/redesign/sef-logo.png"
             alt="South East Flyers and Marketing Solutions"
             width={820}
             height={188}
-            className="h-[42px] w-auto"
+            className="h-[42px] w-auto brightness-0 invert"
             priority
           />
         </Link>
 
-        <nav aria-label="Main" className="lg:flex hidden items-center gap-6 font-heading text-sm font-semibold ml-3">
+        <nav aria-label="Main" className="lg:flex hidden items-center gap-6 font-heading text-[15px] font-medium ml-3">
           <div
             className="relative"
             onMouseEnter={() => setServicesOpen(true)}
@@ -67,7 +75,7 @@ export default function Header() {
               aria-haspopup="true"
               aria-expanded={servicesOpen}
               onClick={() => setServicesOpen((v) => !v)}
-              className="flex items-center gap-1 text-ink no-underline hover:text-navy transition-colors"
+              className="flex items-center gap-1 min-h-11 text-white no-underline hover:text-white/75 transition-colors"
             >
               Services
               <svg
@@ -93,7 +101,7 @@ export default function Header() {
                       <Link
                         href={s.href}
                         onClick={() => setServicesOpen(false)}
-                        className="block px-3.5 py-2.5 rounded-[10px] text-ink no-underline hover:bg-cream hover:text-navy transition-colors"
+                        className="block px-3.5 py-2.5 rounded-input text-ink no-underline hover:bg-cream hover:text-navy transition-colors"
                       >
                         {s.label}
                       </Link>
@@ -105,7 +113,7 @@ export default function Header() {
           </div>
 
           {navLinks.map((l) => (
-            <Link key={l.href} href={l.href} className="text-ink no-underline hover:text-navy transition-colors">
+            <Link key={l.href} href={l.href} className="text-white no-underline hover:text-white/75 transition-colors">
               {l.label}
             </Link>
           ))}
@@ -114,9 +122,9 @@ export default function Header() {
         <div className="ml-auto flex items-center gap-4">
           <a
             href="tel:0402824070"
-            className="hidden lg:flex items-center gap-2 text-ink no-underline font-heading font-semibold text-sm [font-variant-numeric:tabular-nums] hover:text-navy transition-colors"
+            className="hidden lg:flex items-center gap-2 text-white no-underline font-heading font-semibold text-[15px] [font-variant-numeric:tabular-nums] hover:text-white/75 transition-colors"
           >
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" className="text-navy shrink-0" stroke="currentColor" strokeWidth={1.8} strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" className="shrink-0" stroke="currentColor" strokeWidth={1.8} strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
               <path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z" />
             </svg>
             0402 824 070
@@ -124,7 +132,7 @@ export default function Header() {
           <Link
             href="/contact"
             data-quote-cta
-            className="press inline-flex items-center min-h-11 px-[22px] rounded-full bg-cta text-ink no-underline font-heading font-bold text-sm whitespace-nowrap hover:bg-cta-hover transition-colors"
+            className="press hidden sm:inline-flex items-center min-h-11 px-[20px] rounded-btn bg-white text-ink no-underline font-heading font-bold text-sm whitespace-nowrap hover:bg-cream transition-colors"
           >
             Get a free quote
           </Link>
@@ -134,7 +142,7 @@ export default function Header() {
             aria-expanded={open}
             aria-controls="mobile-nav"
             aria-label={open ? "Close menu" : "Menu"}
-            className="lg:hidden flex items-center justify-center w-11 h-11 rounded-full border border-field-border bg-white text-ink"
+            className="lg:hidden flex items-center justify-center w-11 h-11 rounded-btn border border-white/70 bg-transparent text-white"
           >
             <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="round" aria-hidden="true">
               {open ? <path d="M6 6l12 12M18 6L6 18" /> : <path d="M4 7h16M4 12h16M4 17h16" />}
@@ -144,7 +152,7 @@ export default function Header() {
       </div>
 
       <div
-        className={`mobile-menu-panel lg:hidden border-t border-line ${open ? "is-open" : ""}`}
+        className={`mobile-menu-panel lg:hidden ${open ? "is-open" : ""}`}
         inert={!open}
       >
         <div className="overflow-hidden">
@@ -154,7 +162,7 @@ export default function Header() {
               aria-expanded={mobileServicesOpen}
               aria-controls="mobile-services"
               onClick={() => setMobileServicesOpen((v) => !v)}
-              className="flex items-center justify-between w-full text-ink no-underline py-3 min-h-11"
+              className="flex items-center justify-between w-full text-white no-underline py-3 min-h-11"
             >
               Services
               <svg
@@ -173,13 +181,13 @@ export default function Header() {
               </svg>
             </button>
             {mobileServicesOpen && (
-              <ul id="mobile-services" className="list-none m-0 pl-3 flex flex-col border-l border-line ml-1 mb-1">
+              <ul id="mobile-services" className="list-none m-0 pl-3 flex flex-col border-l border-white/25 ml-1 mb-1">
                 {serviceLinks.map((s) => (
                   <li key={s.href}>
                     <Link
                       href={s.href}
                       onClick={closeMobile}
-                      className="block text-ink no-underline py-2.5 min-h-11 text-[15px] font-semibold"
+                      className="block text-white no-underline py-2.5 min-h-11 text-[15px] font-semibold"
                     >
                       {s.label}
                     </Link>
@@ -188,11 +196,11 @@ export default function Header() {
               </ul>
             )}
             {navLinks.map((l) => (
-              <Link key={l.href} href={l.href} onClick={closeMobile} className="text-ink no-underline py-3 min-h-11">
+              <Link key={l.href} href={l.href} onClick={closeMobile} className="text-white no-underline py-3 min-h-11">
                 {l.label}
               </Link>
             ))}
-            <a href="tel:0402824070" onClick={closeMobile} className="text-navy no-underline py-3 min-h-11 [font-variant-numeric:tabular-nums]">
+            <a href="tel:0402824070" onClick={closeMobile} className="text-white no-underline py-3 min-h-11 [font-variant-numeric:tabular-nums]">
               Call 0402 824 070
             </a>
           </nav>

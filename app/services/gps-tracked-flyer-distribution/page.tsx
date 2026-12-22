@@ -94,7 +94,7 @@ export default function GpsTrackedFlyerDistribution() {
         h1="GPS-tracked flyer distribution"
         lead="Get your flyers into letterboxes with GPS-tracked flyer distribution, and a Strava report of every street covered."
         tagline="You provide the flyers. We handle the distribution, and show you where it went."
-        image={{ src: "/images/redesign/gps-strava.jpg", alt: "Three phone screens showing Strava route maps recorded during a South East Flyers letterbox run" }}
+        image={{ src: "/images/redesign/delivery-real.jpg", alt: "A South East Flyers walker posting a flyer into a brick letterbox at number 51" }}
       />
 
       <Section title="How our GPS tracking works" first>
@@ -120,7 +120,7 @@ export default function GpsTrackedFlyerDistribution() {
         </p>
       </Section>
 
-      <section aria-labelledby="see-title" className="max-w-[1144px] mx-auto px-[clamp(20px,4vw,48px)] py-[clamp(80px,9vw,128px)] flex flex-wrap gap-12 gap-x-[88px] items-stretch">
+      <section aria-labelledby="see-title" className="max-w-[1344px] mx-auto px-[clamp(20px,4vw,48px)] section-pad flex flex-wrap gap-12 gap-x-[88px] items-stretch">
         <Reveal className="flex-[1_1_400px] rounded-card overflow-hidden min-h-[460px]">
           <Image
             src="/images/redesign/walker-street.jpg"
@@ -131,7 +131,7 @@ export default function GpsTrackedFlyerDistribution() {
           />
         </Reveal>
         <Reveal delay={100} className="flex-[1.15_1_440px] flex flex-col gap-9 justify-center">
-          <h2 id="see-title" className="m-0 font-display font-medium text-[clamp(32px,3.4vw,46px)] leading-[1.1] tracking-[-0.015em]">
+          <h2 id="see-title" className="m-0 font-display text-[clamp(32px,3.4vw,46px)] leading-[1.1]">
             What you can see
           </h2>
           <dl className="m-0 flex flex-col gap-7">
@@ -150,7 +150,7 @@ export default function GpsTrackedFlyerDistribution() {
         </Reveal>
       </section>
 
-      <div className="max-w-[1144px] mx-auto px-[clamp(20px,4vw,48px)] pb-[clamp(80px,9vw,128px)]">
+      <div className="max-w-[1344px] mx-auto px-[clamp(20px,4vw,48px)] pb-[clamp(80px,9vw,128px)]">
         <Callout title="Proof with every drop">
           <p className="m-0">
             Every drop is exclusive, with no other advertisers&rsquo; flyers in the run, and GPS-tracked so you see the

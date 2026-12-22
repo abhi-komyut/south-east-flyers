@@ -42,9 +42,9 @@ export default function PortfolioContent() {
   return (
     <>
       <section aria-labelledby="page-title" className="bg-teal-deep text-white px-[clamp(20px,4vw,48px)] py-[clamp(64px,7vw,104px)]">
-        <div className="max-w-[1144px] mx-auto flex flex-wrap gap-12 gap-x-[88px] items-end">
+        <div className="max-w-[1248px] mx-auto flex flex-wrap gap-12 gap-x-[88px] items-end">
           <div className="hero-stagger flex-[1.3_1_460px] flex flex-col gap-[22px]">
-            <h1 id="page-title" className="m-0 font-display font-medium text-[clamp(40px,4.6vw,62px)] leading-[1.06] tracking-[-0.02em]">
+            <h1 id="page-title" className="m-0 font-display text-[clamp(40px,4.6vw,62px)] leading-[1.06]">
               Our clients
             </h1>
             <p className="m-0 text-[clamp(17px,1.4vw,19px)] leading-relaxed text-white/85 max-w-[560px]">
@@ -69,16 +69,16 @@ export default function PortfolioContent() {
         </div>
       </section>
 
-      <section aria-label="Trusted by Melbourne businesses" className="bg-cream px-[clamp(20px,4vw,48px)] py-[clamp(72px,8vw,112px)]">
-        <div className="max-w-[1144px] mx-auto">
+      <section aria-label="Trusted by Melbourne businesses" className="bg-cream px-[clamp(20px,4vw,48px)] section-pad">
+        <div className="max-w-[1248px] mx-auto">
           <ClientFilter heading="Trusted by Melbourne businesses" />
         </div>
       </section>
 
-      <section aria-labelledby="how-title" className="px-[clamp(20px,4vw,48px)] py-[clamp(80px,9vw,120px)]">
-        <div className="max-w-[1144px] mx-auto flex flex-col gap-12">
+      <section aria-labelledby="how-title" className="px-[clamp(20px,4vw,48px)] section-pad">
+        <div className="max-w-[1248px] mx-auto flex flex-col gap-12">
           <Reveal className="flex flex-col gap-3.5">
-            <h2 id="how-title" className="m-0 font-display font-medium text-[clamp(30px,3.2vw,44px)] leading-[1.1]">
+            <h2 id="how-title" className="m-0 font-display text-[clamp(30px,3.2vw,44px)] leading-[1.1]">
               How it works
             </h2>
             <p className="m-0 text-[17px] text-body">Three simple steps from quote to campaign report.</p>
@@ -96,7 +96,7 @@ export default function PortfolioContent() {
       </section>
 
       <section aria-labelledby="commit-title" className="px-[clamp(20px,4vw,48px)] pb-[clamp(80px,9vw,120px)]">
-        <div className="max-w-[1144px] mx-auto flex flex-wrap gap-12 gap-x-[88px] items-center">
+        <div className="max-w-[1248px] mx-auto flex flex-wrap gap-12 gap-x-[88px] items-center">
           <Reveal className="flex-[1_1_400px] rounded-card overflow-hidden h-[520px]">
             <Image
               src="/images/redesign/walker-ebike.jpg"
@@ -107,7 +107,7 @@ export default function PortfolioContent() {
             />
           </Reveal>
           <Reveal delay={100} className="flex-[1.1_1_420px] flex flex-col gap-[30px]">
-            <h2 id="commit-title" className="m-0 font-display font-medium text-[clamp(30px,3.2vw,44px)] leading-[1.1]">
+            <h2 id="commit-title" className="m-0 font-display text-[clamp(30px,3.2vw,44px)] leading-[1.1]">
               Our commitment to quality
             </h2>
             <dl className="m-0 flex flex-col gap-6">
@@ -122,10 +122,10 @@ export default function PortfolioContent() {
         </div>
       </section>
 
-      <section aria-labelledby="cta-title" className="bg-navy text-white px-[clamp(20px,4vw,48px)] py-[clamp(72px,8vw,112px)]">
-        <Reveal className="max-w-[1144px] mx-auto flex flex-wrap gap-8 gap-x-16 items-center justify-between">
+      <section aria-labelledby="cta-title" className="bg-navy text-white px-[clamp(20px,4vw,48px)] section-pad">
+        <Reveal className="max-w-[1248px] mx-auto flex flex-wrap gap-8 gap-x-16 items-center justify-between">
           <div className="flex-[1_1_480px] flex flex-col gap-4">
-            <h2 id="cta-title" className="m-0 font-display font-medium text-[clamp(32px,3.6vw,50px)] leading-[1.08]">
+            <h2 id="cta-title" className="m-0 font-display text-[clamp(32px,3.6vw,50px)] leading-[1.08]">
               Join our growing client list
             </h2>
             <p className="m-0 text-[17px] leading-[1.7] text-white/85 max-w-[520px]">
@@ -142,13 +142,13 @@ export default function PortfolioContent() {
             <Link
               href="/contact"
               data-quote-cta
-              className="press inline-flex items-center min-h-[54px] px-[30px] rounded-full bg-cta text-ink no-underline font-heading font-bold text-base hover:bg-cta-hover transition-colors"
+              className="press inline-flex items-center min-h-[54px] px-[30px] rounded-btn bg-cta text-ink no-underline font-heading font-bold text-base hover:bg-cta-hover transition-colors"
             >
               Get a free quote
             </Link>
             <a
               href="tel:+61402824070"
-              className="press inline-flex items-center min-h-[54px] px-[26px] rounded-full border border-white/60 text-white no-underline font-heading font-semibold text-base [font-variant-numeric:tabular-nums] hover:bg-white/10 transition-colors"
+              className="press inline-flex items-center min-h-[54px] px-[26px] rounded-btn border border-white/60 text-white no-underline font-heading font-semibold text-base [font-variant-numeric:tabular-nums] hover:bg-white/10 transition-colors"
             >
               Call 0402 824 070
             </a>

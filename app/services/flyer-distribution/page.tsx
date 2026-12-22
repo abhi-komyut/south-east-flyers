@@ -134,7 +134,7 @@ export default function FlyerDistribution() {
         ]}
       />
 
-      <section aria-labelledby="get-title" className="max-w-[1144px] mx-auto px-[clamp(20px,4vw,48px)] py-[clamp(80px,9vw,128px)] flex flex-wrap gap-12 gap-x-[88px] items-stretch">
+      <section aria-labelledby="get-title" className="max-w-[1344px] mx-auto px-[clamp(20px,4vw,48px)] section-pad flex flex-wrap gap-12 gap-x-[88px] items-stretch">
         <Reveal className="flex-[1_1_400px] rounded-card overflow-hidden min-h-[460px]">
           <Image
             src="/images/redesign/walker-ebike.jpg"
@@ -145,7 +145,7 @@ export default function FlyerDistribution() {
           />
         </Reveal>
         <Reveal delay={100} className="flex-[1.15_1_440px] flex flex-col gap-9 justify-center">
-          <h2 id="get-title" className="m-0 font-display font-medium text-[clamp(32px,3.4vw,46px)] leading-[1.1] tracking-[-0.015em]">
+          <h2 id="get-title" className="m-0 font-display text-[clamp(32px,3.4vw,46px)] leading-[1.1]">
             What you get
           </h2>
           <div className="m-0 flex flex-col gap-7">
@@ -164,7 +164,7 @@ export default function FlyerDistribution() {
         </Reveal>
       </section>
 
-      <div className="max-w-[1144px] mx-auto px-[clamp(20px,4vw,48px)] pb-[clamp(80px,9vw,128px)]">
+      <div className="max-w-[1344px] mx-auto px-[clamp(20px,4vw,48px)] pb-[clamp(80px,9vw,128px)]">
         <Callout title="Starting a flyer run">
           <p className="m-0">
             Every drop is exclusive, with no other advertisers&rsquo; flyers in the run. You provide the printed flyers
@@ -185,7 +185,7 @@ export default function FlyerDistribution() {
         lead="Tell us your target suburbs and flyer quantity for a free, no-obligation quote."
       />
 
-      <div className="pt-14">
+      <div>
         <Section title="Flyer delivery and leaflet distribution" first>
           <p>
             Flyer delivery, flyer distribution and leaflet distribution are the same operational service here: you

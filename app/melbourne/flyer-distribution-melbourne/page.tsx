@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import QuickQuoteForm from "../../components/QuickQuoteForm";
+import SuburbFinder from "../../components/SuburbFinder";
 import FAQSection from "../../components/FAQSection";
 import {
   buildMeta,
@@ -279,7 +280,13 @@ export default function FlyerDistributionMelbourne() {
         </p>
       </Section>
 
-      <Section title="GPS-tracked drops across the suburbs we cover">
+      <section aria-label="Suburb map" className="section-pad bg-teal-deep text-white px-[clamp(20px,4vw,48px)]">
+        <div className="max-w-[1248px] mx-auto">
+          <SuburbFinder titleId="map" />
+        </div>
+      </section>
+
+      <Section title="GPS-tracked drops across the suburbs we cover" first>
         <p>
           A suburb drop works best when you can see where the run went. Every South East Flyers drop is exclusive,
           never bundled with other advertisers, and recorded so you get a street-by-street report. If you only need a
@@ -347,7 +354,7 @@ export default function FlyerDistributionMelbourne() {
         />
       </Section>
 
-      <div className="max-w-[1144px] mx-auto px-[clamp(20px,4vw,48px)] pt-14">
+      <div className="max-w-[1344px] mx-auto px-[clamp(20px,4vw,48px)] pt-10 pb-[clamp(76px,8.4vw,124px)]">
         <Callout title="Plan a drop in the suburbs we cover">
           <p className="m-0">
             Every drop is exclusive, with no other advertisers&rsquo; flyers in the run. Get a price on the{" "}

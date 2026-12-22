@@ -13,7 +13,7 @@
   --color-required: #B4540A;
   --color-field-border: #A9B5B4;
   --color-line: rgba(16, 48, 47, 0.12);
-  --color-cream: #EDE4D3;
+  --color-cream: #EEF3F2; /* section tint; name kept so existing classes work */
   --color-black: #0A0A0A;
   --color-white: #FFFFFF;
   --color-gray-50: #f9fafb;
@@ -24,18 +24,19 @@
   --color-gray-500: #6b7280;
   --color-gray-600: #4b5563;
   --color-gray-700: #374151;
-  --font-sans: var(--font-roboto-slab);
-  --font-heading: var(--font-montserrat);
-  --font-display: var(--font-lora);
-  --radius-card: 14px;
-  --radius-input: 10px;
+  --font-sans: var(--font-archivo);
+  --font-heading: var(--font-archivo);
+  --font-display: var(--font-archivo);
+  --radius-card: 6px;
+  --radius-input: 4px;
+  --radius-btn: 4px;
 }
 
 @layer base {
   body {
     background: var(--color-white);
     color: var(--color-ink);
-    font-family: var(--font-sans), Georgia, serif;
+    font-family: var(--font-sans), Arial, sans-serif;
   }
 
   h1, h2, h3, h4, h5, h6 {
@@ -93,35 +94,6 @@
 @media (prefers-reduced-motion: reduce) {
   .press:active {
     transform: none;
-  }
-}
-
-@media (prefers-reduced-motion: no-preference) {
-  @keyframes hero-in {
-    from {
-      transform: translateY(14px);
-    }
-    to {
-      transform: translateY(0);
-    }
-  }
-  .hero-stagger > * {
-    animation: hero-in 0.6s cubic-bezier(0.16, 1, 0.3, 1) forwards;
-  }
-  .hero-stagger > *:nth-child(1) {
-    animation-delay: 0ms;
-  }
-  .hero-stagger > *:nth-child(2) {
-    animation-delay: 60ms;
-  }
-  .hero-stagger > *:nth-child(3) {
-    animation-delay: 120ms;
-  }
-  .hero-stagger > *:nth-child(4) {
-    animation-delay: 180ms;
-  }
-  .hero-stagger > *:nth-child(5) {
-    animation-delay: 240ms;
   }
 }
 
@@ -184,38 +156,272 @@
   }
 }
 
-/* GPS route-line signature: the route draws on scroll, drops/markers pop in
-   behind it. Shown fully drawn and complete under reduced-motion. */
-.route-line {
-  stroke-dasharray: 1;
+/* ------------------------------------------------------------------ */
+/* December 2026 redesign                                              */
+/* ------------------------------------------------------------------ */
+
+/* One type family. Headings are heavy and tight everywhere. */
+.font-display {
+  font-weight: 650;
+  letter-spacing: -0.028em;
 }
-.route-drop,
-.route-finish {
-  transform-box: fill-box;
-  transform-origin: center;
+
+/* Breathing room between every full-width section. */
+.section-pad {
+  padding-top: clamp(76px, 8.4vw, 124px);
+  padding-bottom: clamp(76px, 8.4vw, 124px);
+}
+
+html {
+  scroll-padding-top: 84px;
 }
 @media (prefers-reduced-motion: no-preference) {
-  .route-line {
-    stroke-dashoffset: 1;
-  }
-  .route-map.is-visible .route-line {
-    transition: stroke-dashoffset 2.3s cubic-bezier(0.16, 1, 0.3, 1);
-    stroke-dashoffset: 0;
-  }
-  .route-drop,
-  .route-finish {
-    opacity: 0;
-    transform: scale(0.4);
-  }
-  .route-map.is-visible .route-drop,
-  .route-map.is-visible .route-finish {
-    animation: route-pop 0.5s cubic-bezier(0.16, 1, 0.3, 1) forwards;
-  }
-  @keyframes route-pop {
-    to {
-      opacity: 1;
-      transform: scale(1);
-    }
+  html {
+    scroll-behavior: smooth;
   }
 }
 
+/* Header floats over photo heroes until the page is scrolled. */
+body:has([data-hero-photo]) .site-header {
+  margin-bottom: calc(-1 * var(--header-h, 76px));
+}
+body:has([data-hero-photo]) .site-header:not(.is-solid) {
+  background: transparent;
+}
+
+/* Photo hero: photo fades into deep teal behind the copy. */
+.hero-photo {
+  position: absolute;
+  inset: 0 0 0 38%;
+}
+.hero-scrim {
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(90deg, #053f3f 38%, rgba(5, 63, 63, 0.82) 48%, rgba(5, 63, 63, 0.12) 72%, rgba(5, 63, 63, 0) 84%),
+    linear-gradient(180deg, rgba(5, 63, 63, 0.72) 0, rgba(5, 63, 63, 0) 170px);
+}
+.hero-wide .hero-photo {
+  inset: 0 -14% 0 34%;
+}
+.hero-wide .hero-scrim {
+  background:
+    linear-gradient(90deg, #053f3f 34%, rgba(5, 63, 63, 0.88) 50%, rgba(5, 63, 63, 0.14) 72%, rgba(5, 63, 63, 0) 84%),
+    linear-gradient(180deg, rgba(5, 63, 63, 0.72) 0, rgba(5, 63, 63, 0) 170px);
+}
+@media (max-width: 900px) {
+  .hero-photo,
+  .hero-wide .hero-photo {
+    position: relative;
+    inset: auto;
+    height: 380px;
+  }
+  .hero-scrim,
+  .hero-wide .hero-scrim {
+    inset: auto 0 0 0;
+    height: 382px;
+    background: linear-gradient(180deg, #053f3f 0, rgba(5, 63, 63, 0.2) 34%, rgba(5, 63, 63, 0) 60%);
+  }
+}
+
+/* Logo slider */
+.logo-slider {
+  overflow: hidden;
+  filter: grayscale(1);
+  padding: 6px 0;
+}
+.logo-track {
+  display: flex;
+}
+.logo-set {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 28px 60px;
+  width: 100%;
+  margin: 0;
+  padding: 0 24px;
+  list-style: none;
+}
+.logo-copy,
+.logo-toggle {
+  display: none;
+}
+
+/* Tiles, buttons, suburbs */
+.tile img {
+  transition: transform 600ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+.route-line {
+  stroke-dashoffset: 0;
+}
+.route-walker {
+  offset-path: path("M60 105L415 105L415 285L145 285L145 465L415 465L415 285L625 285L625 465L415 465L415 585L625 585");
+  offset-rotate: 0deg;
+  offset-distance: 100%;
+}
+.step-line {
+  position: relative;
+}
+.step-line::before {
+  content: "";
+  position: absolute;
+  inset: 0 0 auto;
+  height: 2px;
+  background: var(--color-navy);
+  transform-origin: 0 50%;
+}
+
+/* Suburb map */
+.suburb-shape {
+  fill: #2a8580;
+  stroke: #053f3f;
+  stroke-width: 1.5;
+  stroke-linejoin: round;
+  transition: fill 200ms;
+}
+a > .suburb-shape {
+  cursor: pointer;
+}
+.suburb-shape[data-on] {
+  fill: #ffffff;
+}
+.suburb-labels {
+  pointer-events: none;
+}
+@media (max-width: 700px) {
+  .suburb-labels {
+    display: none;
+  }
+}
+
+/* FAQ accordion: native <details>, so answers stay in the HTML. */
+.faq-item summary {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+  cursor: pointer;
+  list-style: none;
+}
+.faq-item summary::-webkit-details-marker {
+  display: none;
+}
+.faq-item summary::after {
+  content: "+";
+  flex: none;
+  align-self: flex-start;
+  font-size: 28px;
+  font-weight: 400;
+  line-height: 1;
+  color: var(--color-navy);
+  transition: rotate 320ms cubic-bezier(0.23, 1, 0.32, 1);
+}
+.faq-item[open] > summary::after {
+  rotate: 45deg;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .faq-item summary::after {
+    transition: none;
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .hero-photo img {
+    animation: hero-settle 2.6s cubic-bezier(0.16, 1, 0.3, 1) both;
+  }
+  .hero-stagger > * {
+    animation: rise 0.9s cubic-bezier(0.16, 1, 0.3, 1) both;
+  }
+  .hero-stagger > *:nth-child(2) { animation-delay: 80ms; }
+  .hero-stagger > *:nth-child(3) { animation-delay: 180ms; }
+  .hero-stagger > *:nth-child(n + 4) { animation-delay: 280ms; }
+  .hero-rise {
+    animation: rise 1s cubic-bezier(0.16, 1, 0.3, 1) 0.45s both;
+  }
+
+  .logo-slider {
+    -webkit-mask-image: linear-gradient(90deg, transparent, #000 9%, #000 91%, transparent);
+    mask-image: linear-gradient(90deg, transparent, #000 9%, #000 91%, transparent);
+  }
+  .logo-track {
+    width: max-content;
+    animation: logo-slide 48s linear infinite;
+  }
+  .logo-slider:hover .logo-track {
+    animation-play-state: paused;
+  }
+  .logo-set,
+  .logo-copy {
+    display: flex;
+    flex-wrap: nowrap;
+    flex: none;
+    width: auto;
+    gap: clamp(48px, 5vw, 72px);
+    padding: 0 clamp(48px, 5vw, 72px) 0 0;
+  }
+  .logo-toggle {
+    display: inline-flex;
+  }
+
+  @media (hover: hover) {
+    .tile:hover img {
+      transform: scale(1.035);
+    }
+    .tile:hover .route-line {
+      animation: route-draw 2.4s cubic-bezier(0.4, 0, 0.3, 1);
+    }
+    .tile:hover .route-walker {
+      animation: route-walk 2.4s cubic-bezier(0.4, 0, 0.3, 1);
+    }
+  }
+
+  @supports (animation-timeline: view()) {
+    .wipe {
+      animation: wipe linear both;
+      animation-timeline: view();
+      animation-range: entry 10% cover 34%;
+    }
+    .route-stage {
+      view-timeline: --route block;
+    }
+    .route-stage .route-line {
+      animation: route-draw linear both;
+      animation-timeline: --route;
+      animation-range: cover 18% cover 62%;
+    }
+    .route-stage .route-walker {
+      animation: route-walk linear both;
+      animation-timeline: --route;
+      animation-range: cover 18% cover 62%;
+    }
+    .drift {
+      animation: drift linear both;
+      animation-timeline: view();
+    }
+    .steps-row {
+      view-timeline: --steps block;
+    }
+    .steps-row .step-line::before {
+      animation: line-draw linear both;
+      animation-timeline: --steps;
+      animation-range: cover 14% cover 24%;
+    }
+    .steps-row .step-line:nth-child(2)::before { animation-range: cover 24% cover 34%; }
+    .steps-row .step-line:nth-child(3)::before { animation-range: cover 34% cover 44%; }
+    .steps-row .step-line:nth-child(n + 4)::before { animation-range: cover 44% cover 54%; }
+  }
+}
+
+@keyframes hero-settle { from { scale: 1.08; } }
+@keyframes rise { from { opacity: 0; translate: 0 32px; } }
+@keyframes logo-slide { to { transform: translateX(-50%); } }
+@keyframes route-draw { from { stroke-dashoffset: 1; } }
+@keyframes route-walk { from { offset-distance: 0%; } }
+@keyframes line-draw { from { transform: scaleX(0); } }
+@keyframes drift { from { object-position: 50% 0; } to { object-position: 50% 100%; } }
+@keyframes wipe {
+  from { clip-path: inset(0 0 100% 0 round 6px); }
+  to { clip-path: inset(0 0 0 0 round 6px); }
+}
