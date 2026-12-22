@@ -8,6 +8,7 @@ import {
   SITE_URL,
   PageHero,
   Section,
+  SectionGroup,
   Callout,
   TextLink,
   JsonLd,
@@ -98,31 +99,33 @@ export default function FlyerDistribution() {
         image={{ src: "/images/redesign/letterbox-hand.jpg", alt: "A hand posting a flyer into a steel letterbox" }}
       />
 
-      <Section title="What is flyer distribution?" first>
-        <p className="text-lg text-ink">
-          Flyer distribution is the physical delivery of your printed marketing material, whether flyers, leaflets,
-          pamphlets or brochures, straight into residential letterboxes.
-        </p>
-        <p>
-          It puts your offer in front of local households in the specific suburbs you choose, without competing for
-          attention in a crowded digital feed. Leaflet distribution and pamphlet drops run the same way.
-        </p>
-        <p>
-          South East Flyers handles the distribution end to end. You supply the flyers; we plan the routes, deliver
-          them across your target area, track each run and report back on where they went. We scale from a small test
-          run to metro-wide pushes across Melbourne&rsquo;s south-east and east. See the{" "}
-          <TextLink href="/melbourne/flyer-distribution-melbourne">suburbs we cover</TextLink>.
-        </p>
-        <p>
-          This is also the page for leaflet distribution and for flyer delivery if you already have the print ready.
-        </p>
-        <p>
-          For <TextLink href="/">flyer distribution Melbourne</TextLink>,{" "}
-          <TextLink href="/">Melbourne flyer distribution</TextLink>,{" "}
-          <TextLink href="/">flyer delivery Melbourne</TextLink> and{" "}
-          <TextLink href="/">leaflet distribution Melbourne</TextLink>, start on the homepage.
-        </p>
-      </Section>
+      <SectionGroup photo={{ src: "/images/redesign/hero-street.jpg", alt: "A walker checking flyers beside a brick letterbox on a leafy street" }}>
+        <Section title="What is flyer distribution?" first>
+          <p className="text-lg text-ink">
+            Flyer distribution is the physical delivery of your printed marketing material, whether flyers, leaflets,
+            pamphlets or brochures, straight into residential letterboxes.
+          </p>
+          <p>
+            It puts your offer in front of local households in the specific suburbs you choose, without competing for
+            attention in a crowded digital feed. Leaflet distribution and pamphlet drops run the same way.
+          </p>
+          <p>
+            South East Flyers handles the distribution end to end. You supply the flyers; we plan the routes, deliver
+            them across your target area, track each run and report back on where they went. We scale from a small test
+            run to metro-wide pushes across Melbourne&rsquo;s south-east and east. See the{" "}
+            <TextLink href="/melbourne/flyer-distribution-melbourne">suburbs we cover</TextLink>.
+          </p>
+          <p>
+            This is also the page for leaflet distribution and for flyer delivery if you already have the print ready.
+          </p>
+          <p>
+            For <TextLink href="/">flyer distribution Melbourne</TextLink>,{" "}
+            <TextLink href="/">Melbourne flyer distribution</TextLink>,{" "}
+            <TextLink href="/">flyer delivery Melbourne</TextLink> and{" "}
+            <TextLink href="/">leaflet distribution Melbourne</TextLink>, start on the homepage.
+          </p>
+        </Section>
+      </SectionGroup>
 
       <HowItWorks
         title="How flyer distribution works"
@@ -134,28 +137,28 @@ export default function FlyerDistribution() {
         ]}
       />
 
-      <section aria-labelledby="get-title" className="max-w-[1344px] mx-auto px-[clamp(20px,4vw,48px)] section-pad flex flex-wrap gap-12 gap-x-[88px] items-stretch">
-        <Reveal className="flex-[1_1_400px] rounded-card overflow-hidden min-h-[460px]">
+      <section aria-labelledby="get-title" className="on-dark grid bg-teal-deep text-white lg:grid-cols-2">
+        <Reveal className="relative min-h-[380px] overflow-hidden lg:order-2 lg:min-h-[760px]">
           <Image
             src="/images/redesign/walker-ebike.jpg"
             alt="An e-bike distributor stopping at a letterbox on a residential street"
             width={700}
             height={460}
-            className="w-full h-full object-cover"
+            className="absolute inset-0 h-full w-full object-cover"
           />
         </Reveal>
-        <Reveal delay={100} className="flex-[1.15_1_440px] flex flex-col gap-9 justify-center">
-          <h2 id="get-title" className="m-0 font-display text-[clamp(32px,3.4vw,46px)] leading-[1.1]">
+        <Reveal delay={100} className="flex flex-col justify-center gap-[clamp(32px,3.6vw,52px)] px-[clamp(20px,4vw,48px)] py-[clamp(56px,7vw,104px)] lg:pl-[max(48px,calc((100vw-1248px)/2))] lg:pr-[clamp(48px,6vw,96px)]">
+          <h2 id="get-title" className="m-0 font-display text-[clamp(36px,5vw,72px)] leading-[1.02]">
             What you get
           </h2>
           <div className="m-0 flex flex-col gap-7">
             {features.map((f) => (
-              <div key={f.title} className="flex gap-[18px]">
-                <svg width="26" height="26" viewBox="0 0 24 24" fill="none" className="text-navy shrink-0 mt-0.5" stroke="currentColor" strokeWidth={1.7} strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+              <div key={f.title} className="flex gap-[18px] border-t border-white/25 pt-6">
+                <svg width="26" height="26" viewBox="0 0 24 24" fill="none" className="shrink-0 mt-0.5 text-cta-on-dark" stroke="currentColor" strokeWidth={1.7} strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
                   {f.icon}
                 </svg>
                 <dl className="m-0">
-                  <dt className="font-heading font-semibold text-lg mb-1.5">{f.title}</dt>
+                  <dt className="mb-1.5 text-[21px] font-semibold">{f.title}</dt>
                   <dd className="m-0 text-base leading-relaxed text-body">{f.body}</dd>
                 </dl>
               </div>
@@ -164,7 +167,7 @@ export default function FlyerDistribution() {
         </Reveal>
       </section>
 
-      <div className="max-w-[1344px] mx-auto px-[clamp(20px,4vw,48px)] pb-[clamp(80px,9vw,128px)]">
+      <div className="max-w-[1344px] mx-auto px-[clamp(20px,4vw,48px)] section-pad">
         <Callout title="Starting a flyer run">
           <p className="m-0">
             Every drop is exclusive, with no other advertisers&rsquo; flyers in the run. You provide the printed flyers
@@ -185,7 +188,7 @@ export default function FlyerDistribution() {
         lead="Tell us your target suburbs and flyer quantity for a free, no-obligation quote."
       />
 
-      <div>
+      <SectionGroup lead={false}>
         <Section title="Flyer delivery and leaflet distribution" first>
           <p>
             Flyer delivery, flyer distribution and leaflet distribution are the same operational service here: you
@@ -193,7 +196,7 @@ export default function FlyerDistribution() {
             east, and we send a GPS report of the run. We do not print the flyers.
           </p>
         </Section>
-      </div>
+      </SectionGroup>
 
       <FAQSection
         items={faqs}

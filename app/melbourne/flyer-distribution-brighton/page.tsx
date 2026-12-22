@@ -9,6 +9,7 @@ import {
   PageHero,
   FactsStrip,
   Section,
+  SectionGroup,
   Callout,
   Bullets,
   TextLink,
@@ -82,7 +83,7 @@ export default function Brighton() {
         ]}
         h1="Bayside letterbox drops in Brighton"
         lead="Get your flyers into letterboxes around Church Street and across 3186 with GPS-tracked flyer distribution."
-        image={{ src: "/images/redesign/map-teal.jpg", alt: "Map of Melbourne's suburbs showing the areas South East Flyers covers" }}
+        map={{ suburb: "Brighton", alt: "Map of Melbourne's suburbs showing the areas South East Flyers covers" }}
       />
 
       <FactsStrip
@@ -94,68 +95,70 @@ export default function Brighton() {
         ]}
       />
 
-      <Section title="Flyer distribution around Church Street, Brighton" first>
-        <p>
-          Church Street and Bay Street are Brighton&rsquo;s shopping strips, with the Sandringham line running between
-          them. A targeted letterbox campaign across Brighton can reach up to 10,500 homes.
-        </p>
-      </Section>
+      <SectionGroup photo={{ src: "/images/redesign/walker-foot.jpg", alt: "A walker delivering flyers on a residential street" }}>
+        <Section title="Flyer distribution around Church Street, Brighton" first>
+          <p>
+            Church Street and Bay Street are Brighton&rsquo;s shopping strips, with the Sandringham line running between
+            them. A targeted letterbox campaign across Brighton can reach up to 10,500 homes.
+          </p>
+        </Section>
 
-      <Section title="A Bayside letterbox drop, starting in Brighton">
-        <p>
-          Brighton sits in the City of Bayside. A Bayside letterbox drop can start here around Church Street and Bay
-          Street, and can also take in nearby{" "}
-          <TextLink href="/melbourne/flyer-distribution-brighton-east">Brighton East</TextLink>, Hampton and Sandringham
-          when you want a wider run. Planning a drop centred on{" "}
-          <TextLink href="/melbourne/flyer-distribution-hampton">Hampton</TextLink>,{" "}
-          <TextLink href="/melbourne/flyer-distribution-sandringham">Sandringham</TextLink> or{" "}
-          <TextLink href="/melbourne/flyer-distribution-st-kilda">St Kilda</TextLink>? Each has its own page. Every run is
-          exclusive and GPS-tracked.
-        </p>
-      </Section>
+        <Section title="A Bayside letterbox drop, starting in Brighton">
+          <p>
+            Brighton sits in the City of Bayside. A Bayside letterbox drop can start here around Church Street and Bay
+            Street, and can also take in nearby{" "}
+            <TextLink href="/melbourne/flyer-distribution-brighton-east">Brighton East</TextLink>, Hampton and Sandringham
+            when you want a wider run. Planning a drop centred on{" "}
+            <TextLink href="/melbourne/flyer-distribution-hampton">Hampton</TextLink>,{" "}
+            <TextLink href="/melbourne/flyer-distribution-sandringham">Sandringham</TextLink> or{" "}
+            <TextLink href="/melbourne/flyer-distribution-st-kilda">St Kilda</TextLink>? Each has its own page. Every run is
+            exclusive and GPS-tracked.
+          </p>
+        </Section>
 
-      <Section title="Letterbox drops for Brighton agents and trades">
-        <p>
-          Brighton is a strong area for real estate agents running appraisal campaigns on its established homes, and for
-          the <TextLink href="/industries/renovation">renovators</TextLink> and{" "}
-          <TextLink href="/industries/roofing">roofers</TextLink> who work on them. Bayside cafes and restaurants draw
-          steady trade. Start with the blocks around your shop, then widen the run.
-        </p>
-      </Section>
+        <Section title="Letterbox drops for Brighton agents and trades">
+          <p>
+            Brighton is a strong area for real estate agents running appraisal campaigns on its established homes, and for
+            the <TextLink href="/industries/renovation">renovators</TextLink> and{" "}
+            <TextLink href="/industries/roofing">roofers</TextLink> who work on them. Bayside cafes and restaurants draw
+            steady trade. Start with the blocks around your shop, then widen the run.
+          </p>
+        </Section>
 
-      <Reveal as="figure" className="mx-auto mt-14 mb-0 max-w-[1248px] px-[clamp(20px,4vw,48px)] flex flex-col gap-3">
-        <div className="rounded-card overflow-hidden aspect-[21/8]">
-          <Image
-            src="/images/redesign/walker-street.jpg"
-            alt="A walker beside a brick letterbox on a leafy Brighton street"
-            width={1144}
-            height={436}
-            className="w-full h-full object-cover object-[50%_45%]"
+        <Reveal as="figure" className="m-0 flex flex-col gap-3 md:col-span-2">
+          <div className="rounded-card overflow-hidden aspect-[21/8]">
+            <Image
+              src="/images/redesign/walker-street.jpg"
+              alt="A walker beside a brick letterbox on a leafy Brighton street"
+              width={1144}
+              height={436}
+              className="w-full h-full object-cover object-[50%_45%]"
+            />
+          </div>
+          <figcaption className="text-sm text-muted">A walker on a Brighton street.</figcaption>
+        </Reveal>
+
+        <Section title="Time drops to the selling season">
+          <p>
+            The spring selling season runs September to early December. Agents and the trades getting homes ready to sell
+            do best with a drop in late winter, before the rush.
+          </p>
+        </Section>
+
+        <Section title="Who uses letterbox drops in Brighton">
+          <Bullets
+            items={[
+              <><TextLink href="/industries/real-estate">Real estate agents</TextLink> running appraisal and just-sold campaigns</>,
+              <>Renovators, roofers and painters working on older homes</>,
+              <><TextLink href="/industries/healthcare">Dentists, physios and GPs</TextLink> taking on new patients</>,
+              <>Cafes and restaurants on the shopping strips</>,
+            ]}
           />
-        </div>
-        <figcaption className="text-sm text-muted">A walker on a Brighton street.</figcaption>
-      </Reveal>
-
-      <Section title="Time drops to the selling season">
-        <p>
-          The spring selling season runs September to early December. Agents and the trades getting homes ready to sell
-          do best with a drop in late winter, before the rush.
-        </p>
-      </Section>
-
-      <Section title="Who uses letterbox drops in Brighton">
-        <Bullets
-          items={[
-            <><TextLink href="/industries/real-estate">Real estate agents</TextLink> running appraisal and just-sold campaigns</>,
-            <>Renovators, roofers and painters working on older homes</>,
-            <><TextLink href="/industries/healthcare">Dentists, physios and GPs</TextLink> taking on new patients</>,
-            <>Cafes and restaurants on the shopping strips</>,
-          ]}
-        />
-        <p>
-          Other businesses: see <TextLink href="/industries/local-businesses">local business flyer distribution</TextLink>.
-        </p>
-      </Section>
+          <p>
+            Other businesses: see <TextLink href="/industries/local-businesses">local business flyer distribution</TextLink>.
+          </p>
+        </Section>
+      </SectionGroup>
 
       <div className="max-w-[1344px] mx-auto px-[clamp(20px,4vw,48px)] pt-10 pb-[clamp(76px,8.4vw,124px)]">
         <Callout title="Brighton and nearby suburbs">

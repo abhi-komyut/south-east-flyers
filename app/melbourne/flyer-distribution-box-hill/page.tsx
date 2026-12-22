@@ -7,6 +7,7 @@ import {
   PageHero,
   FactsStrip,
   Section,
+  SectionGroup,
   Callout,
   Bullets,
   TextLink,
@@ -81,7 +82,7 @@ export default function BoxHill() {
         ]}
         h1="Flyer Distribution & Letterbox Drops in Box Hill"
         lead="Get your flyers into letterboxes around Box Hill Central and across 3128 with GPS-tracked flyer distribution."
-        image={{ src: "/images/redesign/map-teal.jpg", alt: "Map of Melbourne's suburbs showing the areas South East Flyers covers" }}
+        map={{ suburb: "Box Hill", alt: "Map of Melbourne's suburbs showing the areas South East Flyers covers" }}
       />
 
       <FactsStrip
@@ -93,44 +94,46 @@ export default function BoxHill() {
         ]}
       />
 
-      <Section title="Flyer distribution around Box Hill Central" first>
-        <p>
-          Box Hill is the main centre of the City of Whitehorse. Box Hill Central sits on the station and bus
-          interchange, with the shops along Whitehorse Road and Station Street and the hospital precinct close by. A
-          targeted letterbox campaign across Box Hill can reach up to 7,800 homes. Our walkers skip locked mailrooms,
-          and your GPS report shows every block covered. Our flyer distribution in Box Hill reaches the towers by the station and the houses toward Surrey Hills.
-        </p>
-      </Section>
+      <SectionGroup photo={{ src: "/images/redesign/ebike-lg.jpg", alt: "An e-bike distributor stopping at a letterbox on a residential street" }}>
+        <Section title="Flyer distribution around Box Hill Central" first>
+          <p>
+            Box Hill is the main centre of the City of Whitehorse. Box Hill Central sits on the station and bus
+            interchange, with the shops along Whitehorse Road and Station Street and the hospital precinct close by. A
+            targeted letterbox campaign across Box Hill can reach up to 7,800 homes. Our walkers skip locked mailrooms,
+            and your GPS report shows every block covered. Our flyer distribution in Box Hill reaches the towers by the station and the houses toward Surrey Hills.
+          </p>
+        </Section>
 
-      <Section title="Letterbox drops for Box Hill venues and trades">
-        <p>
-          Box Hill is a strong area for restaurants and grocers around Market Street and Station Street, and for
-          clinics near Box Hill Hospital and Epworth Eastern. It suits trades working the house streets toward Surrey
-          Hills and Box Hill South. Start around your shop, then widen the run.
-        </p>
-      </Section>
+        <Section title="Letterbox drops for Box Hill venues and trades">
+          <p>
+            Box Hill is a strong area for restaurants and grocers around Market Street and Station Street, and for
+            clinics near Box Hill Hospital and Epworth Eastern. It suits trades working the house streets toward Surrey
+            Hills and Box Hill South. Start around your shop, then widen the run.
+          </p>
+        </Section>
 
-      <Section title="Bilingual flyers reach more homes">
-        <p>
-          Many Box Hill venues print English on one side and Chinese on the other. We deliver them like any flyer, so a
-          menu or offer lands in the language a household reads.
-        </p>
-      </Section>
+        <Section title="Bilingual flyers reach more homes">
+          <p>
+            Many Box Hill venues print English on one side and Chinese on the other. We deliver them like any flyer, so a
+            menu or offer lands in the language a household reads.
+          </p>
+        </Section>
 
-      <Section title="Who uses letterbox drops in Box Hill">
-        <Bullets
-          items={[
-            <>Restaurants, grocers and takeaway around Market Street and Station Street</>,
-            <>Clinics and allied health near Box Hill Hospital and Epworth Eastern</>,
-            <><TextLink href="/industries/real-estate">Real estate agents</TextLink> selling apartments and older houses</>,
-            <>Tutoring centres and kids&rsquo; programs</>,
-            <><TextLink href="/industries/builders">Builders</TextLink> and trades working the house streets</>,
-          ]}
-        />
-        <p>
-          Other businesses: see <TextLink href="/industries/local-businesses">local business flyer distribution</TextLink>.
-        </p>
-      </Section>
+        <Section title="Who uses letterbox drops in Box Hill">
+          <Bullets
+            items={[
+              <>Restaurants, grocers and takeaway around Market Street and Station Street</>,
+              <>Clinics and allied health near Box Hill Hospital and Epworth Eastern</>,
+              <><TextLink href="/industries/real-estate">Real estate agents</TextLink> selling apartments and older houses</>,
+              <>Tutoring centres and kids&rsquo; programs</>,
+              <><TextLink href="/industries/builders">Builders</TextLink> and trades working the house streets</>,
+            ]}
+          />
+          <p>
+            Other businesses: see <TextLink href="/industries/local-businesses">local business flyer distribution</TextLink>.
+          </p>
+        </Section>
+      </SectionGroup>
 
       <div className="max-w-[1344px] mx-auto px-[clamp(20px,4vw,48px)] pt-10 pb-[clamp(76px,8.4vw,124px)]">
         <Callout title="Box Hill and nearby suburbs">

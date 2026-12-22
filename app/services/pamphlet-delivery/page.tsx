@@ -7,6 +7,7 @@ import {
   PageHero,
   FactsStrip,
   Section,
+  SectionGroup,
   Bullets,
   Callout,
   TextLink,
@@ -86,67 +87,69 @@ export default function PamphletDelivery() {
         ]}
       />
 
-      <Section title="When a flyer isn't enough" first>
-        <p>
-          Pamphlet delivery &mdash; sometimes called pamphlet distribution &mdash; is how we get your pamphlets and
-          brochures into letterboxes on their own, not in a shared bundle. Some messages need more than one page. An open day needs a
-          map and a timetable; a new childcare centre needs its hours, rooms and fees; a services business needs to
-          explain what it does. A folded pamphlet gives that room, and pamphlet distribution puts the whole story in the
-          letterbox.
-        </p>
-        <p>
-          Pamphlet delivery works the same way as our{" "}
-          <TextLink href="/services/flyer-distribution">flyer distribution</TextLink> drops. You choose the streets, and
-          the GPS report shows exactly where it went.
-        </p>
-      </Section>
+      <SectionGroup photo={{ src: "/images/redesign/walker-foot.jpg", alt: "A walker delivering flyers on a residential street" }}>
+        <Section title="When a flyer isn't enough" first>
+          <p>
+            Pamphlet delivery &mdash; sometimes called pamphlet distribution &mdash; is how we get your pamphlets and
+            brochures into letterboxes on their own, not in a shared bundle. Some messages need more than one page. An open day needs a
+            map and a timetable; a new childcare centre needs its hours, rooms and fees; a services business needs to
+            explain what it does. A folded pamphlet gives that room, and pamphlet distribution puts the whole story in the
+            letterbox.
+          </p>
+          <p>
+            Pamphlet delivery works the same way as our{" "}
+            <TextLink href="/services/flyer-distribution">flyer distribution</TextLink> drops. You choose the streets, and
+            the GPS report shows exactly where it went.
+          </p>
+        </Section>
 
-      <Section title="Who uses brochure distribution">
-        <Bullets
-          items={[
-            <><strong>Schools and kindergartens</strong> promoting open days and enrolments (see <TextLink href="/industries/schools-childcare">school and childcare enrolment drops</TextLink>).</>,
-            <><strong>Childcare and aged care centres</strong> introducing a new site to the surrounding streets.</>,
-            <><strong>Community groups and sports clubs</strong> announcing registrations and events.</>,
-            <><strong>New housing developments</strong> telling neighbours what is being built.</>,
-            <><strong>Service businesses</strong> and other{" "}<TextLink href="/industries/local-businesses">local businesses</TextLink>, such as financial planners or builders, with a range to explain.</>,
-          ]}
-        />
-      </Section>
+        <Section title="Who uses brochure distribution">
+          <Bullets
+            items={[
+              <><strong>Schools and kindergartens</strong> promoting open days and enrolments (see <TextLink href="/industries/schools-childcare">school and childcare enrolment drops</TextLink>).</>,
+              <><strong>Childcare and aged care centres</strong> introducing a new site to the surrounding streets.</>,
+              <><strong>Community groups and sports clubs</strong> announcing registrations and events.</>,
+              <><strong>New housing developments</strong> telling neighbours what is being built.</>,
+              <><strong>Service businesses</strong> and other{" "}<TextLink href="/industries/local-businesses">local businesses</TextLink>, such as financial planners or builders, with a range to explain.</>,
+            ]}
+          />
+        </Section>
 
-      <Section title="Formats that suit a letterbox">
-        <p>
-          DL pamphlets (99 by 210 mm) and A4 sheets folded to DL are the most common. They fit every standard
-          letterbox without bending and sit neatly on a fridge or noticeboard, which is where a useful pamphlet stays
-          for weeks.
-        </p>
-        <p>
-          A5 booklets and A4 brochures are fine too. Thicker booklets take more effort to carry, so we confirm the rate
-          for those in your quote. Brochure distribution across Melbourne&rsquo;s south-east starts at 1,000 copies.
-        </p>
-      </Section>
+        <Section title="Formats that suit a letterbox">
+          <p>
+            DL pamphlets (99 by 210 mm) and A4 sheets folded to DL are the most common. They fit every standard
+            letterbox without bending and sit neatly on a fridge or noticeboard, which is where a useful pamphlet stays
+            for weeks.
+          </p>
+          <p>
+            A5 booklets and A4 brochures are fine too. Thicker booklets take more effort to carry, so we confirm the rate
+            for those in your quote. Brochure distribution across Melbourne&rsquo;s south-east starts at 1,000 copies.
+          </p>
+        </Section>
 
-      <Section title="Timing a pamphlet drop">
-        <Bullets
-          items={[
-            <><strong>Open days:</strong> two to three weeks before the date, with a reminder drop a week out.</>,
-            <><strong>Enrolments:</strong> term 1 and term 3 are when families plan for the following year.</>,
-            <><strong>Events and registrations:</strong> four weeks ahead, so families can plan around them.</>,
-          ]}
-        />
-      </Section>
+        <Section title="Timing a pamphlet drop">
+          <Bullets
+            items={[
+              <><strong>Open days:</strong> two to three weeks before the date, with a reminder drop a week out.</>,
+              <><strong>Enrolments:</strong> term 1 and term 3 are when families plan for the following year.</>,
+              <><strong>Events and registrations:</strong> four weeks ahead, so families can plan around them.</>,
+            ]}
+          />
+        </Section>
 
-      <Section title="Pamphlet distribution for schools and centres">
-        <p>
-          Schools, kindergartens and childcare centres draw families from a fairly fixed area. Most families choose a
-          school or centre within a short drive, so the streets around the site are where an open day pamphlet does
-          its work.
-        </p>
-        <p>
-          Give us your address and the area your families come from, and we&rsquo;ll plan the routes around it. Many
-          centres repeat the same streets each enrolment season, so the GPS reports let you compare one year&rsquo;s
-          open day numbers with the next.
-        </p>
-      </Section>
+        <Section title="Pamphlet distribution for schools and centres">
+          <p>
+            Schools, kindergartens and childcare centres draw families from a fairly fixed area. Most families choose a
+            school or centre within a short drive, so the streets around the site are where an open day pamphlet does
+            its work.
+          </p>
+          <p>
+            Give us your address and the area your families come from, and we&rsquo;ll plan the routes around it. Many
+            centres repeat the same streets each enrolment season, so the GPS reports let you compare one year&rsquo;s
+            open day numbers with the next.
+          </p>
+        </Section>
+      </SectionGroup>
 
       <div className="max-w-[1344px] mx-auto px-[clamp(20px,4vw,48px)] pt-10 pb-[clamp(76px,8.4vw,124px)]">
         <Callout title="Pamphlets across Melbourne's south-east">

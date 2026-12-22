@@ -55,3 +55,11 @@ the file names. `delivery-real.jpg` is the real one. Do not bring back `gps-stra
 
 Em dashes in copy, gradient text, glassmorphism, side-stripe borders, counters that render "0" to crawlers,
 invented stats, edited review quotes, national or Sydney wording, any GST mention.
+
+
+## Inner page layouts
+
+- `PageHero` has four treatments: `wide` (homepage photo), `map` (suburb pages: the page's own suburb lit on `SuburbHeroMap`), `image` (oversized headline above a photo and route map) and text or `rightSlot`.
+- Wrap runs of `Section` in `SectionGroup`. The first opens large beside a photo, checklists (`Bullets`) go full width, and the rest pair into light and dark panels. Use `lead={false}` for a run that is not the page opening.
+- `FactsStrip` is a ruled row, not a floating card. `Callout` sits on the Melbourne map. `StepsBand` strings steps along a dotted walking route beside a photo; only the homepage uses `layout="row"`.
+- Layout only: never change page copy to suit a layout.

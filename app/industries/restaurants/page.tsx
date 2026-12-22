@@ -7,6 +7,7 @@ import {
   PageHero,
   FactsStrip,
   Section,
+  SectionGroup,
   Bullets,
   Callout,
   TextLink,
@@ -88,69 +89,71 @@ export default function Restaurants() {
         ]}
       />
 
-      <Section title="The menu on the fridge" first>
-        <p>
-          Delivery apps take a cut of every order and bury your venue among hundreds of others. A printed menu in the
-          kitchen drawer does neither. Customers who order from it often call you directly or use your own website.
-        </p>
-        <p>
-          Restaurant flyer distribution works because your customers live close. Most of a local venue&rsquo;s regulars
-          come from within a few kilometres, and a drop reaches every household in that catchment whether or not they
-          follow you online.
-        </p>
-      </Section>
+      <SectionGroup photo={{ src: "/images/redesign/walker-foot.jpg", alt: "A walker delivering flyers on a residential street" }}>
+        <Section title="The menu on the fridge" first>
+          <p>
+            Delivery apps take a cut of every order and bury your venue among hundreds of others. A printed menu in the
+            kitchen drawer does neither. Customers who order from it often call you directly or use your own website.
+          </p>
+          <p>
+            Restaurant flyer distribution works because your customers live close. Most of a local venue&rsquo;s regulars
+            come from within a few kilometres, and a drop reaches every household in that catchment whether or not they
+            follow you online.
+          </p>
+        </Section>
 
-      <Section title="Openings, new menus and quiet nights">
-        <Bullets
-          items={[
-            <><strong>New openings:</strong> drop one to two weeks before you open, then again in the first month, with an opening offer.</>,
-            <><strong>New menus or a new chef:</strong> give past customers a reason to return and new ones a reason to try.</>,
-            <><strong>Quiet nights:</strong> a Monday-to-Wednesday offer fills the tables that are empty anyway.</>,
-            <><strong>Catering and functions:</strong> drop in late October to reach households planning Christmas and end-of-year events.</>,
-          ]}
-        />
-      </Section>
+        <Section title="Openings, new menus and quiet nights">
+          <Bullets
+            items={[
+              <><strong>New openings:</strong> drop one to two weeks before you open, then again in the first month, with an opening offer.</>,
+              <><strong>New menus or a new chef:</strong> give past customers a reason to return and new ones a reason to try.</>,
+              <><strong>Quiet nights:</strong> a Monday-to-Wednesday offer fills the tables that are empty anyway.</>,
+              <><strong>Catering and functions:</strong> drop in late October to reach households planning Christmas and end-of-year events.</>,
+            ]}
+          />
+        </Section>
 
-      <Section title="Strips we deliver around">
-        <p>
-          Food strips with dense housing nearby suit menu drops best. Around Acland and Fitzroy Streets in{" "}
-          <TextLink href="/melbourne/flyer-distribution-st-kilda">St Kilda</TextLink>, the apartments mean many
-          households within a short walk. The restaurant streets of{" "}
-          <TextLink href="/melbourne/flyer-distribution-box-hill">Box Hill</TextLink> draw diners from across the east,
-          and venues there often print menus in English and Chinese.
-        </p>
-        <p>
-          Village strips like Centre Road in <TextLink href="/melbourne/flyer-distribution-bentleigh">Bentleigh</TextLink>{" "}
-          and Church Street in <TextLink href="/melbourne/flyer-distribution-brighton">Brighton</TextLink> rely on
-          families nearby. A cafe flyer with a weekend breakfast offer works well in those streets.
-        </p>
-      </Section>
+        <Section title="Strips we deliver around">
+          <p>
+            Food strips with dense housing nearby suit menu drops best. Around Acland and Fitzroy Streets in{" "}
+            <TextLink href="/melbourne/flyer-distribution-st-kilda">St Kilda</TextLink>, the apartments mean many
+            households within a short walk. The restaurant streets of{" "}
+            <TextLink href="/melbourne/flyer-distribution-box-hill">Box Hill</TextLink> draw diners from across the east,
+            and venues there often print menus in English and Chinese.
+          </p>
+          <p>
+            Village strips like Centre Road in <TextLink href="/melbourne/flyer-distribution-bentleigh">Bentleigh</TextLink>{" "}
+            and Church Street in <TextLink href="/melbourne/flyer-distribution-brighton">Brighton</TextLink> rely on
+            families nearby. A cafe flyer with a weekend breakfast offer works well in those streets.
+          </p>
+        </Section>
 
-      <Section title="Making a menu flyer pay">
-        <Bullets
-          items={[
-            <><strong>A short menu</strong> with your best sellers and prices, not every dish you make.</>,
-            <><strong>One offer only on the flyer</strong>, so you can count redemptions.</>,
-            <><strong>Opening hours, delivery area and how to order</strong>, clearly on the front.</>,
-          ]}
-        />
-        <p>
-          Takeaway menu letterbox drops repeat well. A drop every two to three months keeps your menu the one in the
-          drawer rather than a competitor&rsquo;s.
-        </p>
-      </Section>
+        <Section title="Making a menu flyer pay">
+          <Bullets
+            items={[
+              <><strong>A short menu</strong> with your best sellers and prices, not every dish you make.</>,
+              <><strong>One offer only on the flyer</strong>, so you can count redemptions.</>,
+              <><strong>Opening hours, delivery area and how to order</strong>, clearly on the front.</>,
+            ]}
+          />
+          <p>
+            Takeaway menu letterbox drops repeat well. A drop every two to three months keeps your menu the one in the
+            drawer rather than a competitor&rsquo;s.
+          </p>
+        </Section>
 
-      <Section title="Restaurant flyers and direct orders">
-        <p>
-          Every order through a delivery app costs you commission. A QR code on your menu that opens your own ordering
-          page, or a phone number for pickup, moves some of those orders back to you.
-        </p>
-        <p>
-          Give the QR code its own tracking link, and you can count exactly how many orders each drop brought in. Match
-          those numbers to the GPS report and you will know which streets order most. Cafe flyers can do the same
-          with a free coffee voucher that only the flyer carries.
-        </p>
-      </Section>
+        <Section title="Restaurant flyers and direct orders">
+          <p>
+            Every order through a delivery app costs you commission. A QR code on your menu that opens your own ordering
+            page, or a phone number for pickup, moves some of those orders back to you.
+          </p>
+          <p>
+            Give the QR code its own tracking link, and you can count exactly how many orders each drop brought in. Match
+            those numbers to the GPS report and you will know which streets order most. Cafe flyers can do the same
+            with a free coffee voucher that only the flyer carries.
+          </p>
+        </Section>
+      </SectionGroup>
 
       <div className="max-w-[1344px] mx-auto px-[clamp(20px,4vw,48px)] pt-10 pb-[clamp(76px,8.4vw,124px)]">
         <Callout title="Restaurants across Melbourne">

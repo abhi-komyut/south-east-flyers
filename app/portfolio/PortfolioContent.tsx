@@ -41,85 +41,83 @@ const commitments = [
 export default function PortfolioContent() {
   return (
     <>
-      <section aria-labelledby="page-title" className="bg-teal-deep text-white px-[clamp(20px,4vw,48px)] py-[clamp(64px,7vw,104px)]">
-        <div className="max-w-[1248px] mx-auto flex flex-wrap gap-12 gap-x-[88px] items-end">
-          <div className="hero-stagger flex-[1.3_1_460px] flex flex-col gap-[22px]">
-            <h1 id="page-title" className="m-0 font-display text-[clamp(40px,4.6vw,62px)] leading-[1.06]">
+      <section aria-labelledby="page-title" className="bg-teal-deep text-white px-[clamp(20px,4vw,48px)] pt-[clamp(56px,6vw,96px)] pb-[clamp(48px,5vw,72px)]">
+        <div className="max-w-[1248px] mx-auto flex flex-col gap-[clamp(48px,6vw,88px)]">
+          <div className="hero-stagger grid items-end gap-x-[72px] gap-y-6 lg:grid-cols-[minmax(0,1.3fr)_minmax(0,1fr)]">
+            <h1 id="page-title" className="m-0 font-display text-[clamp(52px,9vw,136px)] leading-[0.92]">
               Our clients
             </h1>
-            <p className="m-0 text-[clamp(17px,1.4vw,19px)] leading-relaxed text-white/85 max-w-[560px]">
+            <p className="m-0 text-[clamp(17px,1.4vw,20px)] leading-[1.6] text-white/90">
               We work with recognised real estate, healthcare and trades brands across Melbourne&rsquo;s south-east
               and eastern suburbs, delivering every flyer exclusively and tracking every run by GPS.
             </p>
           </div>
-          <dl className="flex-[1_1_300px] m-0 flex flex-col">
-            <div className="flex flex-col-reverse pb-5">
-              <dt className="text-sm text-white/80">No bundling, ever</dt>
-              <dd className="mb-1.5 font-display text-[34px] leading-[1.1]">Exclusive</dd>
+          <dl className="m-0 grid gap-x-10 gap-y-7 sm:grid-cols-3">
+            <div className="flex flex-col-reverse justify-end border-t border-white/35 pt-5">
+              <dt className="text-[16px] text-white/85">No bundling, ever</dt>
+              <dd className="mb-1.5 font-display text-[clamp(32px,3.8vw,54px)] leading-[1]">Exclusive</dd>
             </div>
-            <div className="flex flex-col-reverse py-5 border-t border-white/15">
-              <dt className="text-sm text-white/80">Runs GPS-tracked</dt>
-              <dd className="mb-1.5 font-display text-[34px] leading-[1.1] [font-variant-numeric:tabular-nums]">100%</dd>
+            <div className="flex flex-col-reverse justify-end border-t border-white/35 pt-5">
+              <dt className="text-[16px] text-white/85">Runs GPS-tracked</dt>
+              <dd className="mb-1.5 font-display text-[clamp(32px,3.8vw,54px)] leading-[1] [font-variant-numeric:tabular-nums]">100%</dd>
             </div>
-            <div className="flex flex-col-reverse pt-5 border-t border-white/15">
-              <dt className="text-sm text-white/80">Start from</dt>
-              <dd className="mb-1.5 font-display text-[34px] leading-[1.1] [font-variant-numeric:tabular-nums]">1,000 flyers</dd>
+            <div className="flex flex-col-reverse justify-end border-t border-white/35 pt-5">
+              <dt className="text-[16px] text-white/85">Start from</dt>
+              <dd className="mb-1.5 font-display text-[clamp(32px,3.8vw,54px)] leading-[1] [font-variant-numeric:tabular-nums]">1,000 flyers</dd>
             </div>
           </dl>
         </div>
       </section>
 
-      <section aria-label="Trusted by Melbourne businesses" className="bg-cream px-[clamp(20px,4vw,48px)] section-pad">
+      <section aria-label="Trusted by Melbourne businesses" className="px-[clamp(20px,4vw,48px)] section-pad">
         <div className="max-w-[1248px] mx-auto">
           <ClientFilter heading="Trusted by Melbourne businesses" />
         </div>
       </section>
 
-      <section aria-labelledby="how-title" className="px-[clamp(20px,4vw,48px)] section-pad">
+      <section aria-labelledby="how-title" className="bg-cream px-[clamp(20px,4vw,48px)] section-pad">
         <div className="max-w-[1248px] mx-auto flex flex-col gap-12">
           <Reveal className="flex flex-col gap-3.5">
-            <h2 id="how-title" className="m-0 font-display text-[clamp(30px,3.2vw,44px)] leading-[1.1]">
+            <h2 id="how-title" className="m-0 font-display text-[clamp(36px,5vw,72px)] leading-[1.02]">
               How it works
             </h2>
             <p className="m-0 text-[17px] text-body">Three simple steps from quote to campaign report.</p>
           </Reveal>
-          <ol className="list-none m-0 p-0 flex flex-wrap gap-9 gap-x-10">
+          <ol className="m-0 flex list-none flex-col p-0">
             {steps.map((step, i) => (
-              <Reveal as="li" key={step.number} delay={i * 80} className="flex-[1_1_280px] flex flex-col gap-3 pt-[22px] border-t-2 border-navy">
-                <span className="font-display text-[22px] text-required">{step.number}</span>
-                <h3 className="m-0 font-heading font-semibold text-lg">{step.title}</h3>
-                <p className="m-0 text-base leading-relaxed text-body">{step.description}</p>
+              <Reveal as="li" key={step.number} delay={i * 80} className="grid items-baseline gap-x-10 gap-y-2 border-t border-[rgba(16,48,47,0.25)] py-[clamp(24px,2.8vw,40px)] md:grid-cols-[110px_minmax(0,1fr)_minmax(0,1.3fr)]">
+                <span className="font-display text-[clamp(38px,4vw,56px)] leading-none text-navy">{step.number}</span>
+                <h3 className="m-0 font-display text-[clamp(24px,2.5vw,36px)] leading-[1.1]">{step.title}</h3>
+                <p className="m-0 text-[17px] leading-[1.6] text-body">{step.description}</p>
               </Reveal>
             ))}
           </ol>
         </div>
       </section>
 
-      <section aria-labelledby="commit-title" className="px-[clamp(20px,4vw,48px)] pb-[clamp(80px,9vw,120px)]">
-        <div className="max-w-[1248px] mx-auto flex flex-wrap gap-12 gap-x-[88px] items-center">
-          <Reveal className="flex-[1_1_400px] rounded-card overflow-hidden h-[520px]">
+      <section aria-labelledby="commit-title" className="grid bg-teal-deep text-white lg:grid-cols-2">
+          <Reveal className="relative min-h-[380px] overflow-hidden lg:min-h-[760px]">
             <Image
-              src="/images/redesign/walker-ebike.jpg"
+              src="/images/redesign/ebike-lg.jpg"
               alt="An e-bike distributor at a letterbox on a residential street"
-              width={700}
-              height={520}
-              className="w-full h-full object-cover"
+              width={1200}
+              height={1200}
+              className="absolute inset-0 h-full w-full object-cover"
             />
           </Reveal>
-          <Reveal delay={100} className="flex-[1.1_1_420px] flex flex-col gap-[30px]">
-            <h2 id="commit-title" className="m-0 font-display text-[clamp(30px,3.2vw,44px)] leading-[1.1]">
+          <Reveal delay={100} className="flex flex-col justify-center gap-[clamp(32px,3.6vw,52px)] px-[clamp(20px,4vw,48px)] py-[clamp(56px,7vw,104px)] lg:pl-[clamp(48px,6vw,96px)] lg:pr-[max(48px,calc((100vw-1248px)/2))]">
+            <h2 id="commit-title" className="m-0 font-display text-[clamp(36px,5vw,72px)] leading-[1.02]">
               Our commitment to quality
             </h2>
             <dl className="m-0 flex flex-col gap-6">
               {commitments.map((c) => (
-                <div key={c.title} className="pt-5 border-t border-line">
-                  <dt className="font-heading font-semibold text-lg mb-1.5">{c.title}</dt>
-                  <dd className="m-0 text-base leading-relaxed text-body">{c.description}</dd>
+                <div key={c.title} className="border-t border-white/25 pt-6">
+                  <dt className="mb-1.5 text-[21px] font-semibold">{c.title}</dt>
+                  <dd className="m-0 text-base leading-relaxed text-[#D3E6E6]">{c.description}</dd>
                 </div>
               ))}
             </dl>
           </Reveal>
-        </div>
       </section>
 
       <section aria-labelledby="cta-title" className="bg-navy text-white px-[clamp(20px,4vw,48px)] section-pad">

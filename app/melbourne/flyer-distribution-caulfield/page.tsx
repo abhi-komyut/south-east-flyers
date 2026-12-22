@@ -7,6 +7,7 @@ import {
   PageHero,
   FactsStrip,
   Section,
+  SectionGroup,
   Callout,
   Bullets,
   TextLink,
@@ -82,7 +83,7 @@ export default function Caulfield() {
         ]}
         h1="Flyer Distribution & Letterbox Drops in Caulfield"
         lead="Get your flyers into letterboxes around Glen Huntly Road and across 3162 with GPS-tracked flyer distribution."
-        image={{ src: "/images/redesign/map-teal.jpg", alt: "Map of Melbourne's suburbs showing the areas South East Flyers covers" }}
+        map={{ suburb: "Caulfield", alt: "Map of Melbourne's suburbs showing the areas South East Flyers covers" }}
       />
 
       <FactsStrip
@@ -94,43 +95,45 @@ export default function Caulfield() {
         ]}
       />
 
-      <Section title="Flyer distribution in Caulfield, around Glen Huntly Road" first>
-        <p>
-          Caulfield is a tightly bounded suburb in the City of Glen Eira, known for the racecourse, Monash
-          University&rsquo;s Caulfield campus and the station interchange. Glen Huntly Road carries the local shops. A
-          targeted letterbox campaign across Caulfield can reach up to 2,400 homes. Flyer distribution in Caulfield covers the streets around Glen Huntly Road and the racecourse.
-        </p>
-      </Section>
+      <SectionGroup photo={{ src: "/images/redesign/ebike-lg.jpg", alt: "An e-bike distributor stopping at a letterbox on a residential street" }}>
+        <Section title="Flyer distribution in Caulfield, around Glen Huntly Road" first>
+          <p>
+            Caulfield is a tightly bounded suburb in the City of Glen Eira, known for the racecourse, Monash
+            University&rsquo;s Caulfield campus and the station interchange. Glen Huntly Road carries the local shops. A
+            targeted letterbox campaign across Caulfield can reach up to 2,400 homes. Flyer distribution in Caulfield covers the streets around Glen Huntly Road and the racecourse.
+          </p>
+        </Section>
 
-      <Section title="Letterbox drops for Caulfield shops and agents">
-        <p>
-          Caulfield is a strong area for hospitality and retail on Glen Huntly Road, and for businesses near the Monash
-          campus aimed at students and staff. It suits agents working a compact, well-connected suburb. Start with the
-          streets around your shop, or cover the whole suburb in one run.
-        </p>
-      </Section>
+        <Section title="Letterbox drops for Caulfield shops and agents">
+          <p>
+            Caulfield is a strong area for hospitality and retail on Glen Huntly Road, and for businesses near the Monash
+            campus aimed at students and staff. It suits agents working a compact, well-connected suburb. Start with the
+            streets around your shop, or cover the whole suburb in one run.
+          </p>
+        </Section>
 
-      <Section title="Time drops to the races and semester">
-        <p>
-          The racecourse runs major meetings through spring, which lifts demand for nearby hospitality. Monash&rsquo;s
-          semesters set a separate pattern. Drop just before race day or just before semester starts.
-        </p>
-      </Section>
+        <Section title="Time drops to the races and semester">
+          <p>
+            The racecourse runs major meetings through spring, which lifts demand for nearby hospitality. Monash&rsquo;s
+            semesters set a separate pattern. Drop just before race day or just before semester starts.
+          </p>
+        </Section>
 
-      <Section title="Who uses letterbox drops in Caulfield">
-        <Bullets
-          items={[
-            <>Hospitality and retail on Glen Huntly Road</>,
-            <>Businesses near the Monash Caulfield campus</>,
-            <><TextLink href="/industries/real-estate">Real estate agents</TextLink> working a compact suburb</>,
-            <><TextLink href="/industries/healthcare">Health practices</TextLink> near the Alfred and Cabrini precincts</>,
-            <>Race-day hospitality each spring</>,
-          ]}
-        />
-        <p>
-          Other businesses: see <TextLink href="/industries/local-businesses">local business flyer distribution</TextLink>.
-        </p>
-      </Section>
+        <Section title="Who uses letterbox drops in Caulfield">
+          <Bullets
+            items={[
+              <>Hospitality and retail on Glen Huntly Road</>,
+              <>Businesses near the Monash Caulfield campus</>,
+              <><TextLink href="/industries/real-estate">Real estate agents</TextLink> working a compact suburb</>,
+              <><TextLink href="/industries/healthcare">Health practices</TextLink> near the Alfred and Cabrini precincts</>,
+              <>Race-day hospitality each spring</>,
+            ]}
+          />
+          <p>
+            Other businesses: see <TextLink href="/industries/local-businesses">local business flyer distribution</TextLink>.
+          </p>
+        </Section>
+      </SectionGroup>
 
       <div className="max-w-[1344px] mx-auto px-[clamp(20px,4vw,48px)] pt-10 pb-[clamp(76px,8.4vw,124px)]">
         <Callout title="Caulfield and nearby suburbs">

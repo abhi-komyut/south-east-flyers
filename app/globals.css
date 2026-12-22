@@ -425,3 +425,121 @@ a > .suburb-shape {
   from { clip-path: inset(0 0 100% 0 round 6px); }
   to { clip-path: inset(0 0 0 0 round 6px); }
 }
+
+/* ------------------------------------------------------------------ */
+/* Inner page layouts                                                  */
+/* ------------------------------------------------------------------ */
+
+.on-dark a:not([data-quote-cta]) {
+  color: #ffffff;
+}
+.on-dark .text-ink,
+.on-dark .text-body,
+.on-dark .text-muted {
+  color: inherit;
+}
+
+/* Suburb hero: the map runs to the right edge behind the copy. */
+.hero-suburb-map .hero-photo {
+  inset: 0 0 0 30%;
+}
+.hero-suburb-map .hero-scrim {
+  pointer-events: none;
+  background:
+    linear-gradient(90deg, #053f3f 30%, rgba(5, 63, 63, 0.86) 42%, rgba(5, 63, 63, 0) 62%),
+    linear-gradient(180deg, rgba(5, 63, 63, 0.8) 0, rgba(5, 63, 63, 0) 150px);
+}
+@media (max-width: 900px) {
+  .hero-suburb-map .hero-photo {
+    position: relative;
+    inset: auto;
+    height: 400px;
+  }
+  .hero-suburb-map .hero-scrim {
+    inset: auto 0 0 0;
+    height: 402px;
+    background: linear-gradient(180deg, #053f3f 0, rgba(5, 63, 63, 0) 26%);
+  }
+}
+
+/* Full-width checklists: ruled columns instead of a compact list. */
+.section-checks .bullets {
+  gap: 0 clamp(28px, 3.4vw, 56px);
+}
+.section-checks .bullets > li {
+  border-top: 1px solid rgba(16, 48, 47, 0.22);
+  padding: 22px 0 28px;
+  font-size: 18px;
+}
+@media (min-width: 1024px) {
+  .section-checks .bullets {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+  .section-checks .bullets:has(> li:nth-child(4):last-child) {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .wide-copy:has(> p + p) {
+    display: block;
+    columns: 2;
+    column-gap: 64px;
+  }
+  .wide-copy:has(> p + p) > p {
+    break-inside: avoid;
+    margin: 0 0 18px;
+  }
+}
+
+/* Steps strung along a walking route. */
+.walk-step {
+  position: relative;
+  display: grid;
+  grid-template-columns: 56px minmax(0, 1fr);
+  gap: clamp(20px, 2vw, 32px);
+}
+.walk-stop {
+  position: relative;
+  z-index: 1;
+  display: grid;
+  place-items: center;
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  background: var(--color-navy);
+  color: #ffffff;
+  font-size: 23px;
+  font-weight: 650;
+}
+.walk-step h3 {
+  padding-top: 13px;
+}
+.walk-step:not(:last-child)::before {
+  content: "";
+  position: absolute;
+  left: 25px;
+  top: 64px;
+  bottom: -8px;
+  width: 6px;
+  background: repeating-linear-gradient(180deg, var(--color-cta) 0 6px, transparent 6px 13px);
+}
+.walk-step:last-child .walk-stop {
+  background: var(--color-cta);
+  color: var(--color-ink);
+}
+.walk-step:last-child > div {
+  padding-bottom: 0;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .hero-suburb {
+    animation: suburb-in 1s cubic-bezier(0.16, 1, 0.3, 1) 0.5s both;
+  }
+  @supports (animation-timeline: view()) {
+    .walk-step:not(:last-child)::before {
+      animation: walk-line linear both;
+      animation-timeline: view();
+      animation-range: entry 60% cover 52%;
+    }
+  }
+}
+@keyframes suburb-in { from { fill: #17706d; } }
+@keyframes walk-line { from { clip-path: inset(0 0 100% 0); } to { clip-path: inset(0); } }

@@ -8,6 +8,7 @@ import {
   PageHero,
   FactsStrip,
   Section,
+  SectionGroup,
   Callout,
   TextLink,
   JsonLd,
@@ -102,28 +103,30 @@ export default function Healthcare() {
         ]}
       />
 
-      <Section title="Reaching your local catchment" first>
-        <p>
-          Most patients come from the neighbourhoods around a practice. That makes letterbox distribution a
-          practical way to introduce a new clinic, announce an opening or keep a local service front of mind with
-          the households nearby.
-        </p>
-        <p>
-          You provide the printed material and choose the suburbs around your practice; we deliver it and report on
-          where it went. We help with the distribution; the content of your material and any professional or
-          advertising standards that apply to it remain yours to determine.
-        </p>
-      </Section>
+      <SectionGroup photo={{ src: "/images/redesign/letterbox-close.jpg", alt: "A hand posting a flyer into a steel letterbox" }}>
+        <Section title="Reaching your local catchment" first>
+          <p>
+            Most patients come from the neighbourhoods around a practice. That makes letterbox distribution a
+            practical way to introduce a new clinic, announce an opening or keep a local service front of mind with
+            the households nearby.
+          </p>
+          <p>
+            You provide the printed material and choose the suburbs around your practice; we deliver it and report on
+            where it went. We help with the distribution; the content of your material and any professional or
+            advertising standards that apply to it remain yours to determine.
+          </p>
+        </Section>
+      </SectionGroup>
 
-      <div className="max-w-[1344px] mx-auto px-[clamp(20px,4vw,48px)] pt-10 pb-[clamp(76px,8.4vw,124px)]">
-        <Reveal as="section" className="bg-cream rounded-card p-9 sm:p-16 flex flex-col gap-9">
-          <h2 className="m-0 font-display text-[clamp(28px,2.8vw,38px)] leading-[1.15]">
+      <div className="on-dark section-pad bg-teal-deep px-[clamp(20px,4vw,48px)] text-white">
+        <Reveal as="section" className="mx-auto flex max-w-[1248px] flex-col gap-[clamp(36px,4vw,60px)]">
+          <h2 className="m-0 max-w-[900px] font-display text-[clamp(36px,5vw,72px)] leading-[1.02]">
             Common healthcare campaigns
           </h2>
-          <dl className="m-0 flex flex-wrap gap-7 gap-x-14">
+          <dl className="m-0 grid gap-x-10 gap-y-9 sm:grid-cols-2 lg:grid-cols-3">
             {useCases.map((uc) => (
-              <div key={uc.title} className="flex-[1_1_400px] pt-5 border-t border-[rgba(16,48,47,0.16)] flex flex-col gap-2">
-                <dt className="font-heading font-semibold text-lg">{uc.title}</dt>
+              <div key={uc.title} className="flex flex-col gap-2.5 border-t border-white/30 pt-6">
+                <dt className="font-display text-[24px] leading-[1.2]">{uc.title}</dt>
                 <dd className="m-0 text-base leading-relaxed text-body">{uc.body}</dd>
               </div>
             ))}
@@ -131,33 +134,35 @@ export default function Healthcare() {
         </Reveal>
       </div>
 
-      <Section title="Clinics we deliver for">
-        <p>
-          We run drops for <TextLink href="/industries/dentists">dental clinics</TextLink>,{" "}
-          <TextLink href="/industries/medical-clinics">GP and medical centres</TextLink> and{" "}
-          <TextLink href="/industries/vets">vet clinics</TextLink>. Each reaches the households closest to the practice.
-        </p>
-        <p>
-          Family suburbs like <TextLink href="/melbourne/flyer-distribution-bentleigh">Bentleigh</TextLink>,{" "}
-          <TextLink href="/melbourne/flyer-distribution-glen-waverley">Glen Waverley</TextLink> and{" "}
-          <TextLink href="/melbourne/flyer-distribution-mount-waverley">Mount Waverley</TextLink> suit clinics taking new
-          patients, since school-age families mean steady local demand.
-        </p>
-        <p>
-          Around <TextLink href="/melbourne/flyer-distribution-box-hill">Box Hill</TextLink> and Glen Waverley, a clinic
-          with Mandarin- or Cantonese-speaking staff can say so on the flyer, and many print one side in Chinese. A
-          single new patient who stays for years makes a local drop one of the better-value ways a practice can grow.
-        </p>
-      </Section>
+      <SectionGroup lead={false}>
+        <Section title="Clinics we deliver for">
+          <p>
+            We run drops for <TextLink href="/industries/dentists">dental clinics</TextLink>,{" "}
+            <TextLink href="/industries/medical-clinics">GP and medical centres</TextLink> and{" "}
+            <TextLink href="/industries/vets">vet clinics</TextLink>. Each reaches the households closest to the practice.
+          </p>
+          <p>
+            Family suburbs like <TextLink href="/melbourne/flyer-distribution-bentleigh">Bentleigh</TextLink>,{" "}
+            <TextLink href="/melbourne/flyer-distribution-glen-waverley">Glen Waverley</TextLink> and{" "}
+            <TextLink href="/melbourne/flyer-distribution-mount-waverley">Mount Waverley</TextLink> suit clinics taking new
+            patients, since school-age families mean steady local demand.
+          </p>
+          <p>
+            Around <TextLink href="/melbourne/flyer-distribution-box-hill">Box Hill</TextLink> and Glen Waverley, a clinic
+            with Mandarin- or Cantonese-speaking staff can say so on the flyer, and many print one side in Chinese. A
+            single new patient who stays for years makes a local drop one of the better-value ways a practice can grow.
+          </p>
+        </Section>
 
-      <Section title="Where this fits">
-        <p>
-          Campaigns run through our <TextLink href="/services/letterbox-distribution">letterbox drop</TextLink>{" "}
-          and <TextLink href="/services/targeted-flyer-distribution">targeted distribution</TextLink> services, are{" "}
-          <TextLink href="/services/gps-tracked-flyer-distribution">GPS-tracked</TextLink>, and run across the{" "}
-          <TextLink href="/melbourne/flyer-distribution-melbourne">suburbs we cover</TextLink>.
-        </p>
-      </Section>
+        <Section title="Where this fits">
+          <p>
+            Campaigns run through our <TextLink href="/services/letterbox-distribution">letterbox drop</TextLink>{" "}
+            and <TextLink href="/services/targeted-flyer-distribution">targeted distribution</TextLink> services, are{" "}
+            <TextLink href="/services/gps-tracked-flyer-distribution">GPS-tracked</TextLink>, and run across the{" "}
+            <TextLink href="/melbourne/flyer-distribution-melbourne">suburbs we cover</TextLink>.
+          </p>
+        </Section>
+      </SectionGroup>
 
       <div className="max-w-[1344px] mx-auto px-[clamp(20px,4vw,48px)] pt-10 pb-[clamp(76px,8.4vw,124px)]">
         <Callout title="Healthcare across Melbourne">

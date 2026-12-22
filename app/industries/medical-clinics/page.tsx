@@ -7,6 +7,7 @@ import {
   PageHero,
   FactsStrip,
   Section,
+  SectionGroup,
   Bullets,
   Callout,
   TextLink,
@@ -88,56 +89,58 @@ export default function MedicalClinics() {
         ]}
       />
 
-      <Section title="Patients want a GP close to home" first>
-        <p>
-          Families choose a GP they can reach quickly with a sick child, and older patients want one they can walk or
-          drive to easily. That makes the streets within a couple of kilometres the clinic&rsquo;s real market.
-        </p>
-        <p>
-          GP clinic marketing online mostly reaches people already searching. A flyer reaches the ones who aren&rsquo;t
-          yet, and sits in the drawer until their own GP retires or closes its books.
-        </p>
-      </Section>
+      <SectionGroup photo={{ src: "/images/redesign/hero-street.jpg", alt: "A walker checking flyers beside a brick letterbox on a leafy street" }}>
+        <Section title="Patients want a GP close to home" first>
+          <p>
+            Families choose a GP they can reach quickly with a sick child, and older patients want one they can walk or
+            drive to easily. That makes the streets within a couple of kilometres the clinic&rsquo;s real market.
+          </p>
+          <p>
+            GP clinic marketing online mostly reaches people already searching. A flyer reaches the ones who aren&rsquo;t
+            yet, and sits in the drawer until their own GP retires or closes its books.
+          </p>
+        </Section>
 
-      <Section title="What to put on medical clinic flyers">
-        <Bullets
-          items={[
-            <><strong>Your doctors</strong>, with names, and any languages or special interests such as women&rsquo;s health or skin checks.</>,
-            <><strong>Billing, stated exactly</strong>: who is bulk billed and what a standard consult costs for everyone else.</>,
-            <><strong>Hours and booking</strong>, including evenings, weekends and online booking if you offer them.</>,
-            <><strong>Services on site</strong>, such as pathology, nurse clinics, vaccinations or allied health.</>,
-          ]}
-        />
-        <p>
-          Medical advertising is regulated. AHPRA&rsquo;s guidelines rule out patient testimonials and misleading
-          claims, so keep the flyer factual. We deliver it; the content stays with your practice.
-        </p>
-      </Section>
+        <Section title="What to put on medical clinic flyers">
+          <Bullets
+            items={[
+              <><strong>Your doctors</strong>, with names, and any languages or special interests such as women&rsquo;s health or skin checks.</>,
+              <><strong>Billing, stated exactly</strong>: who is bulk billed and what a standard consult costs for everyone else.</>,
+              <><strong>Hours and booking</strong>, including evenings, weekends and online booking if you offer them.</>,
+              <><strong>Services on site</strong>, such as pathology, nurse clinics, vaccinations or allied health.</>,
+            ]}
+          />
+          <p>
+            Medical advertising is regulated. AHPRA&rsquo;s guidelines rule out patient testimonials and misleading
+            claims, so keep the flyer factual. We deliver it; the content stays with your practice.
+          </p>
+        </Section>
 
-      <Section title="New clinics, new GPs and quiet books">
-        <Bullets
-          items={[
-            <><strong>Opening a medical centre:</strong> new clinic opening flyers two to three weeks before the doors open, then again in the first month.</>,
-            <><strong>A new GP joins:</strong> tell the neighbourhood the clinic has new appointments, especially if the GP speaks another language.</>,
-            <><strong>Flu season:</strong> a drop in March or April about vaccination clinics brings patients in before winter.</>,
-          ]}
-        />
-      </Section>
+        <Section title="New clinics, new GPs and quiet books">
+          <Bullets
+            items={[
+              <><strong>Opening a medical centre:</strong> new clinic opening flyers two to three weeks before the doors open, then again in the first month.</>,
+              <><strong>A new GP joins:</strong> tell the neighbourhood the clinic has new appointments, especially if the GP speaks another language.</>,
+              <><strong>Flu season:</strong> a drop in March or April about vaccination clinics brings patients in before winter.</>,
+            ]}
+          />
+        </Section>
 
-      <Section title="Medical centre letterbox drops by area">
-        <p>
-          Family suburbs such as <TextLink href="/melbourne/flyer-distribution-bentleigh">Bentleigh</TextLink> and{" "}
-          <TextLink href="/melbourne/flyer-distribution-mount-waverley">Mount Waverley</TextLink> suit clinics that
-          focus on children&rsquo;s health and family care. Around{" "}
-          <TextLink href="/melbourne/flyer-distribution-box-hill">Box Hill</TextLink> and{" "}
-          <TextLink href="/melbourne/flyer-distribution-glen-waverley">Glen Waverley</TextLink>, clinics with GPs who
-          speak Mandarin or Cantonese often print one side in Chinese.
-        </p>
-        <p>
-          Put a &ldquo;How did you hear about us?&rdquo; question on your new patient form. Matched with the GPS
-          report, it shows which streets booked, so the next drop goes where it worked.
-        </p>
-      </Section>
+        <Section title="Medical centre letterbox drops by area">
+          <p>
+            Family suburbs such as <TextLink href="/melbourne/flyer-distribution-bentleigh">Bentleigh</TextLink> and{" "}
+            <TextLink href="/melbourne/flyer-distribution-mount-waverley">Mount Waverley</TextLink> suit clinics that
+            focus on children&rsquo;s health and family care. Around{" "}
+            <TextLink href="/melbourne/flyer-distribution-box-hill">Box Hill</TextLink> and{" "}
+            <TextLink href="/melbourne/flyer-distribution-glen-waverley">Glen Waverley</TextLink>, clinics with GPs who
+            speak Mandarin or Cantonese often print one side in Chinese.
+          </p>
+          <p>
+            Put a &ldquo;How did you hear about us?&rdquo; question on your new patient form. Matched with the GPS
+            report, it shows which streets booked, so the next drop goes where it worked.
+          </p>
+        </Section>
+      </SectionGroup>
 
       <div className="max-w-[1344px] mx-auto px-[clamp(20px,4vw,48px)] pt-10 pb-[clamp(76px,8.4vw,124px)]">
         <Callout title="Medical clinics across Melbourne">

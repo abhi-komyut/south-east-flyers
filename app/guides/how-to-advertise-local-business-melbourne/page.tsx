@@ -6,6 +6,7 @@ import {
   SITE_URL,
   PageHero,
   Section,
+  SectionGroup,
   Bullets,
   Callout,
   TextLink,
@@ -97,134 +98,136 @@ export default function LocalAdvertisingGuide() {
         image={{ src: "/images/redesign/walker-foot.jpg", alt: "A South East Flyers walker posting a flyer into a letterbox on a sunny Melbourne street" }}
       />
 
-      <Section title="Start with where your customers live" first>
-        <p>
-          A cafe, a plumber and a dental clinic all have the same advantage: their customers live nearby. Local
-          advertising works when it reaches those households often enough to be remembered, at a cost the business can
-          measure.
-        </p>
-        <p>
-          No single channel does everything. Below are the five we see Melbourne businesses use most, what each is
-          good at, and where each falls short. We run letterbox drops, so read that section with that in mind.
-        </p>
-      </Section>
+      <SectionGroup photo={{ src: "/images/redesign/hero-street.jpg", alt: "A walker checking flyers beside a brick letterbox on a leafy street" }}>
+        <Section title="Start with where your customers live" first>
+          <p>
+            A cafe, a plumber and a dental clinic all have the same advantage: their customers live nearby. Local
+            advertising works when it reaches those households often enough to be remembered, at a cost the business can
+            measure.
+          </p>
+          <p>
+            No single channel does everything. Below are the five we see Melbourne businesses use most, what each is
+            good at, and where each falls short. We run letterbox drops, so read that section with that in mind.
+          </p>
+        </Section>
 
-      <Section title="1. Google Business Profile">
-        <p>
-          This is the free listing that appears in Google Maps and the map results when someone searches for a
-          business type in your area. For most local businesses it is the single most important thing to set up.
-        </p>
-        <Bullets
-          items={[
-            <><strong>Good for:</strong> people already searching for what you sell, today.</>,
-            <><strong>Falls short:</strong> it only reaches people who search. It does nothing for households who haven&rsquo;t thought about you yet.</>,
-            <><strong>Do this:</strong> fill in every field, add real photos, post weekly and ask every customer for a review.</>,
-          ]}
-        />
-      </Section>
+        <Section title="1. Google Business Profile">
+          <p>
+            This is the free listing that appears in Google Maps and the map results when someone searches for a
+            business type in your area. For most local businesses it is the single most important thing to set up.
+          </p>
+          <Bullets
+            items={[
+              <><strong>Good for:</strong> people already searching for what you sell, today.</>,
+              <><strong>Falls short:</strong> it only reaches people who search. It does nothing for households who haven&rsquo;t thought about you yet.</>,
+              <><strong>Do this:</strong> fill in every field, add real photos, post weekly and ask every customer for a review.</>,
+            ]}
+          />
+        </Section>
 
-      <Section title="2. Local Facebook groups and community pages">
-        <p>
-          Most Melbourne suburbs have a community group where residents ask for recommendations. A genuine reply from
-          a local owner can bring work for free.
-        </p>
-        <Bullets
-          items={[
-            <><strong>Good for:</strong> trust and word of mouth, especially for trades and services.</>,
-            <><strong>Falls short:</strong> many groups limit business posts, and results depend on someone asking at the right moment.</>,
-            <><strong>Do this:</strong> follow each group&rsquo;s rules, answer questions helpfully, and let happy customers recommend you.</>,
-          ]}
-        />
-      </Section>
+        <Section title="2. Local Facebook groups and community pages">
+          <p>
+            Most Melbourne suburbs have a community group where residents ask for recommendations. A genuine reply from
+            a local owner can bring work for free.
+          </p>
+          <Bullets
+            items={[
+              <><strong>Good for:</strong> trust and word of mouth, especially for trades and services.</>,
+              <><strong>Falls short:</strong> many groups limit business posts, and results depend on someone asking at the right moment.</>,
+              <><strong>Do this:</strong> follow each group&rsquo;s rules, answer questions helpfully, and let happy customers recommend you.</>,
+            ]}
+          />
+        </Section>
 
-      <Section title="3. Signage and your shopfront">
-        <p>
-          For a shop, cafe or clinic, the building itself is advertising. Clear signage, an A-frame on the footpath and
-          a window that shows what you do reach everyone who walks or drives past.
-        </p>
-        <Bullets
-          items={[
-            <><strong>Good for:</strong> businesses on a busy strip with passing foot traffic.</>,
-            <><strong>Falls short:</strong> it only reaches people who pass, and does little for trades or mobile services.</>,
-            <><strong>Do this:</strong> check your council&rsquo;s rules on footpath signs before buying one.</>,
-          ]}
-        />
-      </Section>
+        <Section title="3. Signage and your shopfront">
+          <p>
+            For a shop, cafe or clinic, the building itself is advertising. Clear signage, an A-frame on the footpath and
+            a window that shows what you do reach everyone who walks or drives past.
+          </p>
+          <Bullets
+            items={[
+              <><strong>Good for:</strong> businesses on a busy strip with passing foot traffic.</>,
+              <><strong>Falls short:</strong> it only reaches people who pass, and does little for trades or mobile services.</>,
+              <><strong>Do this:</strong> check your council&rsquo;s rules on footpath signs before buying one.</>,
+            ]}
+          />
+        </Section>
 
-      <Section title="4. Google Ads">
-        <p>
-          Paid search ads put you at the top of the results for chosen search terms, and you pay when someone clicks.
-          Ads can be limited to a radius around your business.
-        </p>
-        <Bullets
-          items={[
-            <><strong>Good for:</strong> urgent needs such as emergency plumbing or locksmiths, where people search and call at once.</>,
-            <><strong>Falls short:</strong> costs per click vary widely by industry, and the calls stop when the budget does.</>,
-            <><strong>Do this:</strong> start small, track calls from the ads, and stop keywords that bring clicks but no customers.</>,
-          ]}
-        />
-      </Section>
+        <Section title="4. Google Ads">
+          <p>
+            Paid search ads put you at the top of the results for chosen search terms, and you pay when someone clicks.
+            Ads can be limited to a radius around your business.
+          </p>
+          <Bullets
+            items={[
+              <><strong>Good for:</strong> urgent needs such as emergency plumbing or locksmiths, where people search and call at once.</>,
+              <><strong>Falls short:</strong> costs per click vary widely by industry, and the calls stop when the budget does.</>,
+              <><strong>Do this:</strong> start small, track calls from the ads, and stop keywords that bring clicks but no customers.</>,
+            ]}
+          />
+        </Section>
 
-      <Section title="5. Letterbox drops">
-        <p>
-          A flyer delivered to every home in chosen streets reaches households whether or not they search, scroll or
-          walk past. It is the channel we run, so here is the honest version.
-        </p>
-        <Bullets
-          items={[
-            <><strong>Good for:</strong> businesses with a clear local catchment, such as trades, takeaway, clinics, groomers and agents.</>,
-            <><strong>Falls short:</strong> a single drop rarely builds a business. Results come from a clear offer, the right streets and repeat drops.</>,
-            <><strong>Do this:</strong> start with 1,000 to 2,500 homes, use an offer code only the flyer carries, and repeat in the streets that respond.</>,
-          ]}
-        />
-        <p>
-          Our drops are delivered on their own and GPS-tracked, from 1,000 flyers. The{" "}
-          <TextLink href="/letterbox-drop-cost">letterbox drop cost</TextLink> page covers quantities from 1,000 to
-          20,000 flyers.
-        </p>
-      </Section>
+        <Section title="5. Letterbox drops">
+          <p>
+            A flyer delivered to every home in chosen streets reaches households whether or not they search, scroll or
+            walk past. It is the channel we run, so here is the honest version.
+          </p>
+          <Bullets
+            items={[
+              <><strong>Good for:</strong> businesses with a clear local catchment, such as trades, takeaway, clinics, groomers and agents.</>,
+              <><strong>Falls short:</strong> a single drop rarely builds a business. Results come from a clear offer, the right streets and repeat drops.</>,
+              <><strong>Do this:</strong> start with 1,000 to 2,500 homes, use an offer code only the flyer carries, and repeat in the streets that respond.</>,
+            ]}
+          />
+          <p>
+            Our drops are delivered on their own and GPS-tracked, from 1,000 flyers. The{" "}
+            <TextLink href="/letterbox-drop-cost">letterbox drop cost</TextLink> page covers quantities from 1,000 to
+            20,000 flyers.
+          </p>
+        </Section>
 
-      <Section title="Putting it together">
-        <p>
-          A sensible order for most businesses: set up the Google Business Profile, collect reviews, join the local
-          groups, then test one paid channel at a time. Give each channel a few weeks and a way to measure it before
-          judging it.
-        </p>
-        <p>
-          For more on local business advertising ideas by trade, see our pages for{" "}
-          <TextLink href="/industries/plumbers">plumbers</TextLink>,{" "}
-          <TextLink href="/industries/restaurants">restaurants and cafes</TextLink> and{" "}
-          <TextLink href="/industries/real-estate">real estate agents</TextLink>, or the{" "}
-          <TextLink href="/industries/local-businesses">local business flyers</TextLink> hub.
-        </p>
-      </Section>
+        <Section title="Putting it together">
+          <p>
+            A sensible order for most businesses: set up the Google Business Profile, collect reviews, join the local
+            groups, then test one paid channel at a time. Give each channel a few weeks and a way to measure it before
+            judging it.
+          </p>
+          <p>
+            For more on local business advertising ideas by trade, see our pages for{" "}
+            <TextLink href="/industries/plumbers">plumbers</TextLink>,{" "}
+            <TextLink href="/industries/restaurants">restaurants and cafes</TextLink> and{" "}
+            <TextLink href="/industries/real-estate">real estate agents</TextLink>, or the{" "}
+            <TextLink href="/industries/local-businesses">local business flyers</TextLink> hub.
+          </p>
+        </Section>
 
-      <Section title="Letterbox drop advertising, compared with the other options">
-        <p>
-          Letterbox drop advertising is one of the five local channels this guide compares. It is not a social post and
-          it is not a printed ad on someone else&rsquo;s flyer. Your flyer goes in the letterbox on its own. That is
-          what we mean by exclusive delivery.
-        </p>
-        <p>
-          Letterbox marketing, or letterbox advertising, is worth considering when your customers live in a defined set
-          of streets, a suburb, a radius around a shop, or the area around a listing. It will not replace a Google
-          Business Profile, and it will not help if you need to reach another city. If you decide a drop is the right
-          channel, use the <TextLink href="/services/letterbox-distribution">letterbox drop page</TextLink> to book, and
-          the <TextLink href="/letterbox-drop-cost">letterbox drop cost page</TextLink> for starting prices ($180 per
-          1,000 flyers).
-        </p>
-      </Section>
+        <Section title="Letterbox drop advertising, compared with the other options">
+          <p>
+            Letterbox drop advertising is one of the five local channels this guide compares. It is not a social post and
+            it is not a printed ad on someone else&rsquo;s flyer. Your flyer goes in the letterbox on its own. That is
+            what we mean by exclusive delivery.
+          </p>
+          <p>
+            Letterbox marketing, or letterbox advertising, is worth considering when your customers live in a defined set
+            of streets, a suburb, a radius around a shop, or the area around a listing. It will not replace a Google
+            Business Profile, and it will not help if you need to reach another city. If you decide a drop is the right
+            channel, use the <TextLink href="/services/letterbox-distribution">letterbox drop page</TextLink> to book, and
+            the <TextLink href="/letterbox-drop-cost">letterbox drop cost page</TextLink> for starting prices ($180 per
+            1,000 flyers).
+          </p>
+        </Section>
 
-      <Section title="How to distribute flyers in a neighbourhood">
-        <p>
-          If you already have printed flyers, a letterbox drop is how we get them to the homes you choose in
-          Melbourne&rsquo;s south-east and east. You supply the flyers. We plan the streets, deliver each flyer on its
-          own (never bundled), and send a GPS report of the run. Starting prices are on the{" "}
-          <TextLink href="/letterbox-drop-cost">letterbox drop cost page</TextLink> ($180 per 1,000 flyers). To book,
-          use the <TextLink href="/services/flyer-distribution">flyer distribution</TextLink> or{" "}
-          <TextLink href="/services/letterbox-distribution">letterbox drop page</TextLink>.
-        </p>
-      </Section>
+        <Section title="How to distribute flyers in a neighbourhood">
+          <p>
+            If you already have printed flyers, a letterbox drop is how we get them to the homes you choose in
+            Melbourne&rsquo;s south-east and east. You supply the flyers. We plan the streets, deliver each flyer on its
+            own (never bundled), and send a GPS report of the run. Starting prices are on the{" "}
+            <TextLink href="/letterbox-drop-cost">letterbox drop cost page</TextLink> ($180 per 1,000 flyers). To book,
+            use the <TextLink href="/services/flyer-distribution">flyer distribution</TextLink> or{" "}
+            <TextLink href="/services/letterbox-distribution">letterbox drop page</TextLink>.
+          </p>
+        </Section>
+      </SectionGroup>
 
       <div className="max-w-[1344px] mx-auto px-[clamp(20px,4vw,48px)] pt-10 pb-[clamp(76px,8.4vw,124px)]">
         <Callout title="Local advertising in Melbourne's south-east">

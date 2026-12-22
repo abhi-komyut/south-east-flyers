@@ -7,6 +7,7 @@ import {
   PageHero,
   FactsStrip,
   Section,
+  SectionGroup,
   Bullets,
   Callout,
   TextLink,
@@ -88,74 +89,76 @@ export default function Carpenters() {
         ]}
       />
 
-      <Section title="Work owners plan ahead" first>
-        <p>
-          A new deck, a pergola or a wall of built-in wardrobes is rarely urgent. Owners think about it for weeks,
-          collect ideas and wait for the right season. The carpenter whose flyer is on the fridge when they decide is
-          the one they call.
-        </p>
-        <p>
-          That suits letterbox drops. A flyer delivered on its own, with one strong photo of your work, stays in the
-          house longer than a social post stays in a feed.
-        </p>
-      </Section>
+      <SectionGroup photo={{ src: "/images/redesign/letterbox-close.jpg", alt: "A hand posting a flyer into a steel letterbox" }}>
+        <Section title="Work owners plan ahead" first>
+          <p>
+            A new deck, a pergola or a wall of built-in wardrobes is rarely urgent. Owners think about it for weeks,
+            collect ideas and wait for the right season. The carpenter whose flyer is on the fridge when they decide is
+            the one they call.
+          </p>
+          <p>
+            That suits letterbox drops. A flyer delivered on its own, with one strong photo of your work, stays in the
+            house longer than a social post stays in a feed.
+          </p>
+        </Section>
 
-      <Section title="Decks, pergolas, built-ins and repairs">
-        <Bullets
-          items={[
-            <><strong>Decks and pergolas:</strong> backyard homes, with drops in late winter and early spring.</>,
-            <><strong>Built-in wardrobes and cabinetry:</strong> older homes with small original robes, and new owners settling in.</>,
-            <><strong>Doors, windows and repairs:</strong> period homes where timber needs regular work.</>,
-            <><strong>Fences and gates:</strong> streets where one new fence prompts the neighbours to replace theirs.</>,
-          ]}
-        />
-        <p>
-          Decking and pergola flyers and cabinet maker flyers reach different owners, so give each its own drop.
-        </p>
-      </Section>
+        <Section title="Decks, pergolas, built-ins and repairs">
+          <Bullets
+            items={[
+              <><strong>Decks and pergolas:</strong> backyard homes, with drops in late winter and early spring.</>,
+              <><strong>Built-in wardrobes and cabinetry:</strong> older homes with small original robes, and new owners settling in.</>,
+              <><strong>Doors, windows and repairs:</strong> period homes where timber needs regular work.</>,
+              <><strong>Fences and gates:</strong> streets where one new fence prompts the neighbours to replace theirs.</>,
+            ]}
+          />
+          <p>
+            Decking and pergola flyers and cabinet maker flyers reach different owners, so give each its own drop.
+          </p>
+        </Section>
 
-      <Section title="Where carpentry work clusters">
-        <p>
-          Family house suburbs with backyards are the best fit for outdoor work. Across our service area that includes{" "}
-          <TextLink href="/melbourne/flyer-distribution-bentleigh">Bentleigh</TextLink>,{" "}
-          <TextLink href="/melbourne/flyer-distribution-mount-waverley">Mount Waverley</TextLink> and{" "}
-          <TextLink href="/melbourne/flyer-distribution-sandringham">Sandringham</TextLink>, where summers are spent
-          outdoors.
-        </p>
-        <p>
-          Period homes in <TextLink href="/melbourne/flyer-distribution-malvern">Malvern</TextLink> and{" "}
-          <TextLink href="/melbourne/flyer-distribution-kew">Kew</TextLink> need careful joinery, restoration and
-          repairs. A flyer there should show detailed work rather than speed or price.
-        </p>
-      </Section>
+        <Section title="Where carpentry work clusters">
+          <p>
+            Family house suburbs with backyards are the best fit for outdoor work. Across our service area that includes{" "}
+            <TextLink href="/melbourne/flyer-distribution-bentleigh">Bentleigh</TextLink>,{" "}
+            <TextLink href="/melbourne/flyer-distribution-mount-waverley">Mount Waverley</TextLink> and{" "}
+            <TextLink href="/melbourne/flyer-distribution-sandringham">Sandringham</TextLink>, where summers are spent
+            outdoors.
+          </p>
+          <p>
+            Period homes in <TextLink href="/melbourne/flyer-distribution-malvern">Malvern</TextLink> and{" "}
+            <TextLink href="/melbourne/flyer-distribution-kew">Kew</TextLink> need careful joinery, restoration and
+            repairs. A flyer there should show detailed work rather than speed or price.
+          </p>
+        </Section>
 
-      <Section title="Carpentry flyers that get remembered">
-        <Bullets
-          items={[
-            <><strong>One photo of a finished job</strong>, ideally in the same suburb.</>,
-            <><strong>The work you do best</strong>, not a list of every job you could take on.</>,
-            <><strong>A free measure and quote</strong> as the next step.</>,
-            <><strong>Your licence or registration</strong>, if your work needs one.</>,
-          ]}
-        />
-        <p>
-          Carpenter marketing works best repeated. A second drop in the same streets a month later builds the
-          recognition that turns into a call.
-        </p>
-      </Section>
+        <Section title="Carpentry flyers that get remembered">
+          <Bullets
+            items={[
+              <><strong>One photo of a finished job</strong>, ideally in the same suburb.</>,
+              <><strong>The work you do best</strong>, not a list of every job you could take on.</>,
+              <><strong>A free measure and quote</strong> as the next step.</>,
+              <><strong>Your licence or registration</strong>, if your work needs one.</>,
+            ]}
+          />
+          <p>
+            Carpenter marketing works best repeated. A second drop in the same streets a month later builds the
+            recognition that turns into a call.
+          </p>
+        </Section>
 
-      <Section title="A year of carpentry work">
-        <p>
-          Outdoor work peaks from September to March, when owners want decks and pergolas finished for summer
-          entertaining. Indoor work fills the colder months: built-in wardrobes, shelving, doors and the small repairs
-          owners notice when they spend more time inside.
-        </p>
-        <p>
-          Plan two kinds of drop a year. In late winter, lead with decks and pergolas. In autumn, switch to built-ins
-          and repairs for the same streets. One set of households, two reasons to call you, and a GPS report for
-          each run so you can compare the response.
-        </p>
-      </Section>
+        <Section title="A year of carpentry work">
+          <p>
+            Outdoor work peaks from September to March, when owners want decks and pergolas finished for summer
+            entertaining. Indoor work fills the colder months: built-in wardrobes, shelving, doors and the small repairs
+            owners notice when they spend more time inside.
+          </p>
+          <p>
+            Plan two kinds of drop a year. In late winter, lead with decks and pergolas. In autumn, switch to built-ins
+            and repairs for the same streets. One set of households, two reasons to call you, and a GPS report for
+            each run so you can compare the response.
+          </p>
+        </Section>
+      </SectionGroup>
 
       <div className="max-w-[1344px] mx-auto px-[clamp(20px,4vw,48px)] pt-10 pb-[clamp(76px,8.4vw,124px)]">
         <Callout title="Carpenters across Melbourne">

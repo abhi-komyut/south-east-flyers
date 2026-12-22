@@ -7,6 +7,7 @@ import {
   PageHero,
   FactsStrip,
   Section,
+  SectionGroup,
   Callout,
   Bullets,
   TextLink,
@@ -81,7 +82,7 @@ export default function Sandringham() {
         ]}
         h1="Flyer Distribution & Letterbox Drops in Sandringham"
         lead="Get your flyers into letterboxes around Sandringham village and across 3191 with GPS-tracked flyer distribution."
-        image={{ src: "/images/redesign/map-teal.jpg", alt: "Map of Melbourne's suburbs showing the areas South East Flyers covers" }}
+        map={{ suburb: "Sandringham", alt: "Map of Melbourne's suburbs showing the areas South East Flyers covers" }}
       />
 
       <FactsStrip
@@ -93,43 +94,45 @@ export default function Sandringham() {
         ]}
       />
 
-      <Section title="Flyer distribution around Sandringham village" first>
-        <p>
-          Sandringham village wraps around the station at the end of the Sandringham line, a short walk from the
-          foreshore, the harbour and the yacht club. A targeted letterbox campaign across Sandringham can reach up to
-          4,900 homes. A flyer distribution run in Sandringham takes in the village, the foreshore and the quiet streets between.
-        </p>
-      </Section>
+      <SectionGroup photo={{ src: "/images/redesign/letterbox-close.jpg", alt: "A hand posting a flyer into a steel letterbox" }}>
+        <Section title="Flyer distribution around Sandringham village" first>
+          <p>
+            Sandringham village wraps around the station at the end of the Sandringham line, a short walk from the
+            foreshore, the harbour and the yacht club. A targeted letterbox campaign across Sandringham can reach up to
+            4,900 homes. A flyer distribution run in Sandringham takes in the village, the foreshore and the quiet streets between.
+          </p>
+        </Section>
 
-      <Section title="Letterbox drops for the village and bayside trades">
-        <p>
-          Sandringham is a strong area for the village cafes, butchers and boutiques that locals walk to, and for
-          landscapers, pool services and painters on the beachside houses. Agents send appraisal flyers to long-term
-          owners. Start with the village streets, or cover the whole suburb in one run.
-        </p>
-      </Section>
+        <Section title="Letterbox drops for the village and bayside trades">
+          <p>
+            Sandringham is a strong area for the village cafes, butchers and boutiques that locals walk to, and for
+            landscapers, pool services and painters on the beachside houses. Agents send appraisal flyers to long-term
+            owners. Start with the village streets, or cover the whole suburb in one run.
+          </p>
+        </Section>
 
-      <Section title="Time drops to the beach season">
-        <p>
-          As summer nears, residents spend on gardens, pools and outdoor living. Book a late-winter drop to land before
-          the rush.
-        </p>
-      </Section>
+        <Section title="Time drops to the beach season">
+          <p>
+            As summer nears, residents spend on gardens, pools and outdoor living. Book a late-winter drop to land before
+            the rush.
+          </p>
+        </Section>
 
-      <Section title="Who uses letterbox drops in Sandringham">
-        <Bullets
-          items={[
-            <>Cafes, restaurants and shops in Sandringham village</>,
-            <>Landscapers, pool services and outdoor trades before summer</>,
-            <><TextLink href="/industries/real-estate">Real estate agents</TextLink> working the bayside streets</>,
-            <><TextLink href="/industries/healthcare">Health practices</TextLink> near Sandringham Hospital and the village</>,
-            <><TextLink href="/industries/plumbers">Plumbers</TextLink>, <TextLink href="/industries/electricians">electricians</TextLink> and other <TextLink href="/industries/home-services">home services</TextLink></>,
-          ]}
-        />
-        <p>
-          Other businesses: see <TextLink href="/industries/local-businesses">local business flyer distribution</TextLink>.
-        </p>
-      </Section>
+        <Section title="Who uses letterbox drops in Sandringham">
+          <Bullets
+            items={[
+              <>Cafes, restaurants and shops in Sandringham village</>,
+              <>Landscapers, pool services and outdoor trades before summer</>,
+              <><TextLink href="/industries/real-estate">Real estate agents</TextLink> working the bayside streets</>,
+              <><TextLink href="/industries/healthcare">Health practices</TextLink> near Sandringham Hospital and the village</>,
+              <><TextLink href="/industries/plumbers">Plumbers</TextLink>, <TextLink href="/industries/electricians">electricians</TextLink> and other <TextLink href="/industries/home-services">home services</TextLink></>,
+            ]}
+          />
+          <p>
+            Other businesses: see <TextLink href="/industries/local-businesses">local business flyer distribution</TextLink>.
+          </p>
+        </Section>
+      </SectionGroup>
 
       <div className="max-w-[1344px] mx-auto px-[clamp(20px,4vw,48px)] pt-10 pb-[clamp(76px,8.4vw,124px)]">
         <Callout title="Sandringham and nearby suburbs">

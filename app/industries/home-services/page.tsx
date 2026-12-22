@@ -7,6 +7,7 @@ import {
   PageHero,
   FactsStrip,
   Section,
+  SectionGroup,
   Bullets,
   Callout,
   TextLink,
@@ -94,84 +95,86 @@ export default function HomeServices() {
         ]}
       />
 
-      <Section title="Why trades still use letterbox drops" first>
-        <p>
-          When a hot water system fails or a roof starts leaking, most households call the business they already know
-          about. A flyer on the fridge, or one that arrived last week, is often that business. Letterbox drops put your
-          name in the homes you can actually service, not people forty minutes away who will never book.
-        </p>
-        <p>
-          Exclusive delivery matters more for trades than most businesses. A plumber&rsquo;s flyer tucked inside a
-          supermarket catalogue is easy to miss; one that arrives on its own gets looked at.
-        </p>
-      </Section>
+      <SectionGroup photo={{ src: "/images/redesign/walker-foot.jpg", alt: "A walker delivering flyers on a residential street" }}>
+        <Section title="Why trades still use letterbox drops" first>
+          <p>
+            When a hot water system fails or a roof starts leaking, most households call the business they already know
+            about. A flyer on the fridge, or one that arrived last week, is often that business. Letterbox drops put your
+            name in the homes you can actually service, not people forty minutes away who will never book.
+          </p>
+          <p>
+            Exclusive delivery matters more for trades than most businesses. A plumber&rsquo;s flyer tucked inside a
+            supermarket catalogue is easy to miss; one that arrives on its own gets looked at.
+          </p>
+        </Section>
 
-      <Section title="Trades and home services we deliver for">
-        <Bullets
-          items={[
-            <><TextLink href="/industries/plumbers">Plumbers</TextLink>: blocked drains, hot water, gas fitting and emergency call-outs</>,
-            <><TextLink href="/industries/electricians">Electricians</TextLink>: safety switches, switchboards, lighting, solar and EV chargers</>,
-            <><TextLink href="/industries/roofing">Roofers</TextLink>: inspections, restorations, gutters and storm repairs</>,
-            <><TextLink href="/industries/builders">Builders</TextLink>: knockdown rebuilds, extensions and neighbour notices around a site</>,
-            <><TextLink href="/industries/renovation">Renovators</TextLink>: kitchens, bathrooms and whole-home renovations</>,
-            <>Carpenters: decks, pergolas, built-ins and repairs</>,
-            <><TextLink href="/industries/cleaning">Cleaners</TextLink>: regular home cleans, bathroom deep cleans and end-of-lease cleans</>,
-            <>Handymen, painters, pest control and landscapers</>,
-          ]}
-        />
-      </Section>
+        <Section title="Trades and home services we deliver for">
+          <Bullets
+            items={[
+              <><TextLink href="/industries/plumbers">Plumbers</TextLink>: blocked drains, hot water, gas fitting and emergency call-outs</>,
+              <><TextLink href="/industries/electricians">Electricians</TextLink>: safety switches, switchboards, lighting, solar and EV chargers</>,
+              <><TextLink href="/industries/roofing">Roofers</TextLink>: inspections, restorations, gutters and storm repairs</>,
+              <><TextLink href="/industries/builders">Builders</TextLink>: knockdown rebuilds, extensions and neighbour notices around a site</>,
+              <><TextLink href="/industries/renovation">Renovators</TextLink>: kitchens, bathrooms and whole-home renovations</>,
+              <>Carpenters: decks, pergolas, built-ins and repairs</>,
+              <><TextLink href="/industries/cleaning">Cleaners</TextLink>: regular home cleans, bathroom deep cleans and end-of-lease cleans</>,
+              <>Handymen, painters, pest control and landscapers</>,
+            ]}
+          />
+        </Section>
 
-      <Section title="Timing your drops through the year">
-        <p>
-          Home services marketing in Melbourne works to the weather: demand rises season by season, so dropping two to
-          four weeks before the busy period puts your flyer in the house before the problem does.
-        </p>
-        <div className="overflow-x-auto">
-          <table className="w-full text-left border border-line rounded-card overflow-hidden">
-            <thead className="bg-cream text-sm text-muted">
-              <tr>
-                <th scope="col" className="px-4 py-3 font-semibold">Drop in</th>
-                <th scope="col" className="px-4 py-3 font-semibold">Work households start looking for</th>
-              </tr>
-            </thead>
-            <tbody className="divide-y divide-line">
-              {seasons.map((s) => (
-                <tr key={s.months}>
-                  <td className="px-4 py-3 font-semibold text-ink whitespace-nowrap">{s.months}</td>
-                  <td className="px-4 py-3 text-sm">{s.demand}</td>
+        <Section title="Timing your drops through the year">
+          <p>
+            Home services marketing in Melbourne works to the weather: demand rises season by season, so dropping two to
+            four weeks before the busy period puts your flyer in the house before the problem does.
+          </p>
+          <div className="overflow-x-auto">
+            <table className="w-full text-left border border-line rounded-card overflow-hidden">
+              <thead className="bg-cream text-sm text-muted">
+                <tr>
+                  <th scope="col" className="px-4 py-3 font-semibold">Drop in</th>
+                  <th scope="col" className="px-4 py-3 font-semibold">Work households start looking for</th>
                 </tr>
-              ))}
-            </tbody>
-          </table>
-        </div>
-      </Section>
+              </thead>
+              <tbody className="divide-y divide-line">
+                {seasons.map((s) => (
+                  <tr key={s.months}>
+                    <td className="px-4 py-3 font-semibold text-ink whitespace-nowrap">{s.months}</td>
+                    <td className="px-4 py-3 text-sm">{s.demand}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+        </Section>
 
-      <Section title="Choosing the right streets for your trade">
-        <p>
-          The best streets depend on the work. Older brick and weatherboard homes need more plumbing, roofing and
-          electrical upgrades, which is also where handyman flyers tend to do best. Streets with big gardens suit
-          landscaping flyers, decking and pest control. Areas with lots of townhouses and units suit cleaners, and
-          suburbs with ageing homes on large blocks are where builders find knockdown rebuilds and painter flyers
-          get the most calls.
-        </p>
-        <p>
-          Tell us your trade and the jobs you want more of, and we will suggest which streets in your service area to
-          start with.
-        </p>
-      </Section>
+        <Section title="Choosing the right streets for your trade">
+          <p>
+            The best streets depend on the work. Older brick and weatherboard homes need more plumbing, roofing and
+            electrical upgrades, which is also where handyman flyers tend to do best. Streets with big gardens suit
+            landscaping flyers, decking and pest control. Areas with lots of townhouses and units suit cleaners, and
+            suburbs with ageing homes on large blocks are where builders find knockdown rebuilds and painter flyers
+            get the most calls.
+          </p>
+          <p>
+            Tell us your trade and the jobs you want more of, and we will suggest which streets in your service area to
+            start with.
+          </p>
+        </Section>
 
-      <Section title="Neighbour drops around your jobs">
-        <p>
-          Every job you do is an advertisement to the street around it. Neighbours see the ute, the scaffolding or the
-          new roof. A 1,000-flyer drop in the surrounding streets, mentioning the job nearby, turns that attention
-          into enquiries.
-        </p>
-        <p>
-          Builders and renovators also use neighbour drops to let residents know about work hours and contact details
-          before a project starts, which helps keep the street on side. It is a small, low-cost piece of home services
-          marketing.
-        </p>
-      </Section>
+        <Section title="Neighbour drops around your jobs">
+          <p>
+            Every job you do is an advertisement to the street around it. Neighbours see the ute, the scaffolding or the
+            new roof. A 1,000-flyer drop in the surrounding streets, mentioning the job nearby, turns that attention
+            into enquiries.
+          </p>
+          <p>
+            Builders and renovators also use neighbour drops to let residents know about work hours and contact details
+            before a project starts, which helps keep the street on side. It is a small, low-cost piece of home services
+            marketing.
+          </p>
+        </Section>
+      </SectionGroup>
 
       <div className="max-w-[1344px] mx-auto px-[clamp(20px,4vw,48px)] pt-10 pb-[clamp(76px,8.4vw,124px)]">
         <Callout title="Trades across Melbourne">

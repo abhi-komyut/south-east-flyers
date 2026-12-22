@@ -7,6 +7,7 @@ import {
   PageHero,
   FactsStrip,
   Section,
+  SectionGroup,
   Callout,
   Bullets,
   TextLink,
@@ -81,7 +82,7 @@ export default function GlenIris() {
         ]}
         h1="Flyer Distribution & Letterbox Drops in Glen Iris"
         lead="Get your flyers into letterboxes along High Street and across 3146 with GPS-tracked flyer distribution."
-        image={{ src: "/images/redesign/map-teal.jpg", alt: "Map of Melbourne's suburbs showing the areas South East Flyers covers" }}
+        map={{ suburb: "Glen Iris", alt: "Map of Melbourne's suburbs showing the areas South East Flyers covers" }}
       />
 
       <FactsStrip
@@ -93,44 +94,46 @@ export default function GlenIris() {
         ]}
       />
 
-      <Section title="Flyer distribution along Gardiners Creek, Glen Iris" first>
-        <p>
-          Glen Iris follows Gardiners Creek between Malvern and Camberwell, split between Stonnington in the west and
-          Boroondara in the east, with Gardiner and Glen Iris stations in the middle. A targeted letterbox campaign
-          across Glen Iris can reach up to 11,300 homes. Our walkers skip locked mailrooms, and your GPS report shows
-          every block covered. Flyer distribution in Glen Iris follows Gardiners Creek through the Stonnington and Boroondara halves alike.
-        </p>
-      </Section>
+      <SectionGroup photo={{ src: "/images/redesign/letterbox-close.jpg", alt: "A hand posting a flyer into a steel letterbox" }}>
+        <Section title="Flyer distribution along Gardiners Creek, Glen Iris" first>
+          <p>
+            Glen Iris follows Gardiners Creek between Malvern and Camberwell, split between Stonnington in the west and
+            Boroondara in the east, with Gardiner and Glen Iris stations in the middle. A targeted letterbox campaign
+            across Glen Iris can reach up to 11,300 homes. Our walkers skip locked mailrooms, and your GPS report shows
+            every block covered. Flyer distribution in Glen Iris follows Gardiners Creek through the Stonnington and Boroondara halves alike.
+          </p>
+        </Section>
 
-      <Section title="Letterbox drops for Glen Iris trades and shops">
-        <p>
-          Glen Iris is a strong area for <TextLink href="/industries/renovation">renovators</TextLink>,{" "}
-          <TextLink href="/industries/electricians">electricians</TextLink>, painters and gardeners on its established
-          homes, and for the shops on High Street and near Burke Road. Start near your shop, then widen the run.
-        </p>
-      </Section>
+        <Section title="Letterbox drops for Glen Iris trades and shops">
+          <p>
+            Glen Iris is a strong area for <TextLink href="/industries/renovation">renovators</TextLink>,{" "}
+            <TextLink href="/industries/electricians">electricians</TextLink>, painters and gardeners on its established
+            homes, and for the shops on High Street and near Burke Road. Start near your shop, then widen the run.
+          </p>
+        </Section>
 
-      <Section title="Two sides, two shopping centres">
-        <p>
-          Residents in the west shop on High Street; those in the east head to Burke Road and Camberwell Junction. Drop
-          around the strip your customers actually use.
-        </p>
-      </Section>
+        <Section title="Two sides, two shopping centres">
+          <p>
+            Residents in the west shop on High Street; those in the east head to Burke Road and Camberwell Junction. Drop
+            around the strip your customers actually use.
+          </p>
+        </Section>
 
-      <Section title="Who uses letterbox drops in Glen Iris">
-        <Bullets
-          items={[
-            <>Renovators, electricians, painters and gardeners working on established homes</>,
-            <><TextLink href="/industries/real-estate">Real estate agents</TextLink> working family homes and townhouses</>,
-            <>Cafes and shops on High Street and near Burke Road</>,
-            <>Tutors, music schools and kids&rsquo; programs</>,
-            <><TextLink href="/industries/healthcare">Physios, dentists and GPs</TextLink> serving local families</>,
-          ]}
-        />
-        <p>
-          Other businesses: see <TextLink href="/industries/local-businesses">local business flyer distribution</TextLink>.
-        </p>
-      </Section>
+        <Section title="Who uses letterbox drops in Glen Iris">
+          <Bullets
+            items={[
+              <>Renovators, electricians, painters and gardeners working on established homes</>,
+              <><TextLink href="/industries/real-estate">Real estate agents</TextLink> working family homes and townhouses</>,
+              <>Cafes and shops on High Street and near Burke Road</>,
+              <>Tutors, music schools and kids&rsquo; programs</>,
+              <><TextLink href="/industries/healthcare">Physios, dentists and GPs</TextLink> serving local families</>,
+            ]}
+          />
+          <p>
+            Other businesses: see <TextLink href="/industries/local-businesses">local business flyer distribution</TextLink>.
+          </p>
+        </Section>
+      </SectionGroup>
 
       <div className="max-w-[1344px] mx-auto px-[clamp(20px,4vw,48px)] pt-10 pb-[clamp(76px,8.4vw,124px)]">
         <Callout title="Glen Iris and nearby suburbs">

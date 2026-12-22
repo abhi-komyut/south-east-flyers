@@ -7,6 +7,7 @@ import {
   PageHero,
   FactsStrip,
   Section,
+  SectionGroup,
   Callout,
   Bullets,
   TextLink,
@@ -81,7 +82,7 @@ export default function BrightonEast() {
         ]}
         h1="Flyer Distribution & Letterbox Drops in Brighton East"
         lead="Get your flyers into letterboxes along Hawthorn Road and across 3187 with GPS-tracked flyer distribution."
-        image={{ src: "/images/redesign/map-teal.jpg", alt: "Map of Melbourne's suburbs showing the areas South East Flyers covers" }}
+        map={{ suburb: "Brighton East", alt: "Map of Melbourne's suburbs showing the areas South East Flyers covers" }}
       />
 
       <FactsStrip
@@ -93,43 +94,45 @@ export default function BrightonEast() {
         ]}
       />
 
-      <Section title="Flyer distribution around Hawthorn Road, Brighton East" first>
-        <p>
-          Brighton East sits east of the Nepean Highway, between Brighton and Bentleigh, with Hawthorn Road carrying its
-          main shops and Dendy Park and the public golf course nearby. A targeted letterbox campaign across Brighton
-          East can reach up to 6,400 homes. Our flyer distribution in Brighton East works the house streets around Hawthorn Road and Dendy Park.
-        </p>
-      </Section>
+      <SectionGroup photo={{ src: "/images/redesign/letterbox-close.jpg", alt: "A hand posting a flyer into a steel letterbox" }}>
+        <Section title="Flyer distribution around Hawthorn Road, Brighton East" first>
+          <p>
+            Brighton East sits east of the Nepean Highway, between Brighton and Bentleigh, with Hawthorn Road carrying its
+            main shops and Dendy Park and the public golf course nearby. A targeted letterbox campaign across Brighton
+            East can reach up to 6,400 homes. Our flyer distribution in Brighton East works the house streets around Hawthorn Road and Dendy Park.
+          </p>
+        </Section>
 
-      <Section title="Letterbox drops for Brighton East agents and trades">
-        <p>
-          Brighton East is a strong area for agents working its long-held family homes, and for the home trades keeping
-          the houses in shape. Family services do well in the quiet streets. Start with the streets around Hawthorn
-          Road, or cover the whole suburb in one run.
-        </p>
-      </Section>
+        <Section title="Letterbox drops for Brighton East agents and trades">
+          <p>
+            Brighton East is a strong area for agents working its long-held family homes, and for the home trades keeping
+            the houses in shape. Family services do well in the quiet streets. Start with the streets around Hawthorn
+            Road, or cover the whole suburb in one run.
+          </p>
+        </Section>
 
-      <Section title="Houses, not apartments">
-        <p>
-          With very few apartment blocks, almost every home has a letterbox at the street, so a walker reaches nearly
-          every household on the route.
-        </p>
-      </Section>
+        <Section title="Houses, not apartments">
+          <p>
+            With very few apartment blocks, almost every home has a letterbox at the street, so a walker reaches nearly
+            every household on the route.
+          </p>
+        </Section>
 
-      <Section title="Who uses letterbox drops in Brighton East">
-        <Bullets
-          items={[
-            <>Landscapers, pool services, <TextLink href="/industries/roofing">roofers</TextLink> and other home trades</>,
-            <><TextLink href="/industries/real-estate">Real estate agents</TextLink> working family homes and long-held properties</>,
-            <>Cafes, takeaway and services on Hawthorn Road</>,
-            <>Tutors, swim schools and kids&rsquo; programs</>,
-            <><TextLink href="/industries/dentists">Dental</TextLink> and family health practices</>,
-          ]}
-        />
-        <p>
-          Other businesses: see <TextLink href="/industries/local-businesses">local business flyer distribution</TextLink>.
-        </p>
-      </Section>
+        <Section title="Who uses letterbox drops in Brighton East">
+          <Bullets
+            items={[
+              <>Landscapers, pool services, <TextLink href="/industries/roofing">roofers</TextLink> and other home trades</>,
+              <><TextLink href="/industries/real-estate">Real estate agents</TextLink> working family homes and long-held properties</>,
+              <>Cafes, takeaway and services on Hawthorn Road</>,
+              <>Tutors, swim schools and kids&rsquo; programs</>,
+              <><TextLink href="/industries/dentists">Dental</TextLink> and family health practices</>,
+            ]}
+          />
+          <p>
+            Other businesses: see <TextLink href="/industries/local-businesses">local business flyer distribution</TextLink>.
+          </p>
+        </Section>
+      </SectionGroup>
 
       <div className="max-w-[1344px] mx-auto px-[clamp(20px,4vw,48px)] pt-10 pb-[clamp(76px,8.4vw,124px)]">
         <Callout title="Brighton East and nearby suburbs">

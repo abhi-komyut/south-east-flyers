@@ -7,6 +7,7 @@ import {
   PageHero,
   FactsStrip,
   Section,
+  SectionGroup,
   Callout,
   Bullets,
   TextLink,
@@ -80,7 +81,7 @@ export default function Hawthorn() {
         ]}
         h1="Flyer Distribution & Letterbox Drops in Hawthorn"
         lead="Get your flyers into letterboxes around Glenferrie Road and across 3122 with GPS-tracked flyer distribution."
-        image={{ src: "/images/redesign/map-teal.jpg", alt: "Map of Melbourne's suburbs showing the areas South East Flyers covers" }}
+        map={{ suburb: "Hawthorn", alt: "Map of Melbourne's suburbs showing the areas South East Flyers covers" }}
       />
 
       <FactsStrip
@@ -92,44 +93,46 @@ export default function Hawthorn() {
         ]}
       />
 
-      <Section title="Flyer distribution around Glenferrie Road, Hawthorn" first>
-        <p>
-          Hawthorn is an inner-east suburb in the City of Boroondara, with Glenferrie Road as its main strip and
-          Hawthorn and Glenferrie stations on the Belgrave, Lilydale and Alamein lines. A targeted letterbox campaign
-          across Hawthorn can reach up to 11,900 homes. Our walkers skip locked mailrooms, and your GPS report shows
-          every block covered. Our flyer distribution in Hawthorn runs from the Swinburne end of Glenferrie Road out toward Kew.
-        </p>
-      </Section>
+      <SectionGroup photo={{ src: "/images/redesign/ebike-lg.jpg", alt: "An e-bike distributor stopping at a letterbox on a residential street" }}>
+        <Section title="Flyer distribution around Glenferrie Road, Hawthorn" first>
+          <p>
+            Hawthorn is an inner-east suburb in the City of Boroondara, with Glenferrie Road as its main strip and
+            Hawthorn and Glenferrie stations on the Belgrave, Lilydale and Alamein lines. A targeted letterbox campaign
+            across Hawthorn can reach up to 11,900 homes. Our walkers skip locked mailrooms, and your GPS report shows
+            every block covered. Our flyer distribution in Hawthorn runs from the Swinburne end of Glenferrie Road out toward Kew.
+          </p>
+        </Section>
 
-      <Section title="Letterbox drops for two audiences">
-        <p>
-          Swinburne University sits in Hawthorn, so the blocks near the station suit cafes and services aimed at
-          students, while the house streets further out suit trades and family services. Scotch College families add to
-          the Glenferrie Road trade. Tell us your audience and we plan the route around it.
-        </p>
-      </Section>
+        <Section title="Letterbox drops for two audiences">
+          <p>
+            Swinburne University sits in Hawthorn, so the blocks near the station suit cafes and services aimed at
+            students, while the house streets further out suit trades and family services. Scotch College families add to
+            the Glenferrie Road trade. Tell us your audience and we plan the route around it.
+          </p>
+        </Section>
 
-      <Section title="Apartments near the station, houses further out">
-        <p>
-          Blocks near Glenferrie Road are mostly flats; the streets toward Hawthorn East and Kew are houses with a
-          letterbox at the gate, where coverage is near complete.
-        </p>
-      </Section>
+        <Section title="Apartments near the station, houses further out">
+          <p>
+            Blocks near Glenferrie Road are mostly flats; the streets toward Hawthorn East and Kew are houses with a
+            letterbox at the gate, where coverage is near complete.
+          </p>
+        </Section>
 
-      <Section title="Who uses letterbox drops in Hawthorn">
-        <Bullets
-          items={[
-            <>Cafes, cheap eats and services aimed at students near Swinburne</>,
-            <><TextLink href="/industries/real-estate">Real estate agents</TextLink> working both rentals and family homes</>,
-            <><TextLink href="/industries/home-services">Home services</TextLink> such as <TextLink href="/industries/plumbers">plumbers</TextLink> and <TextLink href="/industries/roofing">roofers</TextLink> on the older houses</>,
-            <><TextLink href="/industries/healthcare">Dentists, GPs and physios</TextLink> along Glenferrie Road</>,
-            <>Tutors and services aimed at families in the quieter streets</>,
-          ]}
-        />
-        <p>
-          Other businesses: see <TextLink href="/industries/local-businesses">local business flyer distribution</TextLink>.
-        </p>
-      </Section>
+        <Section title="Who uses letterbox drops in Hawthorn">
+          <Bullets
+            items={[
+              <>Cafes, cheap eats and services aimed at students near Swinburne</>,
+              <><TextLink href="/industries/real-estate">Real estate agents</TextLink> working both rentals and family homes</>,
+              <><TextLink href="/industries/home-services">Home services</TextLink> such as <TextLink href="/industries/plumbers">plumbers</TextLink> and <TextLink href="/industries/roofing">roofers</TextLink> on the older houses</>,
+              <><TextLink href="/industries/healthcare">Dentists, GPs and physios</TextLink> along Glenferrie Road</>,
+              <>Tutors and services aimed at families in the quieter streets</>,
+            ]}
+          />
+          <p>
+            Other businesses: see <TextLink href="/industries/local-businesses">local business flyer distribution</TextLink>.
+          </p>
+        </Section>
+      </SectionGroup>
 
       <div className="max-w-[1344px] mx-auto px-[clamp(20px,4vw,48px)] pt-10 pb-[clamp(76px,8.4vw,124px)]">
         <Callout title="Hawthorn and nearby suburbs">

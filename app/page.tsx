@@ -269,6 +269,7 @@ export default function Home() {
       </section>
 
       <StepsBand
+        layout="row"
         title="From quote to GPS report in four steps"
         steps={[
           { title: "Tell us your suburbs", body: "Choose suburbs or streets. We'll suggest the areas most likely to respond to your offer." },

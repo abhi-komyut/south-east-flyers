@@ -8,6 +8,7 @@ import {
   PageHero,
   FactsStrip,
   Section,
+  SectionGroup,
   Callout,
   Bullets,
   TextLink,
@@ -97,31 +98,33 @@ export default function LocalBusinesses() {
         ]}
       />
 
-      <Section title="Why letterbox drops suit local businesses" first>
-        <p>
-          Most local businesses draw customers from a few kilometres around them. A letterbox drop puts your offer in
-          front of every household in that area, whether or not they follow you online or search for you that week.
-        </p>
-        <p>
-          It is also easy to control. You choose the streets, the quantity and the timing, and the GPS report shows
-          where each flyer went. If one area brings in calls and another doesn&rsquo;t, the next drop goes where the
-          calls came from.
-        </p>
-        <p>
-          Small business flyers work the same way whether you run one shop or five: pick the streets, set the
-          quantity, and let the GPS report tell you where to go next.
-        </p>
-      </Section>
+      <SectionGroup photo={{ src: "/images/redesign/hero-street.jpg", alt: "A walker checking flyers beside a brick letterbox on a leafy street" }}>
+        <Section title="Why letterbox drops suit local businesses" first>
+          <p>
+            Most local businesses draw customers from a few kilometres around them. A letterbox drop puts your offer in
+            front of every household in that area, whether or not they follow you online or search for you that week.
+          </p>
+          <p>
+            It is also easy to control. You choose the streets, the quantity and the timing, and the GPS report shows
+            where each flyer went. If one area brings in calls and another doesn&rsquo;t, the next drop goes where the
+            calls came from.
+          </p>
+          <p>
+            Small business flyers work the same way whether you run one shop or five: pick the streets, set the
+            quantity, and let the GPS report tell you where to go next.
+          </p>
+        </Section>
+      </SectionGroup>
 
-      <div className="max-w-[1344px] mx-auto px-[clamp(20px,4vw,48px)] pt-10 pb-[clamp(76px,8.4vw,124px)]">
-        <Reveal as="section" className="bg-cream rounded-card p-9 sm:p-16 flex flex-col gap-9">
-          <h2 className="m-0 font-display text-[clamp(28px,2.8vw,38px)] leading-[1.15]">
+      <div className="on-dark section-pad bg-teal-deep px-[clamp(20px,4vw,48px)] text-white">
+        <Reveal as="section" className="mx-auto flex max-w-[1248px] flex-col gap-[clamp(36px,4vw,60px)]">
+          <h2 className="m-0 max-w-[900px] font-display text-[clamp(36px,5vw,72px)] leading-[1.02]">
             Local businesses we deliver for
           </h2>
-          <dl className="m-0 flex flex-wrap gap-7 gap-x-10">
+          <dl className="m-0 grid gap-x-10 gap-y-9 sm:grid-cols-2 lg:grid-cols-3">
             {businesses.map((b) => (
-              <div key={b.name} className="flex-[1_1_300px] pt-5 border-t border-[rgba(16,48,47,0.16)] flex flex-col gap-2">
-                <dt className="font-heading font-semibold text-lg">
+              <div key={b.name} className="flex flex-col gap-2.5 border-t border-white/30 pt-6">
+                <dt className="font-display text-[24px] leading-[1.2]">
                   {b.href ? <TextLink href={b.href}>{b.name}</TextLink> : b.name}
                 </dt>
                 <dd className="m-0 text-[15px] leading-relaxed text-body">{b.note}</dd>
@@ -131,47 +134,49 @@ export default function LocalBusinesses() {
         </Reveal>
       </div>
 
-      <Section title="What a local flyer needs to do">
-        <p>Local business flyers have one job: make the right household pick up the phone. The ones that work usually have:</p>
-        <Bullets
-          items={[
-            <>One clear offer on the front, such as a first-visit discount, a free quote or a new menu.</>,
-            <>Your phone number large enough to read from arm&rsquo;s length.</>,
-            <>A reason to act now: a date, a season or a limited number of spots.</>,
-            <>Something that proves you are local, like your suburb, a map or a familiar landmark.</>,
-            <>A way to track it: a unique code, a QR link or a mention of &ldquo;the flyer&rdquo; when people call.</>,
-          ]}
-        />
-      </Section>
+      <SectionGroup lead={false}>
+        <Section title="What a local flyer needs to do">
+          <p>Local business flyers have one job: make the right household pick up the phone. The ones that work usually have:</p>
+          <Bullets
+            items={[
+              <>One clear offer on the front, such as a first-visit discount, a free quote or a new menu.</>,
+              <>Your phone number large enough to read from arm&rsquo;s length.</>,
+              <>A reason to act now: a date, a season or a limited number of spots.</>,
+              <>Something that proves you are local, like your suburb, a map or a familiar landmark.</>,
+              <>A way to track it: a unique code, a QR link or a mention of &ldquo;the flyer&rdquo; when people call.</>,
+            ]}
+          />
+        </Section>
 
-      <Section title="Measuring what a drop brings in">
-        <p>
-          Much of what local businesses spend on marketing is hard to measure. A letterbox drop isn&rsquo;t: give the
-          flyer its own offer code, QR link or phone extension, and ask every new customer how they heard about
-          you for the next few weeks.
-        </p>
-        <p>
-          Compare those numbers with the GPS report. If most enquiries came from three streets out of ten, the next
-          drop concentrates there. After two or three drops you know which streets are worth the spend and which
-          aren&rsquo;t, which is more than most online ads will tell a local business.
-        </p>
-        <p>
-          That kind of street-by-street feedback is rare in small business marketing, and it lets you spend the next
-          drop only where it has already worked.
-        </p>
-      </Section>
+        <Section title="Measuring what a drop brings in">
+          <p>
+            Much of what local businesses spend on marketing is hard to measure. A letterbox drop isn&rsquo;t: give the
+            flyer its own offer code, QR link or phone extension, and ask every new customer how they heard about
+            you for the next few weeks.
+          </p>
+          <p>
+            Compare those numbers with the GPS report. If most enquiries came from three streets out of ten, the next
+            drop concentrates there. After two or three drops you know which streets are worth the spend and which
+            aren&rsquo;t, which is more than most online ads will tell a local business.
+          </p>
+          <p>
+            That kind of street-by-street feedback is rare in small business marketing, and it lets you spend the next
+            drop only where it has already worked.
+          </p>
+        </Section>
 
-      <Section title="Local flyer distribution, street by street">
-        <p>
-          This is local business marketing Melbourne shops and clinics already know, with GPS proof
-          added on top. We cover Melbourne&rsquo;s south-east and eastern suburbs on foot and by e-bike.
-          Tell us your address and how far your customers travel, and we will suggest the streets to start
-          with. See{" "}
-          <TextLink href="/melbourne/flyer-distribution-brighton">flyer distribution in Brighton</TextLink> for an example
-          of what a suburb drop includes, or our{" "}
-          <TextLink href="/melbourne/flyer-distribution-melbourne">Melbourne service area</TextLink> for the full list. Comparing channels? Read <TextLink href="/guides/how-to-advertise-local-business-melbourne">how to advertise a local business in Melbourne</TextLink>.
-        </p>
-      </Section>
+        <Section title="Local flyer distribution, street by street">
+          <p>
+            This is local business marketing Melbourne shops and clinics already know, with GPS proof
+            added on top. We cover Melbourne&rsquo;s south-east and eastern suburbs on foot and by e-bike.
+            Tell us your address and how far your customers travel, and we will suggest the streets to start
+            with. See{" "}
+            <TextLink href="/melbourne/flyer-distribution-brighton">flyer distribution in Brighton</TextLink> for an example
+            of what a suburb drop includes, or our{" "}
+            <TextLink href="/melbourne/flyer-distribution-melbourne">Melbourne service area</TextLink> for the full list. Comparing channels? Read <TextLink href="/guides/how-to-advertise-local-business-melbourne">how to advertise a local business in Melbourne</TextLink>.
+          </p>
+        </Section>
+      </SectionGroup>
 
       <div className="max-w-[1344px] mx-auto px-[clamp(20px,4vw,48px)] pt-10 pb-[clamp(76px,8.4vw,124px)]">
         <Callout title="Local businesses across Melbourne">

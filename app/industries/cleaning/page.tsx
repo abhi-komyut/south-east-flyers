@@ -7,6 +7,7 @@ import {
   PageHero,
   FactsStrip,
   Section,
+  SectionGroup,
   Bullets,
   Callout,
   TextLink,
@@ -88,65 +89,67 @@ export default function Cleaning() {
         ]}
       />
 
-      <Section title="Cleaning is a route business" first>
-        <p>
-          A cleaner&rsquo;s profit depends on travel. Three homes in the same street can be done in a morning; three
-          homes in three suburbs take the whole day. The most valuable new client lives near the clients you already
-          have.
-        </p>
-        <p>
-          Letterbox drops let you choose exactly those streets. Give us the suburbs on your current route, we cover the
-          homes around them, and the GPS report shows which streets received your flyer.
-        </p>
-      </Section>
+      <SectionGroup photo={{ src: "/images/redesign/hero-street.jpg", alt: "A walker checking flyers beside a brick letterbox on a leafy street" }}>
+        <Section title="Cleaning is a route business" first>
+          <p>
+            A cleaner&rsquo;s profit depends on travel. Three homes in the same street can be done in a morning; three
+            homes in three suburbs take the whole day. The most valuable new client lives near the clients you already
+            have.
+          </p>
+          <p>
+            Letterbox drops let you choose exactly those streets. Give us the suburbs on your current route, we cover the
+            homes around them, and the GPS report shows which streets received your flyer.
+          </p>
+        </Section>
 
-      <Section title="One client, years of bookings">
-        <p>
-          A regular clean is booked every week or fortnight. A single household that signs up can be worth
-          thousands of dollars a year, which is why cleaning businesses can afford to repeat drops in the same
-          streets.
-        </p>
-        <p>
-          Most households don&rsquo;t book after the first flyer. They keep it, mention it to a partner and book when
-          life gets busy. A second drop four to six weeks later is often the one that brings the call.
-        </p>
-      </Section>
+        <Section title="One client, years of bookings">
+          <p>
+            A regular clean is booked every week or fortnight. A single household that signs up can be worth
+            thousands of dollars a year, which is why cleaning businesses can afford to repeat drops in the same
+            streets.
+          </p>
+          <p>
+            Most households don&rsquo;t book after the first flyer. They keep it, mention it to a partner and book when
+            life gets busy. A second drop four to six weeks later is often the one that brings the call.
+          </p>
+        </Section>
 
-      <Section title="Regular, bathroom and end-of-lease cleans">
-        <Bullets
-          items={[
-            <><strong>Regular house cleans</strong> suit family streets in suburbs like <TextLink href="/melbourne/flyer-distribution-bentleigh">Bentleigh</TextLink> and <TextLink href="/melbourne/flyer-distribution-glen-waverley">Glen Waverley</TextLink>, where both parents work.</>,
-            <><strong>Bathroom deep cleans</strong> work as an entry offer. Bathroom cleaning flyers with a fixed price get a first booking that often becomes regular.</>,
-            <><strong>End-of-lease cleans</strong> suit rental streets in <TextLink href="/melbourne/flyer-distribution-st-kilda">St Kilda</TextLink> and <TextLink href="/melbourne/flyer-distribution-box-hill">Box Hill</TextLink>, timed for December to February.</>,
-          ]}
-        />
-      </Section>
+        <Section title="Regular, bathroom and end-of-lease cleans">
+          <Bullets
+            items={[
+              <><strong>Regular house cleans</strong> suit family streets in suburbs like <TextLink href="/melbourne/flyer-distribution-bentleigh">Bentleigh</TextLink> and <TextLink href="/melbourne/flyer-distribution-glen-waverley">Glen Waverley</TextLink>, where both parents work.</>,
+              <><strong>Bathroom deep cleans</strong> work as an entry offer. Bathroom cleaning flyers with a fixed price get a first booking that often becomes regular.</>,
+              <><strong>End-of-lease cleans</strong> suit rental streets in <TextLink href="/melbourne/flyer-distribution-st-kilda">St Kilda</TextLink> and <TextLink href="/melbourne/flyer-distribution-box-hill">Box Hill</TextLink>, timed for December to February.</>,
+            ]}
+          />
+        </Section>
 
-      <Section title="What a cleaning flyer needs">
-        <Bullets
-          items={[
-            <><strong>A first-clean offer</strong> with a clear price or what is included.</>,
-            <><strong>Trust details:</strong> police checks, insurance and whether the same cleaner comes each time.</>,
-            <><strong>A simple way to book</strong>, by phone, text or a short web address.</>,
-          ]}
-        />
-        <p>
-          Owners are letting someone into their home. A photo of you or your team does more for a cleaning business
-          flyer than any stock image of a spotless kitchen.
-        </p>
-      </Section>
+        <Section title="What a cleaning flyer needs">
+          <Bullets
+            items={[
+              <><strong>A first-clean offer</strong> with a clear price or what is included.</>,
+              <><strong>Trust details:</strong> police checks, insurance and whether the same cleaner comes each time.</>,
+              <><strong>A simple way to book</strong>, by phone, text or a short web address.</>,
+            ]}
+          />
+          <p>
+            Owners are letting someone into their home. A photo of you or your team does more for a cleaning business
+            flyer than any stock image of a spotless kitchen.
+          </p>
+        </Section>
 
-      <Section title="Measuring house cleaning flyers">
-        <p>
-          Give each drop its own first-clean code, and note the street of every booking. After two or three runs you
-          will see which streets book and which don&rsquo;t, and the GPS report shows exactly where each flyer went.
-        </p>
-        <p>
-          Count the value over time, not just the first booking. A client who books a fortnightly clean pays for
-          that drop many times over in the first few months. That is the number to compare when you decide whether
-          to repeat a street.
-        </p>
-      </Section>
+        <Section title="Measuring house cleaning flyers">
+          <p>
+            Give each drop its own first-clean code, and note the street of every booking. After two or three runs you
+            will see which streets book and which don&rsquo;t, and the GPS report shows exactly where each flyer went.
+          </p>
+          <p>
+            Count the value over time, not just the first booking. A client who books a fortnightly clean pays for
+            that drop many times over in the first few months. That is the number to compare when you decide whether
+            to repeat a street.
+          </p>
+        </Section>
+      </SectionGroup>
 
       <div className="max-w-[1344px] mx-auto px-[clamp(20px,4vw,48px)] pt-10 pb-[clamp(76px,8.4vw,124px)]">
         <Callout title="Cleaners across Melbourne">

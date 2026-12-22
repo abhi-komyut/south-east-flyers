@@ -7,6 +7,7 @@ import {
   PageHero,
   FactsStrip,
   Section,
+  SectionGroup,
   Bullets,
   Callout,
   TextLink,
@@ -88,61 +89,63 @@ export default function Roofing() {
         ]}
       />
 
-      <Section title="A roof is a big decision" first>
-        <p>
-          Nobody replaces a roof on impulse. Owners notice a stain, get a quote or two, and often wait for the next
-          wet season before committing. The roofing companies that win the job are usually the ones whose name the
-          owner has seen more than once.
-        </p>
-        <p>
-          That is why roofing suits repeat letterbox drops. A flyer delivered on its own, not inside a stack of
-          catalogues, gets read; the second and third one in the same street build the familiarity that gets the
-          call. We already deliver for roofing companies including{" "}
-          <TextLink href="/portfolio">Storm Shield Roofing</TextLink>.
-        </p>
-        <p>
-          Roof restoration flyers suit repeat drops most, since it is a big decision owners weigh over time. It is a
-          small piece of roofing marketing, but a reliable one.
-        </p>
-      </Section>
+      <SectionGroup photo={{ src: "/images/redesign/walker-foot.jpg", alt: "A walker delivering flyers on a residential street" }}>
+        <Section title="A roof is a big decision" first>
+          <p>
+            Nobody replaces a roof on impulse. Owners notice a stain, get a quote or two, and often wait for the next
+            wet season before committing. The roofing companies that win the job are usually the ones whose name the
+            owner has seen more than once.
+          </p>
+          <p>
+            That is why roofing suits repeat letterbox drops. A flyer delivered on its own, not inside a stack of
+            catalogues, gets read; the second and third one in the same street build the familiarity that gets the
+            call. We already deliver for roofing companies including{" "}
+            <TextLink href="/portfolio">Storm Shield Roofing</TextLink>.
+          </p>
+          <p>
+            Roof restoration flyers suit repeat drops most, since it is a big decision owners weigh over time. It is a
+            small piece of roofing marketing, but a reliable one.
+          </p>
+        </Section>
 
-      <Section title="Which streets need a roofer">
-        <p>
-          Tiled and iron roofs on homes built from the 1950s to the 1980s are now at the age where restorations,
-          re-pointing and replacements come up. Much of Melbourne&rsquo;s south-east and east was built in that era,
-          so many streets in our service area are a natural fit.
-        </p>
-        <Bullets
-          items={[
-            <>Period and post-war homes in suburbs like <TextLink href="/melbourne/flyer-distribution-kew">Kew</TextLink> and <TextLink href="/melbourne/flyer-distribution-brighton">Brighton</TextLink></>,
-            <>Brick-veneer houses with concrete tiles in suburbs like <TextLink href="/melbourne/flyer-distribution-glen-waverley">Glen Waverley</TextLink></>,
-            <>Streets with large established trees, where gutters block and valleys rust</>,
-          ]}
-        />
-      </Section>
+        <Section title="Which streets need a roofer">
+          <p>
+            Tiled and iron roofs on homes built from the 1950s to the 1980s are now at the age where restorations,
+            re-pointing and replacements come up. Much of Melbourne&rsquo;s south-east and east was built in that era,
+            so many streets in our service area are a natural fit.
+          </p>
+          <Bullets
+            items={[
+              <>Period and post-war homes in suburbs like <TextLink href="/melbourne/flyer-distribution-kew">Kew</TextLink> and <TextLink href="/melbourne/flyer-distribution-brighton">Brighton</TextLink></>,
+              <>Brick-veneer houses with concrete tiles in suburbs like <TextLink href="/melbourne/flyer-distribution-glen-waverley">Glen Waverley</TextLink></>,
+              <>Streets with large established trees, where gutters block and valleys rust</>,
+            ]}
+          />
+        </Section>
 
-      <Section title="Drops after a storm, done properly">
-        <p>
-          After a hail or wind storm, households in the affected streets know they should get the roof checked. A drop
-          in those streets within a week or two lands while the damage is front of mind.
-        </p>
-        <p>
-          Keep the flyer calm and credible: a free inspection, your licence and insurance details, and photos of real
-          repairs. Owners are wary of door-knockers after storms, and a professional flyer they can check at their own
-          pace earns more trust than a hard sell.
-        </p>
-      </Section>
+        <Section title="Drops after a storm, done properly">
+          <p>
+            After a hail or wind storm, households in the affected streets know they should get the roof checked. A drop
+            in those streets within a week or two lands while the damage is front of mind.
+          </p>
+          <p>
+            Keep the flyer calm and credible: a free inspection, your licence and insurance details, and photos of real
+            repairs. Owners are wary of door-knockers after storms, and a professional flyer they can check at their own
+            pace earns more trust than a hard sell.
+          </p>
+        </Section>
 
-      <Section title="What sells a roof on paper">
-        <Bullets
-          items={[
-            <><strong>Before-and-after photos</strong> of a restoration you completed, ideally in a nearby suburb.</>,
-            <><strong>Licence, insurance and warranty</strong> stated clearly; for a job this size, owners check.</>,
-            <><strong>A free inspection or photo report</strong> as the call to action, rather than a price.</>,
-            <><strong>Gutters and leaks</strong> as an entry point; small jobs often lead to the restoration later.</>,
-          ]}
-        />
-      </Section>
+        <Section title="What sells a roof on paper">
+          <Bullets
+            items={[
+              <><strong>Before-and-after photos</strong> of a restoration you completed, ideally in a nearby suburb.</>,
+              <><strong>Licence, insurance and warranty</strong> stated clearly; for a job this size, owners check.</>,
+              <><strong>A free inspection or photo report</strong> as the call to action, rather than a price.</>,
+              <><strong>Gutters and leaks</strong> as an entry point; small jobs often lead to the restoration later.</>,
+            ]}
+          />
+        </Section>
+      </SectionGroup>
 
       <div className="max-w-[1344px] mx-auto px-[clamp(20px,4vw,48px)] pt-10 pb-[clamp(76px,8.4vw,124px)]">
         <Callout title="Roofers across Melbourne">

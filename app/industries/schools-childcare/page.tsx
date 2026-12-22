@@ -7,6 +7,7 @@ import {
   PageHero,
   FactsStrip,
   Section,
+  SectionGroup,
   Bullets,
   Callout,
   TextLink,
@@ -88,61 +89,63 @@ export default function SchoolsChildcare() {
         ]}
       />
 
-      <Section title="Families enrol close to home" first>
-        <p>
-          Childcare, kindergarten and primary school are local decisions. Parents want a centre near home or on the
-          route to work, and most compare two or three options within a short drive before they enrol.
-        </p>
-        <p>
-          A letterbox drop puts your centre on that shortlist. It reaches every household in the surrounding streets,
-          including parents of babies and toddlers who will be looking in the next year or two.
-        </p>
-        <p>
-          Childcare flyers also work when a centre has gaps mid-year. Families move house, return to work or change
-          days, and a drop announcing places available now reaches them while they are looking.
-        </p>
-      </Section>
+      <SectionGroup photo={{ src: "/images/redesign/letterbox-close.jpg", alt: "A hand posting a flyer into a steel letterbox" }}>
+        <Section title="Families enrol close to home" first>
+          <p>
+            Childcare, kindergarten and primary school are local decisions. Parents want a centre near home or on the
+            route to work, and most compare two or three options within a short drive before they enrol.
+          </p>
+          <p>
+            A letterbox drop puts your centre on that shortlist. It reaches every household in the surrounding streets,
+            including parents of babies and toddlers who will be looking in the next year or two.
+          </p>
+          <p>
+            Childcare flyers also work when a centre has gaps mid-year. Families move house, return to work or change
+            days, and a drop announcing places available now reaches them while they are looking.
+          </p>
+        </Section>
 
-      <Section title="Childcare flyers that fill places">
-        <Bullets
-          items={[
-            <><strong>Places available now</strong>, by age group. This is the first thing a parent checks.</>,
-            <><strong>Your next open day or tour</strong>, with a date and a way to book.</>,
-            <><strong>Real photos</strong> of your rooms, garden and educators, with permission.</>,
-            <><strong>Hours, location and parking</strong>, since drop-off and pick-up are daily.</>,
-          ]}
-        />
-        <p>
-          Many centres also mention their approach, such as play-based or Reggio-inspired learning, if it sets them
-          apart from nearby centres.
-        </p>
-      </Section>
+        <Section title="Childcare flyers that fill places">
+          <Bullets
+            items={[
+              <><strong>Places available now</strong>, by age group. This is the first thing a parent checks.</>,
+              <><strong>Your next open day or tour</strong>, with a date and a way to book.</>,
+              <><strong>Real photos</strong> of your rooms, garden and educators, with permission.</>,
+              <><strong>Hours, location and parking</strong>, since drop-off and pick-up are daily.</>,
+            ]}
+          />
+          <p>
+            Many centres also mention their approach, such as play-based or Reggio-inspired learning, if it sets them
+            apart from nearby centres.
+          </p>
+        </Section>
 
-      <Section title="School enrolment letterbox drops">
-        <p>
-          Schools and kindergartens work to an enrolment calendar. Families start comparing in term 1 and early term
-          2 for the following year, so a drop in February or March lands as they begin.
-        </p>
-        <p>
-          Open days suit folded pamphlets with a map and timetable. See our{" "}
-          <TextLink href="/services/pamphlet-delivery">pamphlet and brochure delivery</TextLink> page for formats.
-          Drop two to three weeks before the day, with a reminder drop a week out.
-        </p>
-      </Section>
+        <Section title="School enrolment letterbox drops">
+          <p>
+            Schools and kindergartens work to an enrolment calendar. Families start comparing in term 1 and early term
+            2 for the following year, so a drop in February or March lands as they begin.
+          </p>
+          <p>
+            Open days suit folded pamphlets with a map and timetable. See our{" "}
+            <TextLink href="/services/pamphlet-delivery">pamphlet and brochure delivery</TextLink> page for formats.
+            Drop two to three weeks before the day, with a reminder drop a week out.
+          </p>
+        </Section>
 
-      <Section title="Childcare marketing where young families live">
-        <p>
-          Family house suburbs hold the most young children. Across our service area that includes{" "}
-          <TextLink href="/melbourne/flyer-distribution-bentleigh">Bentleigh</TextLink>,{" "}
-          <TextLink href="/melbourne/flyer-distribution-mount-waverley">Mount Waverley</TextLink> and{" "}
-          <TextLink href="/melbourne/flyer-distribution-glen-waverley">Glen Waverley</TextLink>, where school zones keep
-          families in the area for years.
-        </p>
-        <p>
-          Childcare marketing works best repeated. Families with a baby may keep your flyer for months before they
-          enrol, and a second drop reminds them your centre is still nearby. Each run comes with a GPS report.
-        </p>
-      </Section>
+        <Section title="Childcare marketing where young families live">
+          <p>
+            Family house suburbs hold the most young children. Across our service area that includes{" "}
+            <TextLink href="/melbourne/flyer-distribution-bentleigh">Bentleigh</TextLink>,{" "}
+            <TextLink href="/melbourne/flyer-distribution-mount-waverley">Mount Waverley</TextLink> and{" "}
+            <TextLink href="/melbourne/flyer-distribution-glen-waverley">Glen Waverley</TextLink>, where school zones keep
+            families in the area for years.
+          </p>
+          <p>
+            Childcare marketing works best repeated. Families with a baby may keep your flyer for months before they
+            enrol, and a second drop reminds them your centre is still nearby. Each run comes with a GPS report.
+          </p>
+        </Section>
+      </SectionGroup>
 
       <div className="max-w-[1344px] mx-auto px-[clamp(20px,4vw,48px)] pt-10 pb-[clamp(76px,8.4vw,124px)]">
         <Callout title="Schools and childcare across Melbourne">

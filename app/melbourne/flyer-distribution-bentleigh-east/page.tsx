@@ -7,6 +7,7 @@ import {
   PageHero,
   FactsStrip,
   Section,
+  SectionGroup,
   Callout,
   Bullets,
   TextLink,
@@ -81,7 +82,7 @@ export default function BentleighEast() {
         ]}
         h1="Flyer Distribution & Letterbox Drops in Bentleigh East"
         lead="Get your flyers into letterboxes along Centre Road and East Boundary Road, and across 3165, with GPS-tracked flyer distribution."
-        image={{ src: "/images/redesign/map-teal.jpg", alt: "Map of Melbourne's suburbs showing the areas South East Flyers covers" }}
+        map={{ suburb: "Bentleigh East", alt: "Map of Melbourne's suburbs showing the areas South East Flyers covers" }}
       />
 
       <FactsStrip
@@ -93,45 +94,47 @@ export default function BentleighEast() {
         ]}
       />
 
-      <Section title="Flyer distribution across Bentleigh East's strips" first>
-        <p>
-          Bentleigh East is one of the largest suburbs in the City of Glen Eira. It has no train station, so daily life
-          runs on the Centre Road and East Boundary Road strips. A targeted letterbox campaign across Bentleigh East can
-          reach up to 12,000 homes, best planned in stages. Flyer distribution in Bentleigh East spreads from Centre Road to East Boundary Road and the parades between.
-        </p>
-      </Section>
+      <SectionGroup photo={{ src: "/images/redesign/walker-foot.jpg", alt: "A walker delivering flyers on a residential street" }}>
+        <Section title="Flyer distribution across Bentleigh East's strips" first>
+          <p>
+            Bentleigh East is one of the largest suburbs in the City of Glen Eira. It has no train station, so daily life
+            runs on the Centre Road and East Boundary Road strips. A targeted letterbox campaign across Bentleigh East can
+            reach up to 12,000 homes, best planned in stages. Flyer distribution in Bentleigh East spreads from Centre Road to East Boundary Road and the parades between.
+          </p>
+        </Section>
 
-      <Section title="Letterbox drops for builders, agents and local strips">
-        <p>
-          Bentleigh East is a strong area for{" "}
-          <TextLink href="/industries/builders">builders</TextLink> and{" "}
-          <TextLink href="/industries/renovation">renovators</TextLink>, with old houses being replaced by new homes and
-          townhouses, and for agents reaching owners thinking of selling. Cafes and pharmacies work their own strip.
-          Start nearest your base, then widen the run.
-        </p>
-      </Section>
+        <Section title="Letterbox drops for builders, agents and local strips">
+          <p>
+            Bentleigh East is a strong area for{" "}
+            <TextLink href="/industries/builders">builders</TextLink> and{" "}
+            <TextLink href="/industries/renovation">renovators</TextLink>, with old houses being replaced by new homes and
+            townhouses, and for agents reaching owners thinking of selling. Cafes and pharmacies work their own strip.
+            Start nearest your base, then widen the run.
+          </p>
+        </Section>
 
-      <Section title="A family suburb with schools across it">
-        <p>
-          Primary schools are spread through the suburb, with Bentleigh Secondary College close by, so tutoring,
-          swimming and music schools do well. Time those drops to the start of each term.
-        </p>
-      </Section>
+        <Section title="A family suburb with schools across it">
+          <p>
+            Primary schools are spread through the suburb, with Bentleigh Secondary College close by, so tutoring,
+            swimming and music schools do well. Time those drops to the start of each term.
+          </p>
+        </Section>
 
-      <Section title="Who uses letterbox drops in Bentleigh East">
-        <Bullets
-          items={[
-            <>Builders, renovators and landscapers working on new homes and townhouses</>,
-            <><TextLink href="/industries/real-estate">Real estate agents</TextLink> working family homes and development sites</>,
-            <>Cafes, takeaway and pharmacies on Centre Road and East Boundary Road</>,
-            <>Tutors, swim schools and kids&rsquo; programs</>,
-            <><TextLink href="/industries/cleaning">Cleaners</TextLink> and other home services building a local route</>,
-          ]}
-        />
-        <p>
-          Other businesses: see <TextLink href="/industries/local-businesses">local business flyer distribution</TextLink>.
-        </p>
-      </Section>
+        <Section title="Who uses letterbox drops in Bentleigh East">
+          <Bullets
+            items={[
+              <>Builders, renovators and landscapers working on new homes and townhouses</>,
+              <><TextLink href="/industries/real-estate">Real estate agents</TextLink> working family homes and development sites</>,
+              <>Cafes, takeaway and pharmacies on Centre Road and East Boundary Road</>,
+              <>Tutors, swim schools and kids&rsquo; programs</>,
+              <><TextLink href="/industries/cleaning">Cleaners</TextLink> and other home services building a local route</>,
+            ]}
+          />
+          <p>
+            Other businesses: see <TextLink href="/industries/local-businesses">local business flyer distribution</TextLink>.
+          </p>
+        </Section>
+      </SectionGroup>
 
       <div className="max-w-[1344px] mx-auto px-[clamp(20px,4vw,48px)] pt-10 pb-[clamp(76px,8.4vw,124px)]">
         <Callout title="Bentleigh East and nearby suburbs">

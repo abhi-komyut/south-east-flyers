@@ -9,6 +9,7 @@ import {
   PageHero,
   FactsStrip,
   Section,
+  SectionGroup,
   Callout,
   Bullets,
   TextLink,
@@ -82,7 +83,7 @@ export default function GlenWaverley() {
         ]}
         h1="Flyer Distribution & Letterbox Drops in Glen Waverley"
         lead="Get your flyers into letterboxes around the Kingsway and across 3150 with GPS-tracked flyer distribution."
-        image={{ src: "/images/redesign/map-teal.jpg", alt: "Map of Melbourne's suburbs showing the areas South East Flyers covers" }}
+        map={{ suburb: "Glen Waverley", alt: "Map of Melbourne's suburbs showing the areas South East Flyers covers" }}
       />
 
       <FactsStrip
@@ -94,57 +95,59 @@ export default function GlenWaverley() {
         ]}
       />
 
-      <Section title="Flyer distribution around the Kingsway, Glen Waverley" first>
-        <p>
-          The Kingsway is Glen Waverley&rsquo;s restaurant and cafe strip, with The Glen shopping centre and the station
-          close by. A targeted letterbox campaign across Glen Waverley can reach up to 16,500 homes. Flyer distribution in Glen Waverley fans out from the Kingsway and The Glen across the house streets.
-        </p>
-      </Section>
+      <SectionGroup photo={{ src: "/images/redesign/ebike-lg.jpg", alt: "An e-bike distributor stopping at a letterbox on a residential street" }}>
+        <Section title="Flyer distribution around the Kingsway, Glen Waverley" first>
+          <p>
+            The Kingsway is Glen Waverley&rsquo;s restaurant and cafe strip, with The Glen shopping centre and the station
+            close by. A targeted letterbox campaign across Glen Waverley can reach up to 16,500 homes. Flyer distribution in Glen Waverley fans out from the Kingsway and The Glen across the house streets.
+          </p>
+        </Section>
 
-      <Section title="Letterbox drops for Glen Waverley restaurants and trades">
-        <p>
-          Glen Waverley is a strong area for the Kingsway restaurants, where a takeaway menu delivered on its own sticks
-          to the fridge. A suburb full of houses keeps{" "}
-          <TextLink href="/industries/electricians">electricians</TextLink>,{" "}
-          <TextLink href="/industries/plumbers">plumbers</TextLink> and other{" "}
-          <TextLink href="/industries/home-services">home services</TextLink> busy. Start nearest your shop, then widen
-          the run.
-        </p>
-      </Section>
+        <Section title="Letterbox drops for Glen Waverley restaurants and trades">
+          <p>
+            Glen Waverley is a strong area for the Kingsway restaurants, where a takeaway menu delivered on its own sticks
+            to the fridge. A suburb full of houses keeps{" "}
+            <TextLink href="/industries/electricians">electricians</TextLink>,{" "}
+            <TextLink href="/industries/plumbers">plumbers</TextLink> and other{" "}
+            <TextLink href="/industries/home-services">home services</TextLink> busy. Start nearest your shop, then widen
+            the run.
+          </p>
+        </Section>
 
-      <Reveal as="figure" className="mx-auto mt-14 mb-0 max-w-[1248px] px-[clamp(20px,4vw,48px)] flex flex-col gap-3">
-        <div className="rounded-card overflow-hidden aspect-[21/8]">
-          <Image
-            src="/images/redesign/walker-street.jpg"
-            alt="A walker beside a letterbox on a quiet Glen Waverley street"
-            width={1144}
-            height={436}
-            className="w-full h-full object-cover object-[50%_45%]"
+        <Reveal as="figure" className="m-0 flex flex-col gap-3 md:col-span-2">
+          <div className="rounded-card overflow-hidden aspect-[21/8]">
+            <Image
+              src="/images/redesign/walker-street.jpg"
+              alt="A walker beside a letterbox on a quiet Glen Waverley street"
+              width={1144}
+              height={436}
+              className="w-full h-full object-cover object-[50%_45%]"
+            />
+          </div>
+          <figcaption className="text-sm text-muted">Almost every Glen Waverley home has a letterbox at the front gate.</figcaption>
+        </Reveal>
+
+        <Section title="Bilingual flyers reach more homes">
+          <p>
+            Many Glen Waverley households speak Mandarin or Cantonese. An English flyer with a line or two in Chinese
+            often gets more attention, and we deliver whatever you print.
+          </p>
+        </Section>
+
+        <Section title="Who uses letterbox drops in Glen Waverley">
+          <Bullets
+            items={[
+              <>Restaurants and cafes on the Kingsway</>,
+              <>Tutoring centres, music schools and holiday programs</>,
+              <><TextLink href="/industries/real-estate">Real estate agents</TextLink> working family homes in school zones</>,
+              <><TextLink href="/industries/healthcare">Dentists, GPs and physios</TextLink> near The Glen</>,
+            ]}
           />
-        </div>
-        <figcaption className="text-sm text-muted">Almost every Glen Waverley home has a letterbox at the front gate.</figcaption>
-      </Reveal>
-
-      <Section title="Bilingual flyers reach more homes">
-        <p>
-          Many Glen Waverley households speak Mandarin or Cantonese. An English flyer with a line or two in Chinese
-          often gets more attention, and we deliver whatever you print.
-        </p>
-      </Section>
-
-      <Section title="Who uses letterbox drops in Glen Waverley">
-        <Bullets
-          items={[
-            <>Restaurants and cafes on the Kingsway</>,
-            <>Tutoring centres, music schools and holiday programs</>,
-            <><TextLink href="/industries/real-estate">Real estate agents</TextLink> working family homes in school zones</>,
-            <><TextLink href="/industries/healthcare">Dentists, GPs and physios</TextLink> near The Glen</>,
-          ]}
-        />
-        <p>
-          Other businesses: see <TextLink href="/industries/local-businesses">local business flyer distribution</TextLink>.
-        </p>
-      </Section>
+          <p>
+            Other businesses: see <TextLink href="/industries/local-businesses">local business flyer distribution</TextLink>.
+          </p>
+        </Section>
+      </SectionGroup>
 
       <div className="max-w-[1344px] mx-auto px-[clamp(20px,4vw,48px)] pt-10 pb-[clamp(76px,8.4vw,124px)]">
         <Callout title="Glen Waverley and nearby suburbs">

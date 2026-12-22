@@ -7,6 +7,7 @@ import {
   PageHero,
   FactsStrip,
   Section,
+  SectionGroup,
   Callout,
   Bullets,
   TextLink,
@@ -80,7 +81,7 @@ export default function StKilda() {
         ]}
         h1="Flyer Distribution & Letterbox Drops in St Kilda"
         lead="Get your flyers into letterboxes around Acland and Fitzroy Streets, and across 3182, with GPS-tracked flyer distribution."
-        image={{ src: "/images/redesign/map-teal.jpg", alt: "Map of Melbourne's suburbs showing the areas South East Flyers covers" }}
+        map={{ suburb: "St Kilda", alt: "Map of Melbourne's suburbs showing the areas South East Flyers covers" }}
       />
 
       <FactsStrip
@@ -92,43 +93,45 @@ export default function StKilda() {
         ]}
       />
 
-      <Section title="Flyer distribution in St Kilda, around Fitzroy and Acland Streets" first>
-        <p>
-          St Kilda is Melbourne&rsquo;s beachside entertainment suburb. Luna Park, the Palais Theatre and St Kilda Pier
-          sit near Fitzroy Street&rsquo;s bars and Acland Street&rsquo;s cafes, with the Route 96 tram running both
-          strips. A targeted letterbox campaign across St Kilda can reach up to 14,100 homes. Our walkers skip locked
-          mailrooms, and your GPS report shows every block covered. A flyer distribution run in St Kilda works the blocks behind Fitzroy and Acland Streets, mailrooms permitting.
-        </p>
-      </Section>
+      <SectionGroup photo={{ src: "/images/redesign/hero-street.jpg", alt: "A walker checking flyers beside a brick letterbox on a leafy street" }}>
+        <Section title="Flyer distribution in St Kilda, around Fitzroy and Acland Streets" first>
+          <p>
+            St Kilda is Melbourne&rsquo;s beachside entertainment suburb. Luna Park, the Palais Theatre and St Kilda Pier
+            sit near Fitzroy Street&rsquo;s bars and Acland Street&rsquo;s cafes, with the Route 96 tram running both
+            strips. A targeted letterbox campaign across St Kilda can reach up to 14,100 homes. Our walkers skip locked
+            mailrooms, and your GPS report shows every block covered. A flyer distribution run in St Kilda works the blocks behind Fitzroy and Acland Streets, mailrooms permitting.
+          </p>
+        </Section>
 
-      <Section title="Letterbox drops for St Kilda venues and agents">
-        <p>
-          St Kilda is a strong area for bars, restaurants and cafes on the two strips. It suits rental agents too, with
-          tenants turning over in the apartment blocks. Start with the streets behind your strip, then widen the run.
-        </p>
-      </Section>
+        <Section title="Letterbox drops for St Kilda venues and agents">
+          <p>
+            St Kilda is a strong area for bars, restaurants and cafes on the two strips. It suits rental agents too, with
+            tenants turning over in the apartment blocks. Start with the streets behind your strip, then widen the run.
+          </p>
+        </Section>
 
-      <Section title="Repeat drops for a changing street">
-        <p>
-          Renters move through St Kilda, so the same streets hold new households each season. A drop every few months
-          reaches people who have just arrived, which works for venues and rental agents alike.
-        </p>
-      </Section>
+        <Section title="Repeat drops for a changing street">
+          <p>
+            Renters move through St Kilda, so the same streets hold new households each season. A drop every few months
+            reaches people who have just arrived, which works for venues and rental agents alike.
+          </p>
+        </Section>
 
-      <Section title="Who uses letterbox drops in St Kilda">
-        <Bullets
-          items={[
-            <>Bars, restaurants and cafes on Fitzroy Street and Acland Street</>,
-            <><TextLink href="/industries/real-estate">Real estate agents</TextLink> working rentals and apartment sales</>,
-            <>Boutiques, galleries and beauty studios</>,
-            <><TextLink href="/industries/healthcare">Health and wellness practices</TextLink> near the beach</>,
-            <>Events and venues promoting gigs, markets or festival dates</>,
-          ]}
-        />
-        <p>
-          Other businesses: see <TextLink href="/industries/local-businesses">local business flyer distribution</TextLink>.
-        </p>
-      </Section>
+        <Section title="Who uses letterbox drops in St Kilda">
+          <Bullets
+            items={[
+              <>Bars, restaurants and cafes on Fitzroy Street and Acland Street</>,
+              <><TextLink href="/industries/real-estate">Real estate agents</TextLink> working rentals and apartment sales</>,
+              <>Boutiques, galleries and beauty studios</>,
+              <><TextLink href="/industries/healthcare">Health and wellness practices</TextLink> near the beach</>,
+              <>Events and venues promoting gigs, markets or festival dates</>,
+            ]}
+          />
+          <p>
+            Other businesses: see <TextLink href="/industries/local-businesses">local business flyer distribution</TextLink>.
+          </p>
+        </Section>
+      </SectionGroup>
 
       <div className="max-w-[1344px] mx-auto px-[clamp(20px,4vw,48px)] pt-10 pb-[clamp(76px,8.4vw,124px)]">
         <Callout title="St Kilda and nearby suburbs">

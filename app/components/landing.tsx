@@ -1,9 +1,12 @@
+import { Children, cloneElement, isValidElement } from "react";
 import type { Metadata } from "next";
 import Link from "next/link";
 import Image from "next/image";
 import Breadcrumbs, { type Crumb } from "./Breadcrumbs";
 import Reveal from "./Reveal";
 import LogoSlider from "./LogoSlider";
+import RouteMap from "./RouteMap";
+import SuburbHeroMap from "./SuburbHeroMap";
 
 /**
  * Shared building blocks for SEO landing pages (suburb, industry, hub and
@@ -79,11 +82,34 @@ export function TextLink({ href, children }: { href: string; children: React.Rea
   );
 }
 
+const PAD = "px-[clamp(20px,4vw,48px)]";
+
+function HeroCtas({ label }: { label: string }) {
+  return (
+    <div className="flex flex-wrap items-center gap-3">
+      <Link
+        href="/contact"
+        data-quote-cta
+        className="press inline-flex min-h-[56px] items-center rounded-btn bg-cta px-[28px] text-[17px] font-bold text-ink no-underline transition-colors hover:bg-cta-hover"
+      >
+        {label}
+      </Link>
+      <a
+        href={PHONE_TEL}
+        className="press inline-flex min-h-[56px] items-center rounded-btn border border-white/70 px-[24px] text-[17px] font-semibold text-white no-underline transition-colors [font-variant-numeric:tabular-nums] hover:bg-white/10"
+      >
+        Call {PHONE_DISPLAY}
+      </a>
+    </div>
+  );
+}
+
 /**
- * Split hero: breadcrumbs, Lora H1, lead, CTA + call button on the left;
- * a full-height photo on the right (stacks on mobile). Pass `rightSlot`
- * instead of `image` to swap the photo for custom content (the pricing
- * calculator card, or nothing for a text-only hero on Contact/Clients).
+ * Page hero. Four treatments, picked from the props:
+ * - `wide`: homepage, full-bleed photo.
+ * - `map`: suburb pages, full-bleed map with the page's suburb lit up.
+ * - `image`: services and industries, oversized headline over a photo and route map.
+ * - neither: headline only, or with `rightSlot` in a panel overlapping the next section.
  */
 export function PageHero({
   crumbs,
@@ -92,6 +118,7 @@ export function PageHero({
   tagline,
   ctaLabel = "Get a free quote",
   image,
+  map,
   rightSlot,
   wide = false,
   ctas = true,
@@ -102,124 +129,79 @@ export function PageHero({
   tagline?: string;
   ctaLabel?: string;
   image?: { src: string; alt: string };
+  map?: { suburb?: string; alt: string };
   rightSlot?: React.ReactNode;
-  /** Homepage treatment: larger photo area and headline. */
   wide?: boolean;
   /** Set false when a QuoteBar follows the hero. */
   ctas?: boolean;
 }) {
-
-  if (rightSlot && !image) {
+  if (map || (wide && image)) {
     return (
-      <section className="bg-teal-deep text-white px-[clamp(20px,4vw,48px)] py-10 sm:py-[clamp(40px,5vw,64px)]">
-        <div className="max-w-[1248px] mx-auto flex flex-col gap-10">
-          {crumbs && <Breadcrumbs items={crumbs} />}
-          <div className="flex flex-wrap gap-12 gap-x-20 items-center">
-            <div className="hero-stagger flex-[1.1_1_440px] flex flex-col gap-6">
-              <h1 className="m-0 font-display text-[clamp(40px,4.6vw,62px)] leading-[1.06]">
-                {h1}
-              </h1>
-              <p className="m-0 text-[clamp(17px,1.4vw,19px)] leading-relaxed text-white/85 max-w-[520px]">{lead}</p>
-              {tagline && <p className="m-0 font-heading font-semibold text-base text-cta-on-dark">{tagline}</p>}
-              <div className="flex flex-wrap items-center gap-3.5">
-                <Link
-                  href="/contact"
-                  data-quote-cta
-                  className="press inline-flex items-center min-h-[54px] px-[30px] rounded-btn bg-cta text-ink no-underline font-heading font-bold text-base hover:bg-cta-hover transition-colors"
-                >
-                  {ctaLabel}
-                </Link>
-                <a
-                  href={PHONE_TEL}
-                  className="press inline-flex items-center min-h-[54px] px-[26px] rounded-btn border border-white/55 text-white no-underline font-heading font-semibold text-base [font-variant-numeric:tabular-nums] hover:bg-white/10 transition-colors"
-                >
-                  Call {PHONE_DISPLAY}
-                </a>
-              </div>
+      <section data-hero-photo="" className={`relative overflow-clip bg-teal-deep text-white ${wide ? "hero-wide" : "hero-suburb-map"}`}>
+        <div className={`relative z-[1] ${PAD} ${map ? "pointer-events-none" : ""}`}>
+          <div className={`mx-auto flex max-w-[1248px] flex-col justify-center pt-[clamp(128px,11vw,168px)] pb-12 ${wide ? "min-[901px]:min-h-[764px] min-[901px]:pb-[140px]" : "min-[901px]:min-h-[min(800px,94svh)] min-[901px]:pb-[88px]"}`}>
+            <div className={`hero-stagger pointer-events-auto flex flex-col gap-6 ${wide ? "max-w-[720px]" : "max-w-[620px]"}`}>
+              {crumbs && <Breadcrumbs items={crumbs} />}
+              <h1 className={`m-0 font-display leading-[1.0] ${wide ? "text-[clamp(38px,4.9vw,70px)]" : "text-[clamp(42px,5.4vw,80px)]"}`}>{h1}</h1>
+              <p className={`m-0 text-white/90 ${wide ? "max-w-[600px] text-[17px] leading-[1.65]" : "max-w-[500px] text-[clamp(17px,1.45vw,21px)] leading-[1.55]"}`}>{lead}</p>
+              {tagline && <p className="m-0 text-[17px] font-semibold">{tagline}</p>}
+              {ctas && <HeroCtas label={ctaLabel} />}
             </div>
-            <div className="flex-[1_1_400px]">{rightSlot}</div>
           </div>
         </div>
+        <div className="hero-photo overflow-hidden">
+          {map ? (
+            <SuburbHeroMap suburb={map.suburb} alt={map.alt} />
+          ) : (
+            <Image src={image!.src} alt={image!.alt} fill sizes="(min-width: 901px) 88vw, 100vw" className="object-cover object-[50%_28%]" priority />
+          )}
+        </div>
+        <div className="hero-scrim" aria-hidden="true" />
       </section>
     );
   }
 
+  const panel = image || rightSlot;
   return (
-    <section
-      {...(image ? { "data-hero-photo": "" } : {})}
-      className={`relative overflow-clip bg-teal-deep text-white ${wide ? "hero-wide" : ""}`}
-    >
-      <div className="relative z-[1] px-[clamp(20px,4vw,48px)]">
-        <div
-          className={`mx-auto flex max-w-[1248px] flex-col justify-center ${
-            image
-              ? `pt-[clamp(128px,11vw,168px)] pb-12 min-[901px]:pb-[140px] ${wide ? "min-[901px]:min-h-[764px]" : "min-[901px]:min-h-[620px]"}`
-              : "pt-[clamp(56px,6vw,88px)] pb-[clamp(72px,8vw,120px)]"
-          }`}
-        >
-          <div className={`hero-stagger flex flex-col gap-6 ${wide ? "max-w-[720px]" : image ? "max-w-[600px]" : "max-w-[860px]"}`}>
-            {crumbs && <Breadcrumbs items={crumbs} />}
-            <h1
-              className={`m-0 font-display leading-[1.0] ${
-                wide ? "text-[clamp(38px,4.9vw,70px)]" : "text-[clamp(38px,4.7vw,68px)]"
-              }`}
-            >
-              {h1}
-            </h1>
-            <p className={`m-0 text-white/90 ${wide ? "max-w-[600px] text-[17px] leading-[1.65]" : "max-w-[520px] text-[clamp(17px,1.45vw,21px)] leading-[1.55]"}`}>{lead}</p>
-            {tagline && <p className="m-0 text-[17px] font-semibold">{tagline}</p>}
-            {ctas && (
-              <div className="flex flex-wrap items-center gap-3">
-                <Link
-                  href="/contact"
-                  data-quote-cta
-                  className="press inline-flex min-h-[56px] items-center rounded-btn bg-cta px-[28px] text-[17px] font-bold text-ink no-underline transition-colors hover:bg-cta-hover"
-                >
-                  {ctaLabel}
-                </Link>
-                <a
-                  href={PHONE_TEL}
-                  className="press inline-flex min-h-[56px] items-center rounded-btn border border-white/70 px-[24px] text-[17px] font-semibold text-white no-underline transition-colors [font-variant-numeric:tabular-nums] hover:bg-white/10"
-                >
-                  Call {PHONE_DISPLAY}
-                </a>
-              </div>
-            )}
+    <section className={`relative text-white ${PAD}`}>
+      <div aria-hidden="true" className={`absolute inset-x-0 top-0 bg-teal-deep ${panel ? "bottom-[clamp(90px,13vw,200px)]" : "bottom-0"}`} />
+      <div className={`relative mx-auto flex max-w-[1248px] flex-col gap-[clamp(36px,4vw,60px)] pt-[clamp(40px,4.4vw,68px)] ${panel ? "" : "pb-[clamp(72px,8vw,120px)]"}`}>
+        <div className="hero-stagger flex flex-col gap-[clamp(24px,2.6vw,40px)]">
+          {crumbs && <Breadcrumbs items={crumbs} />}
+          <h1 className="m-0 max-w-[1248px] font-display text-[clamp(42px,6.6vw,96px)] leading-[0.98]">{h1}</h1>
+          <div className="grid items-end gap-x-[72px] gap-y-7 lg:grid-cols-[minmax(0,1fr)_auto]">
+            <div className="flex max-w-[720px] flex-col gap-4">
+              <p className="m-0 text-[clamp(17px,1.4vw,20px)] leading-[1.6] text-white/90">{lead}</p>
+              {tagline && <p className="m-0 text-[17px] font-semibold">{tagline}</p>}
+            </div>
+            {ctas && <HeroCtas label={ctaLabel} />}
           </div>
         </div>
-      </div>
-      {image && (
-        <>
-          <div className="hero-photo overflow-hidden">
-            <Image src={image.src} alt={image.alt} fill sizes={wide ? "(min-width: 901px) 88vw, 100vw" : "(min-width: 901px) 62vw, 100vw"} className="object-cover object-[50%_28%]" priority />
+        {image && (
+          <div className="hero-rise grid gap-[18px] md:grid-cols-[1.55fr_1fr]">
+            <div className="relative h-[clamp(280px,36vw,500px)] overflow-hidden rounded-card">
+              <Image src={image.src} alt={image.alt} fill sizes="(min-width: 768px) 58vw, 100vw" className="object-cover object-[50%_30%]" priority />
+            </div>
+            <div className="route-stage hidden overflow-hidden rounded-card md:block">
+              <RouteMap id="hero-route" decorative className="h-full w-full" />
+            </div>
           </div>
-          <div className="hero-scrim" aria-hidden="true" />
-        </>
-      )}
+        )}
+        {!image && rightSlot && <div className="hero-rise">{rightSlot}</div>}
+      </div>
     </section>
   );
 }
 
-/**
- * White panel overlapping the hero below it by ~-80px. Pass exactly the
- * figures that should show; each gets a hairline border from the second
- * column on.
- */
+/** Key figures in one ruled row under the hero. */
 export function FactsStrip({ stats }: { stats: { value: string; label: string }[] }) {
   return (
-    <section aria-label="At a glance" className="relative z-[2] px-[clamp(20px,4vw,48px)]">
-      <div className="max-w-[1248px] mx-auto -mt-[76px] bg-white rounded-card shadow-[0_24px_48px_-28px_rgba(4,60,60,0.45)] flex flex-wrap">
-        {stats.map((s, i) => (
-          <div
-            key={s.label}
-            className={`px-[34px] py-9 flex flex-col gap-2 ${
-              i === 0 ? "flex-[1.3_1_260px] bg-cream/55 rounded-l-card" : "flex-[1_1_230px] border-l border-line"
-            }`}
-          >
-            <p className="m-0 font-display text-[clamp(40px,4.2vw,56px)] leading-[1] text-navy [font-variant-numeric:tabular-nums]">
-              {s.value}
-            </p>
-            <p className="m-0 text-[15px] leading-snug text-muted">{s.label}</p>
+    <section aria-label="At a glance" className={`${PAD} pt-[clamp(48px,5vw,76px)]`}>
+      <div className="steps-row mx-auto grid max-w-[1248px] grid-cols-2 gap-x-6 gap-y-8 lg:grid-cols-4 lg:gap-x-10">
+        {stats.map((s) => (
+          <div key={s.label} className="step-line flex flex-col gap-2 pt-5">
+            <p className="m-0 font-display text-[clamp(28px,4.1vw,58px)] leading-[1] text-navy [font-variant-numeric:tabular-nums]">{s.value}</p>
+            <p className="m-0 text-[16px] leading-snug text-muted">{s.label}</p>
           </div>
         ))}
       </div>
@@ -227,40 +209,97 @@ export function FactsStrip({ stats }: { stats: { value: string; label: string }[
   );
 }
 
-/** Sitewide proof strip (docs/seo/sef-page-build-context.md, section 2a). */
-/**
- * Editorial content section: H2 left, copy right (stacked on mobile), with a
- * hairline between sections. Pass `first` on the first section after a hero
- * or a coloured band to drop the hairline and get the larger top gap.
- */
-export function Section({
-  title,
-  children,
-  first = false,
-}: {
+type SectionVariant = "lead" | "panel" | "panel-dark" | "wide" | "checks" | "open";
+type SectionProps = {
   title: string;
   children: React.ReactNode;
+  /** Kept for pages that mark their opening section; SectionGroup handles the layout. */
   first?: boolean;
-}) {
-  return (
-    <section className="px-[clamp(20px,4vw,48px)]">
-      <Reveal
-        className={`mx-auto grid max-w-[1248px] gap-x-[88px] gap-y-5 lg:grid-cols-[minmax(0,0.8fr)_minmax(0,1.2fr)] ${
-          first ? "pt-[clamp(76px,8.4vw,124px)]" : "border-t border-line pt-[clamp(48px,5vw,76px)]"
-        } pb-[clamp(48px,5vw,76px)]`}
-      >
-        <h2 className="m-0 font-display text-[clamp(28px,3vw,42px)] leading-[1.1]">{title}</h2>
-        <div className="flex max-w-[68ch] flex-col gap-[18px] text-[18px] leading-[1.65] text-body">{children}</div>
+  variant?: SectionVariant;
+  photo?: { src: string; alt: string };
+};
+
+/** One H2 and its copy. Wrap runs of these in SectionGroup, which picks the layout. */
+export function Section({ title, children, variant = "open", photo }: SectionProps) {
+  if (variant === "lead") {
+    return (
+      <Reveal as="section" className="grid items-center gap-x-[clamp(40px,6vw,96px)] gap-y-9 md:col-span-2 lg:grid-cols-[minmax(0,5fr)_minmax(0,7fr)] pb-[clamp(20px,3vw,48px)]">
+        {photo && (
+          <div className="relative aspect-[4/3] overflow-hidden rounded-card lg:aspect-[4/5]">
+            <Image src={photo.src} alt={photo.alt} fill sizes="(min-width: 1024px) 38vw, 100vw" className="drift object-cover" />
+          </div>
+        )}
+        <div className={`flex flex-col gap-7 ${photo ? "" : "lg:col-span-2"}`}>
+          <h2 className="m-0 font-display text-[clamp(34px,4.5vw,64px)] leading-[1.03]">{title}</h2>
+          <div className="flex max-w-[62ch] flex-col gap-[18px] text-[18px] leading-[1.65] text-body">{children}</div>
+        </div>
       </Reveal>
-    </section>
+    );
+  }
+  if (variant === "panel" || variant === "panel-dark") {
+    const dark = variant === "panel-dark";
+    return (
+      <Reveal as="section" className={`flex flex-col gap-6 rounded-card p-[clamp(26px,3.6vw,56px)] ${dark ? "on-dark bg-teal-deep text-white" : "bg-cream"}`}>
+        <h2 className="m-0 font-display text-[clamp(28px,3vw,44px)] leading-[1.06]">{title}</h2>
+        <div className={`flex flex-col gap-4 text-[17px] leading-[1.65] ${dark ? "text-[#D3E6E6]" : "text-body"}`}>{children}</div>
+      </Reveal>
+    );
+  }
+  if (variant === "checks") {
+    return (
+      <Reveal as="section" className="section-checks flex flex-col gap-[clamp(26px,3vw,44px)] py-[clamp(36px,4.4vw,68px)] md:col-span-2">
+        <h2 className="m-0 max-w-[900px] font-display text-[clamp(32px,4.2vw,58px)] leading-[1.04]">{title}</h2>
+        <div className="flex flex-col gap-6 text-[17px] leading-[1.6] text-body">{children}</div>
+      </Reveal>
+    );
+  }
+  return (
+    <Reveal as="section" className={`flex flex-col gap-7 md:col-span-2 ${variant === "wide" ? "rounded-card bg-cream p-[clamp(26px,4.6vw,72px)]" : "py-[clamp(24px,3vw,48px)]"}`}>
+      <h2 className="m-0 max-w-[900px] font-display text-[clamp(32px,4.2vw,58px)] leading-[1.04]">{title}</h2>
+      <div className={`flex flex-col gap-[18px] text-[18px] leading-[1.65] text-body [&>p]:max-w-[72ch] ${variant === "wide" ? "wide-copy" : ""}`}>{children}</div>
+    </Reveal>
   );
 }
 
+function has(node: React.ReactNode, test: (type: unknown) => boolean): boolean {
+  return Children.toArray(node).some((c) => isValidElement(c) && test(c.type));
+}
+
 /**
- * Tinted callout panel for cost breakdowns and "what you need to
- * provide" blocks: title + big figures on the left, a paragraph
- * on the right.
+ * Lays out a run of Sections: the first opens large beside a photo, checklists
+ * go full width, and the rest pair up as light and dark panels. Copy stays in
+ * source order.
  */
+export function SectionGroup({ children, photo, lead = true }: { children: React.ReactNode; photo?: { src: string; alt: string }; lead?: boolean }) {
+  const items = Children.toArray(children);
+  const plain = (n: React.ReactNode) =>
+    isValidElement<SectionProps>(n) && n.type === Section && !n.props.variant && !has(n.props.children, (t) => t !== "p");
+  const out: React.ReactNode[] = [];
+  let i = 0;
+  while (i < items.length) {
+    const n = items[i];
+    if (!isValidElement<SectionProps>(n) || n.type !== Section || n.props.variant) {
+      out.push(n);
+    } else if (i === 0 && lead) {
+      out.push(cloneElement(n, { variant: "lead", photo }));
+    } else if (has(n.props.children, (t) => t === Bullets)) {
+      out.push(cloneElement(n, { variant: "checks" }));
+    } else if (plain(n) && plain(items[i + 1])) {
+      out.push(cloneElement(n, { variant: "panel" }), cloneElement(items[i + 1] as typeof n, { variant: "panel-dark" }));
+      i += 1;
+    } else {
+      out.push(cloneElement(n, { variant: plain(n) ? "wide" : "open" }));
+    }
+    i += 1;
+  }
+  return (
+    <div className={`${PAD} section-pad`}>
+      <div className="mx-auto grid max-w-[1248px] gap-[18px] md:grid-cols-2">{out}</div>
+    </div>
+  );
+}
+
+/** Closing panel over the Melbourne map, for "and nearby suburbs" and cross-links. */
 export function Callout({
   title,
   figures,
@@ -271,52 +310,74 @@ export function Callout({
   children: React.ReactNode;
 }) {
   return (
-    <Reveal
-      as="section"
-      className="bg-cream rounded-card p-9 sm:p-16 flex flex-wrap gap-8 gap-x-[72px] items-start"
-    >
-      <div className="flex-[1_1_300px] flex flex-col gap-[22px]">
-        <h2 className="m-0 font-display text-[clamp(28px,2.8vw,38px)] leading-[1.15]">{title}</h2>
-        {figures && (
-          <div className="flex flex-wrap gap-7 gap-x-12">
-            {figures.map((f) => (
-              <div key={f.label}>
-                <p className="m-0 font-display text-[40px] leading-none text-navy [font-variant-numeric:tabular-nums]">
-                  {f.value}
-                </p>
-                <p className="mt-2 mb-0 text-sm text-muted">{f.label}</p>
-              </div>
-            ))}
-          </div>
-        )}
-      </div>
-      <div className="flex-[1.6_1_440px] flex flex-col gap-4 text-[17px] leading-[1.75] text-body">{children}</div>
+    <Reveal as="section" className="on-dark relative isolate flex flex-col gap-[clamp(28px,3vw,44px)] overflow-hidden rounded-card bg-teal-deep p-[clamp(28px,5vw,80px)] text-white">
+      <Image src="/images/redesign/map-teal.jpg" alt="" fill sizes="(min-width: 1248px) 1248px, 100vw" className="-z-10 object-cover opacity-70" />
+      <span aria-hidden="true" className="absolute inset-0 -z-10 bg-[linear-gradient(90deg,#053F3F_30%,rgba(5,63,63,0.55))]" />
+      <h2 className="m-0 max-w-[860px] font-display text-[clamp(34px,4.6vw,66px)] leading-[1.02]">{title}</h2>
+      {figures && (
+        <div className="flex flex-wrap gap-7 gap-x-12">
+          {figures.map((f) => (
+            <div key={f.label}>
+              <p className="m-0 font-display text-[40px] leading-none [font-variant-numeric:tabular-nums]">{f.value}</p>
+              <p className="mt-2 mb-0 text-sm">{f.label}</p>
+            </div>
+          ))}
+        </div>
+      )}
+      <div className="flex max-w-[66ch] flex-col gap-4 text-[18px] leading-[1.65] text-[#E3F0EF]">{children}</div>
     </Reveal>
   );
 }
 
 /**
- * Tinted band of numbered steps, used for "How it works" and
- * service-specific process explanations. The numbering is legitimate
- * here since each list genuinely is an ordered sequence.
+ * Numbered steps. `row` is the homepage's four columns; the default splits the
+ * band between a photo and the steps strung along a walking route.
  */
 export function StepsBand({
   title,
   steps,
+  layout = "route",
+  photo = { src: "/images/redesign/delivery-real.jpg", alt: "A South East Flyers distributor delivering to a letterbox in Melbourne" },
 }: {
   title: string;
   steps: { title: string; body: React.ReactNode }[];
+  layout?: "row" | "route";
+  photo?: { src: string; alt: string };
 }) {
+  if (layout === "row") {
+    return (
+      <section className={`section-pad bg-cream ${PAD}`}>
+        <div className="mx-auto flex max-w-[1248px] flex-col gap-[clamp(36px,4vw,56px)]">
+          <h2 className="m-0 max-w-[760px] font-display text-[clamp(34px,4.3vw,60px)] leading-[1.04]">{title}</h2>
+          <ol className="steps-row m-0 grid list-none gap-x-8 gap-y-9 p-0 sm:grid-cols-2 lg:grid-cols-[repeat(auto-fit,minmax(200px,1fr))]">
+            {steps.map((s, i) => (
+              <li key={s.title} className="step-line flex flex-col gap-2.5 pt-[22px]">
+                <span className="font-display text-[54px] leading-none text-navy">{String(i + 1).padStart(2, "0")}</span>
+                <h3 className="m-0 mt-2.5 text-[20px] font-semibold leading-[1.25]">{s.title}</h3>
+                <p className="m-0 text-[17px] leading-[1.55] text-body">{s.body}</p>
+              </li>
+            ))}
+          </ol>
+        </div>
+      </section>
+    );
+  }
   return (
-    <section className="section-pad bg-cream px-[clamp(20px,4vw,48px)]">
-      <div className="mx-auto flex max-w-[1248px] flex-col gap-[clamp(36px,4vw,56px)]">
-        <h2 className="m-0 max-w-[760px] font-display text-[clamp(34px,4.3vw,60px)] leading-[1.04]">{title}</h2>
-        <ol className="steps-row m-0 grid list-none gap-x-8 gap-y-9 p-0 sm:grid-cols-2 lg:grid-cols-[repeat(auto-fit,minmax(200px,1fr))]">
+    <section className="grid bg-cream lg:grid-cols-2">
+      <div className="relative isolate flex min-h-[420px] items-end overflow-hidden bg-teal-deep px-[clamp(20px,4vw,48px)] py-[clamp(32px,4vw,64px)] text-white lg:min-h-[720px] lg:pl-[max(48px,calc((100vw-1248px)/2))]">
+        <Image src={photo.src} alt={photo.alt} fill sizes="(min-width: 1024px) 50vw, 100vw" className="drift -z-20 object-cover" />
+        <span aria-hidden="true" className="absolute inset-0 -z-10 bg-[linear-gradient(180deg,rgba(5,63,63,0)_35%,rgba(3,40,40,0.92))]" />
+        <h2 className="m-0 max-w-[520px] font-display text-[clamp(40px,5.2vw,76px)] leading-[1]">{title}</h2>
+      </div>
+      <div className="flex items-center px-[clamp(20px,4vw,48px)] py-[clamp(56px,6vw,96px)] lg:pl-[clamp(48px,6vw,96px)] lg:pr-[max(48px,calc((100vw-1248px)/2))]">
+        <ol className="walk-steps m-0 flex list-none flex-col p-0">
           {steps.map((s, i) => (
-            <li key={s.title} className="step-line flex flex-col gap-2.5 pt-[22px]">
-              <span className="font-display text-[54px] leading-none text-navy">{String(i + 1).padStart(2, "0")}</span>
-              <h3 className="m-0 mt-2.5 text-[20px] font-semibold leading-[1.25]">{s.title}</h3>
-              <p className="m-0 text-[17px] leading-[1.55] text-body">{s.body}</p>
+            <li key={s.title} className="walk-step">
+              <span className="walk-stop">{String(i + 1).padStart(2, "0")}</span>
+              <div className="flex flex-col gap-2 pb-[clamp(32px,3.6vw,52px)]">
+                <h3 className="m-0 font-display text-[clamp(23px,2vw,29px)] leading-[1.15]">{s.title}</h3>
+                <p className="m-0 max-w-[46ch] text-[17px] leading-[1.6] text-body">{s.body}</p>
+              </div>
             </li>
           ))}
         </ol>
@@ -327,9 +388,9 @@ export function StepsBand({
 
 export function Bullets({ items }: { items: React.ReactNode[] }) {
   return (
-    <ul className="list-none m-0 p-0 flex flex-wrap gap-4 gap-x-8">
+    <ul className="bullets list-none m-0 p-0 grid gap-x-10 gap-y-4 sm:grid-cols-2">
       {items.map((item, i) => (
-        <li key={i} className="flex-[1_1_260px] flex gap-3 text-base leading-snug">
+        <li key={i} className="flex gap-3 text-[17px] leading-[1.5]">
           <svg width="20" height="20" viewBox="0 0 24 24" fill="none" className="text-navy shrink-0 mt-0.5" stroke="currentColor" strokeWidth={2.2} strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
             <path d="M5 12.5l4.5 4.5L19 7.5" />
           </svg>
@@ -374,11 +435,13 @@ export function HowItWorks({
     { title: "Send your printed flyers", body: "We distribute; we don't print." },
     { title: "We deliver and report", body: "Walkers and e-bike riders cover the route; you get the GPS map." },
   ],
+  photo,
 }: {
   title?: string;
   steps?: { title: string; body: React.ReactNode }[];
+  photo?: { src: string; alt: string };
 } = {}) {
-  return <StepsBand title={title} steps={steps} />;
+  return <StepsBand title={title} steps={steps} photo={photo} />;
 }
 
 /** Single-colour client logos, no labels, used on Home and the industries hub. */

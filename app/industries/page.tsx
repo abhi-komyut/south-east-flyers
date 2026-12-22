@@ -9,6 +9,7 @@ import {
   PageHero,
   FactsStrip,
   Section,
+  SectionGroup,
   Callout,
   TextLink,
   JsonLd,
@@ -108,21 +109,21 @@ const serviceLd = {
 
 function IndustryGrid({ items }: { items: { title: string; href: string; body: string; icon: keyof typeof ICONS }[] }) {
   return (
-    <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5 mt-2">
+    <div className="mt-4 grid grid-cols-1 gap-[18px] sm:grid-cols-2 lg:grid-cols-4">
       {items.map((t, i) => (
         <Reveal key={t.title} delay={i * 60} className="group h-full">
           <Link
             href={t.href}
-            className="press flex h-full flex-col gap-4 rounded-card bg-white p-6 no-underline transition-all duration-300 ease-out hover:-translate-y-1 hover:shadow-[0_24px_48px_-28px_rgba(4,60,60,0.45)]"
+            className="press flex h-full flex-col justify-between gap-14 rounded-card bg-cream p-7 no-underline transition-colors duration-300 hover:bg-teal-deep"
           >
-            <span className="flex h-12 w-12 items-center justify-center rounded-full bg-navy/10 text-navy transition-colors duration-300 group-hover:bg-navy group-hover:text-white">
+            <span className="text-navy transition-colors duration-300 group-hover:text-cta-on-dark [&_svg]:h-10 [&_svg]:w-10">
               <Icon path={ICONS[t.icon]} />
             </span>
             <span className="flex flex-col gap-1.5">
-              <span className="font-heading font-semibold text-lg text-ink transition-colors duration-300 group-hover:text-navy">
+              <span className="font-display text-[26px] leading-[1.1] text-ink transition-colors duration-300 group-hover:text-white">
                 {t.title}
               </span>
-              <span className="text-[15px] leading-relaxed text-body">{t.body}</span>
+              <span className="text-[16px] leading-[1.5] text-body transition-colors duration-300 group-hover:text-[#D3E6E6]">{t.body}</span>
             </span>
           </Link>
         </Reveal>
@@ -152,26 +153,28 @@ export default function Industries() {
         ]}
       />
 
-      <Section title="Trades and home services" first>
-        <p>
-          Plumbers, electricians, roofers, builders, renovators and cleaners use flyers to reach the households they
-          actually service, not the whole city.
-        </p>
-        <IndustryGrid items={trades} />
-      </Section>
+      <SectionGroup lead={false}>
+        <Section title="Trades and home services" first>
+          <p>
+            Plumbers, electricians, roofers, builders, renovators and cleaners use flyers to reach the households they
+            actually service, not the whole city.
+          </p>
+          <IndustryGrid items={trades} />
+        </Section>
 
-      <Section title="Real estate, healthcare and local business">
-        <p>
-          Agents, clinics and local shops use letterbox distribution to reach the streets around a listing, a practice
-          or a storefront.
-        </p>
-        <IndustryGrid items={local} />
-      </Section>
+        <Section title="Real estate, healthcare and local business">
+          <p>
+            Agents, clinics and local shops use letterbox distribution to reach the streets around a listing, a practice
+            or a storefront.
+          </p>
+          <IndustryGrid items={local} />
+        </Section>
 
-      <Section title="Hospitality and pet services">
-        <p>Restaurants, cafes and pet groomers reach the households within walking or driving distance of their door.</p>
-        <IndustryGrid items={hospitality} />
-      </Section>
+        <Section title="Hospitality and pet services">
+          <p>Restaurants, cafes and pet groomers reach the households within walking or driving distance of their door.</p>
+          <IndustryGrid items={hospitality} />
+        </Section>
+      </SectionGroup>
 
       <div className="max-w-[1344px] mx-auto px-[clamp(20px,4vw,48px)] pt-10 pb-[clamp(76px,8.4vw,124px)]">
         <Callout title="Flyer distribution by industry">

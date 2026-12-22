@@ -7,6 +7,7 @@ import {
   PageHero,
   FactsStrip,
   Section,
+  SectionGroup,
   Callout,
   Bullets,
   TextLink,
@@ -80,7 +81,7 @@ export default function Kew() {
         ]}
         h1="Flyer Distribution & Letterbox Drops in Kew"
         lead="Get your flyers into letterboxes around Kew Junction and across 3101 with GPS-tracked flyer distribution."
-        image={{ src: "/images/redesign/map-teal.jpg", alt: "Map of Melbourne's suburbs showing the areas South East Flyers covers" }}
+        map={{ suburb: "Kew", alt: "Map of Melbourne's suburbs showing the areas South East Flyers covers" }}
       />
 
       <FactsStrip
@@ -92,42 +93,44 @@ export default function Kew() {
         ]}
       />
 
-      <Section title="Flyer distribution around Kew Junction" first>
-        <p>
-          Kew Junction, where High Street meets Cotham Road, is the suburb&rsquo;s shopping and dining hub, with the
-          streets running down to the Yarra. A targeted letterbox campaign across Kew can reach up to 10,600 homes. Our
-          walkers skip locked mailrooms, and your GPS report shows every block covered. Our flyer distribution in Kew covers the streets from the Junction down to the Yarra.
-        </p>
-      </Section>
+      <SectionGroup photo={{ src: "/images/redesign/letterbox-close.jpg", alt: "A hand posting a flyer into a steel letterbox" }}>
+        <Section title="Flyer distribution around Kew Junction" first>
+          <p>
+            Kew Junction, where High Street meets Cotham Road, is the suburb&rsquo;s shopping and dining hub, with the
+            streets running down to the Yarra. A targeted letterbox campaign across Kew can reach up to 10,600 homes. Our
+            walkers skip locked mailrooms, and your GPS report shows every block covered. Our flyer distribution in Kew covers the streets from the Junction down to the Yarra.
+          </p>
+        </Section>
 
-      <Section title="Letterbox drops for Kew's schools and shops">
-        <p>
-          Kew is a strong area for tutors, music teachers and swim schools, with Xavier College, Trinity Grammar and
-          Methodist Ladies&rsquo; College in the suburb. Cafes and trades on the older homes do well too. Start with the
-          streets around the Junction or your nearest school.
-        </p>
-      </Section>
+        <Section title="Letterbox drops for Kew's schools and shops">
+          <p>
+            Kew is a strong area for tutors, music teachers and swim schools, with Xavier College, Trinity Grammar and
+            Methodist Ladies&rsquo; College in the suburb. Cafes and trades on the older homes do well too. Start with the
+            streets around the Junction or your nearest school.
+          </p>
+        </Section>
 
-      <Section title="Time school drops to the term">
-        <p>
-          Parents choose activities in late January and the fortnight before each term. Book a drop into those windows.
-        </p>
-      </Section>
+        <Section title="Time school drops to the term">
+          <p>
+            Parents choose activities in late January and the fortnight before each term. Book a drop into those windows.
+          </p>
+        </Section>
 
-      <Section title="Who uses letterbox drops in Kew">
-        <Bullets
-          items={[
-            <>Tutors, music schools and kids&rsquo; activity programs</>,
-            <><TextLink href="/industries/real-estate">Real estate agents</TextLink> working period homes and townhouses</>,
-            <>Plumbers, roofers and other <TextLink href="/industries/home-services">home services</TextLink> on older homes</>,
-            <><TextLink href="/industries/healthcare">Dentists, GPs and physios</TextLink> near the Junction</>,
-            <>Cafes and restaurants on High Street</>,
-          ]}
-        />
-        <p>
-          Other businesses: see <TextLink href="/industries/local-businesses">local business flyer distribution</TextLink>.
-        </p>
-      </Section>
+        <Section title="Who uses letterbox drops in Kew">
+          <Bullets
+            items={[
+              <>Tutors, music schools and kids&rsquo; activity programs</>,
+              <><TextLink href="/industries/real-estate">Real estate agents</TextLink> working period homes and townhouses</>,
+              <>Plumbers, roofers and other <TextLink href="/industries/home-services">home services</TextLink> on older homes</>,
+              <><TextLink href="/industries/healthcare">Dentists, GPs and physios</TextLink> near the Junction</>,
+              <>Cafes and restaurants on High Street</>,
+            ]}
+          />
+          <p>
+            Other businesses: see <TextLink href="/industries/local-businesses">local business flyer distribution</TextLink>.
+          </p>
+        </Section>
+      </SectionGroup>
 
       <div className="max-w-[1344px] mx-auto px-[clamp(20px,4vw,48px)] pt-10 pb-[clamp(76px,8.4vw,124px)]">
         <Callout title="Kew and nearby suburbs">

@@ -7,6 +7,7 @@ import {
   PageHero,
   FactsStrip,
   Section,
+  SectionGroup,
   Bullets,
   Callout,
   TextLink,
@@ -88,68 +89,70 @@ export default function PetGroomers() {
         ]}
       />
 
-      <Section title="A local, repeat business" first>
-        <p>
-          Dog owners rarely drive far for a groom. Most choose a salon, dog wash or mobile groomer close to home, then
-          return every six to eight weeks. That makes grooming one of the most local businesses there is.
-        </p>
-        <p>
-          A letterbox drop reaches every household in your chosen streets, including owners who have never searched
-          for a groomer because they wash the dog in the backyard. A good flyer gives them a reason to try you once.
-        </p>
-      </Section>
+      <SectionGroup photo={{ src: "/images/redesign/ebike-lg.jpg", alt: "An e-bike distributor stopping at a letterbox on a residential street" }}>
+        <Section title="A local, repeat business" first>
+          <p>
+            Dog owners rarely drive far for a groom. Most choose a salon, dog wash or mobile groomer close to home, then
+            return every six to eight weeks. That makes grooming one of the most local businesses there is.
+          </p>
+          <p>
+            A letterbox drop reaches every household in your chosen streets, including owners who have never searched
+            for a groomer because they wash the dog in the backyard. A good flyer gives them a reason to try you once.
+          </p>
+        </Section>
 
-      <Section title="Salons, dog washes and mobile groomers">
-        <Bullets
-          items={[
-            <><strong>Salons</strong> do best covering the streets within a short drive, with an opening or first-groom offer.</>,
-            <><strong>Self-serve dog washes</strong> suit a drop around the site with a free or discounted first wash. Dog wash flyers work best with the opening hours on the front.</>,
-            <><strong>Mobile groomers</strong> should fill the days they already spend in a suburb. A new client next door to an existing one saves travel.</>,
-          ]}
-        />
-      </Section>
+        <Section title="Salons, dog washes and mobile groomers">
+          <Bullets
+            items={[
+              <><strong>Salons</strong> do best covering the streets within a short drive, with an opening or first-groom offer.</>,
+              <><strong>Self-serve dog washes</strong> suit a drop around the site with a free or discounted first wash. Dog wash flyers work best with the opening hours on the front.</>,
+              <><strong>Mobile groomers</strong> should fill the days they already spend in a suburb. A new client next door to an existing one saves travel.</>,
+            ]}
+          />
+        </Section>
 
-      <Section title="Where the dogs are">
-        <p>
-          House suburbs with backyards and parks hold the most dog owners. Across our service area that includes{" "}
-          <TextLink href="/melbourne/flyer-distribution-mount-waverley">Mount Waverley</TextLink>,{" "}
-          <TextLink href="/melbourne/flyer-distribution-bentleigh">Bentleigh</TextLink> and{" "}
-          <TextLink href="/melbourne/flyer-distribution-sandringham">Sandringham</TextLink>, where the foreshore and
-          parks are busy with dog walkers every morning.
-        </p>
-        <p>
-          Apartment streets have fewer large dogs but plenty of small breeds that need regular clipping. A salon near{" "}
-          <TextLink href="/melbourne/flyer-distribution-st-kilda">St Kilda</TextLink> can do well with a flyer aimed at
-          small-dog owners.
-        </p>
-      </Section>
+        <Section title="Where the dogs are">
+          <p>
+            House suburbs with backyards and parks hold the most dog owners. Across our service area that includes{" "}
+            <TextLink href="/melbourne/flyer-distribution-mount-waverley">Mount Waverley</TextLink>,{" "}
+            <TextLink href="/melbourne/flyer-distribution-bentleigh">Bentleigh</TextLink> and{" "}
+            <TextLink href="/melbourne/flyer-distribution-sandringham">Sandringham</TextLink>, where the foreshore and
+            parks are busy with dog walkers every morning.
+          </p>
+          <p>
+            Apartment streets have fewer large dogs but plenty of small breeds that need regular clipping. A salon near{" "}
+            <TextLink href="/melbourne/flyer-distribution-st-kilda">St Kilda</TextLink> can do well with a flyer aimed at
+            small-dog owners.
+          </p>
+        </Section>
 
-      <Section title="What a grooming flyer should show">
-        <Bullets
-          items={[
-            <><strong>A real photo</strong> of a dog you groomed, before and after if you have it.</>,
-            <><strong>Prices by size</strong>, so owners know roughly what they will pay.</>,
-            <><strong>How you handle nervous dogs</strong>, if you specialise in it.</>,
-            <><strong>A first-visit offer</strong> and one way to book.</>,
-          ]}
-        />
-        <p>
-          Pet business marketing often leans on cute stock photos. Owners respond better to a dog that looks like theirs
-          and a groomer they can picture.
-        </p>
-      </Section>
+        <Section title="What a grooming flyer should show">
+          <Bullets
+            items={[
+              <><strong>A real photo</strong> of a dog you groomed, before and after if you have it.</>,
+              <><strong>Prices by size</strong>, so owners know roughly what they will pay.</>,
+              <><strong>How you handle nervous dogs</strong>, if you specialise in it.</>,
+              <><strong>A first-visit offer</strong> and one way to book.</>,
+            ]}
+          />
+          <p>
+            Pet business marketing often leans on cute stock photos. Owners respond better to a dog that looks like theirs
+            and a groomer they can picture.
+          </p>
+        </Section>
 
-      <Section title="Dog grooming marketing that brings clients back">
-        <p>
-          The first groom is the hard part. Once a dog owner has tried you, the rebooking card you hand over at pickup
-          does most of the work, so dog grooming marketing is really about winning that first visit.
-        </p>
-        <p>
-          Put a first-visit code on each drop and note the suburb of every new client. Within a few months you will
-          know which streets fill your book. A mobile groomer can then plan routes around those streets, and a salon
-          can repeat the drop there each spring before the shedding season.
-        </p>
-      </Section>
+        <Section title="Dog grooming marketing that brings clients back">
+          <p>
+            The first groom is the hard part. Once a dog owner has tried you, the rebooking card you hand over at pickup
+            does most of the work, so dog grooming marketing is really about winning that first visit.
+          </p>
+          <p>
+            Put a first-visit code on each drop and note the suburb of every new client. Within a few months you will
+            know which streets fill your book. A mobile groomer can then plan routes around those streets, and a salon
+            can repeat the drop there each spring before the shedding season.
+          </p>
+        </Section>
+      </SectionGroup>
 
       <div className="max-w-[1344px] mx-auto px-[clamp(20px,4vw,48px)] pt-10 pb-[clamp(76px,8.4vw,124px)]">
         <Callout title="Dog groomers across Melbourne">

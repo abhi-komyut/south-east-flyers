@@ -46,9 +46,10 @@ export default function Contact() {
 
   return (
     <>
-      <section className="bg-teal-deep text-white px-[clamp(20px,4vw,48px)] pt-[clamp(64px,7vw,96px)] pb-[clamp(140px,13vw,180px)]">
-        <div className="hero-stagger max-w-[1248px] mx-auto flex flex-col gap-5">
-          <h1 className="m-0 font-display text-[clamp(40px,4.6vw,62px)] leading-[1.06]">
+      <section className="grid lg:grid-cols-2">
+        <div className="flex flex-col gap-[clamp(36px,4vw,56px)] bg-teal-deep px-[clamp(20px,4vw,48px)] py-[clamp(48px,5vw,88px)] text-white lg:pl-[max(48px,calc((100vw-1248px)/2))] lg:pr-[clamp(48px,6vw,96px)]">
+          <div className="hero-stagger flex flex-col gap-6">
+          <h1 className="m-0 font-display text-[clamp(48px,6.4vw,96px)] leading-[0.96]">
             Contact us
           </h1>
           <p className="m-0 text-[clamp(17px,1.4vw,19px)] leading-relaxed text-white/85 max-w-[560px]">
@@ -56,79 +57,75 @@ export default function Contact() {
             distribution across Melbourne&rsquo;s south-east and eastern suburbs. Calls are taken Monday to Friday, 8am
             to 6pm AEST, and we respond within 1 business day.
           </p>
-        </div>
-      </section>
-
-      <section className="px-[clamp(20px,4vw,48px)] pb-[clamp(80px,9vw,120px)]">
-        <div className="max-w-[1248px] mx-auto -mt-[110px] flex flex-wrap gap-10 gap-x-16 items-start">
-          <div className="flex-[1_1_320px] flex flex-col gap-7 pt-[140px]">
-            <p className="m-0 text-[17px] leading-[1.7] text-body">
+          </div>
+          <div className="flex flex-1 flex-col gap-8">
+            <p className="m-0 text-[17px] leading-[1.7] text-white/85">
               Whether you need a one-off campaign or ongoing distribution, we&rsquo;re here to help plan your next
               letterbox drop.
             </p>
             <div className="m-0 flex flex-col gap-[22px]">
               <div className="flex gap-4 items-start">
-                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" className="text-navy shrink-0 mt-0.5" stroke="currentColor" strokeWidth={1.8} strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" className="text-white shrink-0 mt-0.5" stroke="currentColor" strokeWidth={1.8} strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
                   <path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z" />
                 </svg>
                 <dl className="m-0">
-                  <dt className="font-heading font-semibold text-sm text-muted">Phone</dt>
+                  <dt className="font-heading font-semibold text-[15px] text-white/75">Phone</dt>
                   <dd className="mt-1 mb-0">
-                    <a href="tel:+61402824070" className="font-display text-[26px] text-ink no-underline [font-variant-numeric:tabular-nums]">
+                    <a href="tel:+61402824070" className="font-display text-[clamp(34px,4vw,56px)] leading-none text-white no-underline [font-variant-numeric:tabular-nums]">
                       0402 824 070
                     </a>
                   </dd>
                 </dl>
               </div>
               <div className="flex gap-4 items-start">
-                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" className="text-navy shrink-0 mt-0.5" stroke="currentColor" strokeWidth={1.8} strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" className="text-white shrink-0 mt-0.5" stroke="currentColor" strokeWidth={1.8} strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
                   <path d="M21 11.5a8.4 8.4 0 0 1-12.4 7.4L3 20.5l1.6-5.4A8.5 8.5 0 1 1 21 11.5z" />
                 </svg>
                 <dl className="m-0">
-                  <dt className="font-heading font-semibold text-sm text-muted">WhatsApp</dt>
+                  <dt className="font-heading font-semibold text-[15px] text-white/75">WhatsApp</dt>
                   <dd className="mt-1 mb-0 text-base">
-                    <a href={`https://wa.me/${WHATSAPP_NUMBER}`} target="_blank" rel="noopener noreferrer" className="text-navy">
+                    <a href={`https://wa.me/${WHATSAPP_NUMBER}`} target="_blank" rel="noopener noreferrer" className="text-white">
                       Message us directly
                     </a>
                   </dd>
                 </dl>
               </div>
               <div className="flex gap-4 items-start">
-                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" className="text-navy shrink-0 mt-0.5" stroke="currentColor" strokeWidth={1.8} strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" className="text-white shrink-0 mt-0.5" stroke="currentColor" strokeWidth={1.8} strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
                   <rect x="3" y="5" width="18" height="14" rx="2" />
                   <path d="M3 7.5l9 6 9-6" />
                 </svg>
                 <dl className="m-0">
-                  <dt className="font-heading font-semibold text-sm text-muted">Email</dt>
+                  <dt className="font-heading font-semibold text-[15px] text-white/75">Email</dt>
                   <dd className="mt-1 mb-0 text-base">
-                    <a href="mailto:abhiram@southeastflyers.com.au" className="text-navy break-all">
+                    <a href="mailto:abhiram@southeastflyers.com.au" className="text-white break-all">
                       abhiram@southeastflyers.com.au
                     </a>
                   </dd>
                 </dl>
               </div>
               <div className="flex gap-4 items-start">
-                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" className="text-navy shrink-0 mt-0.5" stroke="currentColor" strokeWidth={1.8} strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" className="text-white shrink-0 mt-0.5" stroke="currentColor" strokeWidth={1.8} strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
                   <path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z" />
                   <circle cx="12" cy="9.5" r="2.5" />
                 </svg>
                 <dl className="m-0">
-                  <dt className="font-heading font-semibold text-sm text-muted">Service areas</dt>
-                  <dd className="mt-1 mb-0 text-base text-ink">Melbourne&rsquo;s south-east and eastern suburbs</dd>
+                  <dt className="font-heading font-semibold text-[15px] text-white/75">Service areas</dt>
+                  <dd className="mt-1 mb-0 text-base text-white">Melbourne&rsquo;s south-east and eastern suburbs</dd>
                 </dl>
               </div>
               <div className="flex gap-4 items-start">
-                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" className="text-navy shrink-0 mt-0.5" stroke="currentColor" strokeWidth={1.8} strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" className="text-white shrink-0 mt-0.5" stroke="currentColor" strokeWidth={1.8} strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
                   <circle cx="12" cy="12" r="9" />
                   <path d="M12 7.5V12l3 3" />
                 </svg>
                 <dl className="m-0">
-                  <dt className="font-heading font-semibold text-sm text-muted">Response time</dt>
-                  <dd className="mt-1 mb-0 text-base text-ink">Within 1 business day. Calls Monday to Friday, 8am to 6pm AEST.</dd>
+                  <dt className="font-heading font-semibold text-[15px] text-white/75">Response time</dt>
+                  <dd className="mt-1 mb-0 text-base text-white">Within 1 business day. Calls Monday to Friday, 8am to 6pm AEST.</dd>
                 </dl>
               </div>
             </div>
-            <div className="rounded-card overflow-hidden h-[300px]">
+            <div className="mt-auto h-[260px] overflow-hidden rounded-card">
               <Image
                 src="/images/redesign/delivery-real.jpg"
                 alt="A South East Flyers distributor delivering to a letterbox in Melbourne"
@@ -138,8 +135,10 @@ export default function Contact() {
               />
             </div>
           </div>
+        </div>
 
-          <div className="flex-[1.5_1_480px] bg-white rounded-card p-7 sm:p-12 shadow-[0_30px_60px_-34px_rgba(4,60,60,0.5)] relative z-[2]">
+        <div className="flex items-start px-[clamp(20px,4vw,48px)] py-[clamp(48px,5vw,88px)] lg:pl-[clamp(48px,6vw,96px)] lg:pr-[max(48px,calc((100vw-1248px)/2))]">
+          <div className="w-full lg:sticky lg:top-[120px]">
             {submitted ? (
               <div className="py-8 flex flex-col items-start gap-4">
                 <svg width="44" height="44" viewBox="0 0 24 24" fill="none" className="text-navy" stroke="currentColor" strokeWidth={1.8} strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
@@ -163,7 +162,7 @@ export default function Contact() {
               </div>
             ) : (
               <form onSubmit={onSubmit} className="flex flex-col gap-[22px]">
-                <h2 className="m-0 font-display font-medium text-[30px]">Tell us about your campaign</h2>
+                <h2 className="m-0 font-display text-[clamp(34px,4vw,56px)] leading-[1.04]">Tell us about your campaign</h2>
                 <div className="flex flex-wrap gap-5">
                   <div className="flex-[1_1_220px] flex flex-col gap-2">
                     <label htmlFor="name" className="font-heading text-sm font-semibold">
@@ -176,7 +175,7 @@ export default function Contact() {
                       required
                       autoComplete="name"
                       placeholder="Your full name"
-                      className="min-h-[50px] border border-field-border rounded-input px-3.5 text-base text-ink bg-white focus:outline-none focus:border-navy"
+                      className="min-h-[58px] border border-field-border rounded-input px-3.5 text-base text-ink bg-white focus:outline-none focus:border-navy"
                     />
                   </div>
                   <div className="flex-[1_1_220px] flex flex-col gap-2">
@@ -190,7 +189,7 @@ export default function Contact() {
                       required
                       autoComplete="tel"
                       placeholder="04XX XXX XXX"
-                      className="min-h-[50px] border border-field-border rounded-input px-3.5 text-base text-ink bg-white focus:outline-none focus:border-navy"
+                      className="min-h-[58px] border border-field-border rounded-input px-3.5 text-base text-ink bg-white focus:outline-none focus:border-navy"
                     />
                   </div>
                 </div>
@@ -205,7 +204,7 @@ export default function Contact() {
                     name="company"
                     autoComplete="organization"
                     placeholder="Your company name"
-                    className="min-h-[50px] border border-field-border rounded-input px-3.5 text-base text-ink bg-white focus:outline-none focus:border-navy"
+                    className="min-h-[58px] border border-field-border rounded-input px-3.5 text-base text-ink bg-white focus:outline-none focus:border-navy"
                   />
                 </div>
 

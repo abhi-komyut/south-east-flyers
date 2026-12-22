@@ -11,6 +11,7 @@ import {
   LogoWall,
   ALL_CLIENT_LOGOS,
   Section,
+  SectionGroup,
   Callout,
   Bullets,
   TextLink,
@@ -105,37 +106,39 @@ export default function RealEstate() {
         logos={ALL_CLIENT_LOGOS.slice(0, 5)}
       />
 
-      <Section title="Why agents use real estate letterbox drops" first>
-        <p>
-          The people most likely to sell next are the neighbours of the house you just listed. A real estate letterbox
-          drop in those streets reaches them with your name on it. Every drop is exclusive, so your flyer arrives on its
-          own, never in a bundle with other agents&rsquo; material.
-        </p>
-        <p>
-          It also shows vendors the marketing is happening. A GPS map of every street covered beats an impression count
-          in a vendor report. Real estate flyer distribution puts your sold result in front of
-          the next vendor.
-        </p>
-      </Section>
+      <SectionGroup photo={{ src: "/images/redesign/hero-street.jpg", alt: "A walker checking flyers beside a brick letterbox on a leafy street" }}>
+        <Section title="Why agents use real estate letterbox drops" first>
+          <p>
+            The people most likely to sell next are the neighbours of the house you just listed. A real estate letterbox
+            drop in those streets reaches them with your name on it. Every drop is exclusive, so your flyer arrives on its
+            own, never in a bundle with other agents&rsquo; material.
+          </p>
+          <p>
+            It also shows vendors the marketing is happening. A GPS map of every street covered beats an impression count
+            in a vendor report. Real estate flyer distribution puts your sold result in front of
+            the next vendor.
+          </p>
+        </Section>
 
-      <Section title="Letterbox drop real estate campaigns we run">
-        <p>
-          A letterbox drop for real estate is usually built around one listing or one office area: Just Listed, Open
-          Home, Auction or Sold. We deliver those flyers on their own, never bundled with other advertisers, and we send
-          a GPS map you can show a vendor. Clients already named on this site include Ray White, McGrath and Belle
-          Property. Tell us the streets around the listing and we will quote from 1,000 flyers.
-        </p>
-      </Section>
+        <Section title="Letterbox drop real estate campaigns we run">
+          <p>
+            A letterbox drop for real estate is usually built around one listing or one office area: Just Listed, Open
+            Home, Auction or Sold. We deliver those flyers on their own, never bundled with other advertisers, and we send
+            a GPS map you can show a vendor. Clients already named on this site include Ray White, McGrath and Belle
+            Property. Tell us the streets around the listing and we will quote from 1,000 flyers.
+          </p>
+        </Section>
+      </SectionGroup>
 
-      <div className="max-w-[1344px] mx-auto px-[clamp(20px,4vw,48px)] pt-10 pb-[clamp(76px,8.4vw,124px)]">
-        <Reveal as="section" className="bg-cream rounded-card p-9 sm:p-16 flex flex-col gap-9">
-          <h2 className="m-0 font-display text-[clamp(28px,2.8vw,38px)] leading-[1.15]">
+      <div className="on-dark section-pad bg-teal-deep px-[clamp(20px,4vw,48px)] text-white">
+        <Reveal as="section" className="mx-auto flex max-w-[1248px] flex-col gap-[clamp(36px,4vw,60px)]">
+          <h2 className="m-0 max-w-[900px] font-display text-[clamp(36px,5vw,72px)] leading-[1.02]">
             Campaigns we deliver for agents
           </h2>
-          <dl className="m-0 flex flex-wrap gap-7 gap-x-14">
+          <dl className="m-0 grid gap-x-10 gap-y-9 sm:grid-cols-2 lg:grid-cols-3">
             {useCases.map((uc) => (
-              <div key={uc.title} className="flex-[1_1_400px] pt-5 border-t border-[rgba(16,48,47,0.16)] flex flex-col gap-2">
-                <dt className="font-heading font-semibold text-lg">{uc.title}</dt>
+              <div key={uc.title} className="flex flex-col gap-2.5 border-t border-white/30 pt-6">
+                <dt className="font-display text-[24px] leading-[1.2]">{uc.title}</dt>
                 <dd className="m-0 text-base leading-relaxed text-body">{uc.body}</dd>
               </div>
             ))}
@@ -143,12 +146,12 @@ export default function RealEstate() {
         </Reveal>
       </div>
 
-      <section aria-labelledby="four-drops" className="max-w-[1344px] mx-auto px-[clamp(20px,4vw,48px)] py-[clamp(56px,6vw,88px)] flex flex-col gap-10">
-        <div className="flex flex-wrap gap-4 gap-x-[88px] items-baseline">
-          <h2 id="four-drops" className="flex-[1_1_300px] m-0 font-display text-[clamp(28px,2.8vw,38px)] leading-[1.15]">
+      <section aria-labelledby="four-drops" className="max-w-[1344px] mx-auto px-[clamp(20px,4vw,48px)] section-pad flex flex-col gap-[clamp(36px,4vw,60px)]">
+        <div className="flex flex-wrap gap-4 gap-x-[88px] items-end">
+          <h2 id="four-drops" className="flex-[1.4_1_420px] m-0 font-display text-[clamp(36px,5vw,72px)] leading-[1.02]">
             One listing, four drops
           </h2>
-          <p className="flex-[1.7_1_480px] m-0 text-[17px] leading-[1.75] text-body">
+          <p className="flex-[1_1_320px] m-0 text-[17px] leading-[1.75] text-body">
             A typical campaign uses the same streets four times, each with a different message.
           </p>
         </div>
@@ -164,26 +167,26 @@ export default function RealEstate() {
                 <span aria-hidden="true" className={`w-3 h-3 rounded-full shrink-0 ${step.last ? "bg-navy" : "bg-cta"}`} />
                 <span aria-hidden="true" className={`flex-1 h-px ${step.last ? "bg-transparent" : "bg-[rgba(16,48,47,0.18)]"}`} />
               </div>
-              <p className="m-0 font-heading text-[13px] font-semibold text-navy">{step.phase}</p>
-              <h3 className="m-0 font-heading font-semibold text-lg">{step.title}</h3>
-              <p className="m-0 text-sm leading-relaxed text-body">{step.body}</p>
+              <p className="m-0 text-[16px] font-semibold text-navy">{step.phase}</p>
+              <h3 className="m-0 font-display text-[28px] leading-[1.1]">{step.title}</h3>
+              <p className="m-0 text-[17px] leading-[1.55] text-body">{step.body}</p>
             </Reveal>
           ))}
         </ol>
       </section>
 
-      <section aria-labelledby="just-sold" className="max-w-[1344px] mx-auto px-[clamp(20px,4vw,48px)] py-[clamp(56px,6vw,88px)] border-t border-line flex flex-wrap gap-10 gap-x-[72px] items-center">
-        <Reveal className="flex-[1_1_340px] rounded-card overflow-hidden h-[420px]">
+      <section aria-labelledby="just-sold" className="grid items-stretch bg-cream lg:grid-cols-2">
+        <Reveal className="relative min-h-[360px] overflow-hidden lg:min-h-[620px]">
           <Image
-            src="/images/redesign/letterbox-hand.jpg"
+            src="/images/redesign/letterbox-close.jpg"
             alt="A For Sale flyer being posted into a letterbox"
-            width={460}
-            height={420}
-            className="w-full h-full object-cover"
+            width={1100}
+            height={729}
+            className="absolute inset-0 h-full w-full object-cover"
           />
         </Reveal>
-        <Reveal delay={100} className="flex-[1.3_1_440px] flex flex-col gap-5">
-          <h2 id="just-sold" className="m-0 font-display text-[clamp(28px,2.8vw,38px)] leading-[1.15]">
+        <Reveal delay={100} className="flex flex-col justify-center gap-7 px-[clamp(20px,4vw,48px)] py-[clamp(56px,7vw,104px)] lg:pl-[clamp(48px,6vw,96px)] lg:pr-[max(48px,calc((100vw-1248px)/2))]">
+          <h2 id="just-sold" className="m-0 font-display text-[clamp(34px,4.4vw,62px)] leading-[1.03]">
             Just Sold and appraisal flyers
           </h2>
           <p className="m-0 text-[17px] leading-[1.75] text-body">
@@ -200,7 +203,7 @@ export default function RealEstate() {
         </Reveal>
       </section>
 
-      <div className="max-w-[1344px] mx-auto px-[clamp(20px,4vw,48px)] pt-10 pb-[clamp(76px,8.4vw,124px)]">
+      <div className="max-w-[1344px] mx-auto px-[clamp(20px,4vw,48px)] section-pad">
         <Callout title="Real estate drops across Melbourne">
           <p className="m-0">
             Every drop is exclusive, with no other advertisers&rsquo; flyers in the run. We work agents&rsquo; patches

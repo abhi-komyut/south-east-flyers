@@ -8,6 +8,7 @@ import {
   PageHero,
   FactsStrip,
   Section,
+  SectionGroup,
   Callout,
   Bullets,
   TextLink,
@@ -263,22 +264,24 @@ export default function FlyerDistributionMelbourne() {
         ]}
       />
 
-      <Section title="Suburbs we cover across Melbourne" first>
-        <p>
-          South East Flyers covers 56 key suburbs across Melbourne&rsquo;s south-east and east with exclusive, GPS-tracked
-          letterbox drops. Give us your printed flyers and we deliver them letterbox by letterbox, from the bayside
-          around St Kilda and Brighton to the Monash and eastern suburbs like Glen Waverley, Box Hill and Doncaster.
-        </p>
-        <p>
-          Every flyer goes in on its own, never bundled. We skip every letterbox marked &lsquo;No Junk Mail&rsquo;.
-          Each run is tracked in Strava, so you get a clear report once the campaign is done, from a small test run up
-          to a wider push across the suburbs we cover.
-        </p>
-        <p>
-          Looking for a suburb-by-suburb drop, not a generic city-wide run? We plan the suburbs, walk the streets, and
-          send you a GPS map of the letterboxes covered. You supply the flyers; we do not print.
-        </p>
-      </Section>
+      <SectionGroup photo={{ src: "/images/redesign/walker-foot.jpg", alt: "A walker delivering flyers on a residential street" }}>
+        <Section title="Suburbs we cover across Melbourne" first>
+          <p>
+            South East Flyers covers 56 key suburbs across Melbourne&rsquo;s south-east and east with exclusive, GPS-tracked
+            letterbox drops. Give us your printed flyers and we deliver them letterbox by letterbox, from the bayside
+            around St Kilda and Brighton to the Monash and eastern suburbs like Glen Waverley, Box Hill and Doncaster.
+          </p>
+          <p>
+            Every flyer goes in on its own, never bundled. We skip every letterbox marked &lsquo;No Junk Mail&rsquo;.
+            Each run is tracked in Strava, so you get a clear report once the campaign is done, from a small test run up
+            to a wider push across the suburbs we cover.
+          </p>
+          <p>
+            Looking for a suburb-by-suburb drop, not a generic city-wide run? We plan the suburbs, walk the streets, and
+            send you a GPS map of the letterboxes covered. You supply the flyers; we do not print.
+          </p>
+        </Section>
+      </SectionGroup>
 
       <section aria-label="Suburb map" className="section-pad bg-teal-deep text-white px-[clamp(20px,4vw,48px)]">
         <div className="max-w-[1248px] mx-auto">
@@ -286,73 +289,75 @@ export default function FlyerDistributionMelbourne() {
         </div>
       </section>
 
-      <Section title="GPS-tracked drops across the suburbs we cover" first>
-        <p>
-          A suburb drop works best when you can see where the run went. Every South East Flyers drop is exclusive,
-          never bundled with other advertisers, and recorded so you get a street-by-street report. If you only need a
-          few Bayside or eastern suburbs, we will target those streets rather than the whole city.
-        </p>
-      </Section>
+      <SectionGroup lead={false}>
+        <Section title="GPS-tracked drops across the suburbs we cover" first>
+          <p>
+            A suburb drop works best when you can see where the run went. Every South East Flyers drop is exclusive,
+            never bundled with other advertisers, and recorded so you get a street-by-street report. If you only need a
+            few Bayside or eastern suburbs, we will target those streets rather than the whole city.
+          </p>
+        </Section>
 
-      <Section title="Why Melbourne businesses book a suburb-by-suburb drop">
-        <Bullets
-          items={whyUseIt.map((item) => (
-            <>
-              <strong className="font-heading font-semibold text-ink">{item.title}.</strong> {item.body}
-            </>
-          ))}
-        />
-      </Section>
+        <Section title="Why Melbourne businesses book a suburb-by-suburb drop">
+          <Bullets
+            items={whyUseIt.map((item) => (
+              <>
+                <strong className="font-heading font-semibold text-ink">{item.title}.</strong> {item.body}
+              </>
+            ))}
+          />
+        </Section>
 
-      <Section title="Our services in these suburbs">
-        <Bullets
-          items={services.map((s) => (
-            <>
-              <TextLink href={s.href}>{s.title}</TextLink>: {s.body}
-            </>
-          ))}
-        />
-      </Section>
+        <Section title="Our services in these suburbs">
+          <Bullets
+            items={services.map((s) => (
+              <>
+                <TextLink href={s.href}>{s.title}</TextLink>: {s.body}
+              </>
+            ))}
+          />
+        </Section>
 
-      <Section title="Melbourne suburbs we cover">
-        <p>
-          Our confirmed Melbourne service areas, grouped by region. If your suburb isn&rsquo;t listed, get in touch,
-          we may still be able to help or point you in the right direction. For the 56 key suburbs grouped by
-          council, see{" "}
-          <TextLink href="/melbourne/flyer-distribution-south-east-melbourne">
-            flyer distribution across south-east Melbourne
-          </TextLink>
-          .
-        </p>
-        <div className="flex flex-col gap-8 mt-2">
-          {coverageGroups.map((group) => (
-            <div key={group.region} className="pt-5 border-t border-[rgba(16,48,47,0.16)]">
-              <h3 className="m-0 mb-3 font-heading font-semibold text-lg">{group.region}</h3>
-              <ul className="m-0 p-0 list-none grid grid-cols-2 sm:grid-cols-3 gap-x-5 gap-y-1.5 text-[15px]">
-                {group.suburbs.map((suburb) => (
-                  <li key={suburb}>
-                    {suburbPages[suburb] ? (
-                      <TextLink href={suburbPages[suburb]}>{suburb}</TextLink>
-                    ) : (
-                      suburb
-                    )}
-                  </li>
-                ))}
-              </ul>
-            </div>
-          ))}
-        </div>
-      </Section>
+        <Section title="Melbourne suburbs we cover">
+          <p>
+            Our confirmed Melbourne service areas, grouped by region. If your suburb isn&rsquo;t listed, get in touch,
+            we may still be able to help or point you in the right direction. For the 56 key suburbs grouped by
+            council, see{" "}
+            <TextLink href="/melbourne/flyer-distribution-south-east-melbourne">
+              flyer distribution across south-east Melbourne
+            </TextLink>
+            .
+          </p>
+          <div className="mt-2 grid gap-x-12 gap-y-10 md:grid-cols-2">
+            {coverageGroups.map((group) => (
+              <div key={group.region} className="pt-5 border-t border-[rgba(16,48,47,0.16)]">
+                <h3 className="m-0 mb-4 font-display text-[26px] leading-[1.15]">{group.region}</h3>
+                <ul className="m-0 p-0 list-none grid grid-cols-2 sm:grid-cols-3 gap-x-5 gap-y-1.5 text-[15px]">
+                  {group.suburbs.map((suburb) => (
+                    <li key={suburb}>
+                      {suburbPages[suburb] ? (
+                        <TextLink href={suburbPages[suburb]}>{suburb}</TextLink>
+                      ) : (
+                        suburb
+                      )}
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            ))}
+          </div>
+        </Section>
 
-      <Section title="Who books drops in these suburbs">
-        <Bullets
-          items={industries.map((i) => (
-            <>
-              <TextLink href={i.href}>{i.title}</TextLink>: {i.body}
-            </>
-          ))}
-        />
-      </Section>
+        <Section title="Who books drops in these suburbs">
+          <Bullets
+            items={industries.map((i) => (
+              <>
+                <TextLink href={i.href}>{i.title}</TextLink>: {i.body}
+              </>
+            ))}
+          />
+        </Section>
+      </SectionGroup>
 
       <div className="max-w-[1344px] mx-auto px-[clamp(20px,4vw,48px)] pt-10 pb-[clamp(76px,8.4vw,124px)]">
         <Callout title="Plan a drop in the suburbs we cover">

@@ -8,6 +8,7 @@ import {
   SITE_URL,
   PageHero,
   Section,
+  SectionGroup,
   Callout,
   TextLink,
   JsonLd,
@@ -107,30 +108,32 @@ export default function LetterboxDistribution() {
         image={{ src: "/images/redesign/walker-street.jpg", alt: "A walker checking flyers beside a brick letterbox on a leafy street" }}
       />
 
-      <Section title="How letterbox distribution works" first>
-        <p className="text-lg text-ink">
-          It&rsquo;s one of the most direct ways to reach local households: your flyer is in their hands
-          the moment they check the mail.
-        </p>
-        <p>
-          South East Flyers plans and delivers the drop for you. You provide the flyers and choose the areas; we
-          handle route planning, door-to-door delivery, GPS tracking and reporting. Campaigns start from 1,000
-          flyers, scaling up for larger runs across Melbourne&rsquo;s south-east and east. See the{" "}
-          <TextLink href="/melbourne/flyer-distribution-melbourne">suburbs we cover</TextLink>.
-        </p>
-      </Section>
+      <SectionGroup photo={{ src: "/images/redesign/letterbox-close.jpg", alt: "A hand posting a flyer into a steel letterbox" }}>
+        <Section title="How letterbox distribution works" first>
+          <p className="text-lg text-ink">
+            It&rsquo;s one of the most direct ways to reach local households: your flyer is in their hands
+            the moment they check the mail.
+          </p>
+          <p>
+            South East Flyers plans and delivers the drop for you. You provide the flyers and choose the areas; we
+            handle route planning, door-to-door delivery, GPS tracking and reporting. Campaigns start from 1,000
+            flyers, scaling up for larger runs across Melbourne&rsquo;s south-east and east. See the{" "}
+            <TextLink href="/melbourne/flyer-distribution-melbourne">suburbs we cover</TextLink>.
+          </p>
+        </Section>
 
-      <Section title="Exclusive drops, not shared bundles">
-        <p>
-          Most letterbox services run shared drops: your flyer is collated with other advertisers&rsquo; material and
-          delivered as one bundle. It is cheaper per home because several businesses split the walk.
-        </p>
-        <p>
-          Every South East Flyers drop is exclusive. A walker carries only your flyer on the route, so it lands on its
-          own instead of inside a pile of catalogues. It costs a little more than a shared drop, which is worth it
-          when you need the phone to ring.
-        </p>
-      </Section>
+        <Section title="Exclusive drops, not shared bundles">
+          <p>
+            Most letterbox services run shared drops: your flyer is collated with other advertisers&rsquo; material and
+            delivered as one bundle. It is cheaper per home because several businesses split the walk.
+          </p>
+          <p>
+            Every South East Flyers drop is exclusive. A walker carries only your flyer on the route, so it lands on its
+            own instead of inside a pile of catalogues. It costs a little more than a shared drop, which is worth it
+            when you need the phone to ring.
+          </p>
+        </Section>
+      </SectionGroup>
 
       <HowItWorks
         title="The letterbox drop process"
@@ -142,28 +145,28 @@ export default function LetterboxDistribution() {
         ]}
       />
 
-      <section aria-labelledby="why-title" className="max-w-[1344px] mx-auto px-[clamp(20px,4vw,48px)] section-pad flex flex-wrap gap-12 gap-x-[88px] items-stretch">
-        <Reveal className="flex-[1_1_400px] rounded-card overflow-hidden min-h-[460px]">
+      <section aria-labelledby="why-title" className="on-dark grid bg-teal-deep text-white lg:grid-cols-2">
+        <Reveal className="relative min-h-[380px] overflow-hidden lg:order-2 lg:min-h-[760px]">
           <Image
             src="/images/redesign/delivery-real.jpg"
             alt="A South East Flyers distributor delivering to a brick letterbox on a Melbourne footpath"
             width={700}
             height={460}
-            className="w-full h-full object-cover"
+            className="absolute inset-0 h-full w-full object-cover"
           />
         </Reveal>
-        <Reveal delay={100} className="flex-[1.15_1_440px] flex flex-col gap-9 justify-center">
-          <h2 id="why-title" className="m-0 font-display text-[clamp(32px,3.4vw,46px)] leading-[1.1]">
+        <Reveal delay={100} className="flex flex-col justify-center gap-[clamp(32px,3.6vw,52px)] px-[clamp(20px,4vw,48px)] py-[clamp(56px,7vw,104px)] lg:pl-[max(48px,calc((100vw-1248px)/2))] lg:pr-[clamp(48px,6vw,96px)]">
+          <h2 id="why-title" className="m-0 font-display text-[clamp(36px,5vw,72px)] leading-[1.02]">
             Why choose our letterbox distribution
           </h2>
           <div className="m-0 flex flex-col gap-7">
             {features.map((f) => (
-              <div key={f.title} className="flex gap-[18px]">
-                <svg width="26" height="26" viewBox="0 0 24 24" fill="none" className="text-navy shrink-0 mt-0.5" stroke="currentColor" strokeWidth={1.7} strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+              <div key={f.title} className="flex gap-[18px] border-t border-white/25 pt-6">
+                <svg width="26" height="26" viewBox="0 0 24 24" fill="none" className="shrink-0 mt-0.5 text-cta-on-dark" stroke="currentColor" strokeWidth={1.7} strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
                   {f.icon}
                 </svg>
                 <dl className="m-0">
-                  <dt className="font-heading font-semibold text-lg mb-1.5">{f.title}</dt>
+                  <dt className="mb-1.5 text-[21px] font-semibold">{f.title}</dt>
                   <dd className="m-0 text-base leading-relaxed text-body">{f.body}</dd>
                 </dl>
               </div>
@@ -172,7 +175,7 @@ export default function LetterboxDistribution() {
         </Reveal>
       </section>
 
-      <div className="max-w-[1344px] mx-auto px-[clamp(20px,4vw,48px)] pb-[clamp(80px,9vw,128px)]">
+      <div className="max-w-[1344px] mx-auto px-[clamp(20px,4vw,48px)] section-pad">
         <Callout title="Exclusive by default">
           <p className="m-0">
             Every drop is exclusive, with no other advertisers&rsquo; flyers in the run. It pairs with{" "}
@@ -192,7 +195,7 @@ export default function LetterboxDistribution() {
         lead="Tell us which suburbs you want to reach and how many flyers you have. We'll put together a free, no-obligation quote."
       />
 
-      <div>
+      <SectionGroup lead={false}>
         <Section title="Letterbox drops in Melbourne, priced clearly" first>
           <p>
             If you are comparing letterbox drop advertising or asking what a letterbox drop costs, start with our{" "}
@@ -201,7 +204,7 @@ export default function LetterboxDistribution() {
             a bundled &ldquo;share of letterbox&rdquo; you cannot see.
           </p>
         </Section>
-      </div>
+      </SectionGroup>
 
       <FAQSection
         items={faqs}

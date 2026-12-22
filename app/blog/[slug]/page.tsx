@@ -70,14 +70,14 @@ export default async function BlogPostPage({
 
       <section className="px-[clamp(20px,4vw,48px)] py-[clamp(56px,7vw,96px)]">
         <div
-          className="max-w-[700px] mx-auto flex flex-col gap-[18px] text-[17px] leading-[1.75] text-body
-            [&_h2]:font-display [&_h2]:font-medium [&_h2]:text-[clamp(24px,2.6vw,32px)] [&_h2]:leading-[1.2] [&_h2]:text-ink [&_h2]:mt-6 [&_h2]:mb-0
+          className="article-body max-w-[760px] mx-auto flex flex-col gap-5 text-[19px] leading-[1.7] text-body
+            [&_h2]:font-display [&_h2]:text-[clamp(30px,3.4vw,46px)] [&_h2]:leading-[1.06] [&_h2]:text-ink [&_h2]:mt-10 [&_h2]:mb-0
             [&_p]:m-0
             [&_a]:text-navy [&_a]:underline [&_a]:underline-offset-2 hover:[&_a]:text-teal-deep"
           dangerouslySetInnerHTML={{ __html: post.content }}
         />
 
-        <div className="max-w-[700px] mx-auto mt-10 pt-6 border-t border-line">
+        <div className="max-w-[760px] mx-auto mt-12 pt-6 border-t border-line">
           <TextLink href="/blog">← Back to blog</TextLink>
         </div>
       </section>

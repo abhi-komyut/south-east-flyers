@@ -9,6 +9,7 @@ import {
   PageHero,
   FactsStrip,
   Section,
+  SectionGroup,
   Callout,
   Bullets,
   TextLink,
@@ -82,7 +83,7 @@ export default function Bentleigh() {
         ]}
         h1="Flyer Distribution & Letterbox Drops in Bentleigh"
         lead="Get your flyers into letterboxes around Centre Road and across 3204 with GPS-tracked flyer distribution."
-        image={{ src: "/images/redesign/map-teal.jpg", alt: "Map of Melbourne's suburbs showing the areas South East Flyers covers" }}
+        map={{ suburb: "Bentleigh", alt: "Map of Melbourne's suburbs showing the areas South East Flyers covers" }}
       />
 
       <FactsStrip
@@ -94,55 +95,57 @@ export default function Bentleigh() {
         ]}
       />
 
-      <Section title="Flyer distribution around Centre Road, Bentleigh" first>
-        <p>
-          Centre Road is Bentleigh&rsquo;s shopping strip, with Bentleigh and Patterson stations on the Frankston line
-          in the suburb. A targeted letterbox campaign across Bentleigh can reach up to 7,500 homes.
-        </p>
-      </Section>
+      <SectionGroup photo={{ src: "/images/redesign/walker-foot.jpg", alt: "A walker delivering flyers on a residential street" }}>
+        <Section title="Flyer distribution around Centre Road, Bentleigh" first>
+          <p>
+            Centre Road is Bentleigh&rsquo;s shopping strip, with Bentleigh and Patterson stations on the Frankston line
+            in the suburb. A targeted letterbox campaign across Bentleigh can reach up to 7,500 homes.
+          </p>
+        </Section>
 
-      <Section title="Letterbox drops for Bentleigh's family market">
-        <p>
-          Bentleigh is a strong area for tutors, kids&rsquo; activities and family services, with buyers drawn to its
-          government secondary school zones. The Centre Road strip and the trades on its houses do well too. Start with
-          the streets nearest your door, then widen the run.
-        </p>
-      </Section>
+        <Section title="Letterbox drops for Bentleigh's family market">
+          <p>
+            Bentleigh is a strong area for tutors, kids&rsquo; activities and family services, with buyers drawn to its
+            government secondary school zones. The Centre Road strip and the trades on its houses do well too. Start with
+            the streets nearest your door, then widen the run.
+          </p>
+        </Section>
 
-      <Reveal as="figure" className="mx-auto mt-14 mb-0 max-w-[1248px] px-[clamp(20px,4vw,48px)] flex flex-col gap-3">
-        <div className="rounded-card overflow-hidden aspect-[21/8]">
-          <Image
-            src="/images/redesign/walker-street.jpg"
-            alt="A walker beside a letterbox on a quiet Bentleigh street"
-            width={1144}
-            height={436}
-            className="w-full h-full object-cover object-[50%_45%]"
+        <Reveal as="figure" className="m-0 flex flex-col gap-3 md:col-span-2">
+          <div className="rounded-card overflow-hidden aspect-[21/8]">
+            <Image
+              src="/images/redesign/walker-street.jpg"
+              alt="A walker beside a letterbox on a quiet Bentleigh street"
+              width={1144}
+              height={436}
+              className="w-full h-full object-cover object-[50%_45%]"
+            />
+          </div>
+          <figcaption className="text-sm text-muted">A walker on a Bentleigh street.</figcaption>
+        </Reveal>
+
+        <Section title="Time school drops to the term">
+          <p>
+            Family services do best in late January and the weeks before a new term, as parents lock in what their kids
+            will do.
+          </p>
+        </Section>
+
+        <Section title="Who uses letterbox drops in Bentleigh">
+          <Bullets
+            items={[
+              <>Tutors, kids&rsquo; sport and music lessons</>,
+              <><TextLink href="/industries/real-estate">Agents</TextLink> selling family homes near the school zones</>,
+              <>Plumbers, electricians and other <TextLink href="/industries/home-services">home services</TextLink></>,
+              <><TextLink href="/industries/healthcare">Dentists, GPs and physios</TextLink> along Centre Road</>,
+              <>Cafes and shops on Centre Road</>,
+            ]}
           />
-        </div>
-        <figcaption className="text-sm text-muted">A walker on a Bentleigh street.</figcaption>
-      </Reveal>
-
-      <Section title="Time school drops to the term">
-        <p>
-          Family services do best in late January and the weeks before a new term, as parents lock in what their kids
-          will do.
-        </p>
-      </Section>
-
-      <Section title="Who uses letterbox drops in Bentleigh">
-        <Bullets
-          items={[
-            <>Tutors, kids&rsquo; sport and music lessons</>,
-            <><TextLink href="/industries/real-estate">Agents</TextLink> selling family homes near the school zones</>,
-            <>Plumbers, electricians and other <TextLink href="/industries/home-services">home services</TextLink></>,
-            <><TextLink href="/industries/healthcare">Dentists, GPs and physios</TextLink> along Centre Road</>,
-            <>Cafes and shops on Centre Road</>,
-          ]}
-        />
-        <p>
-          Other businesses: see <TextLink href="/industries/local-businesses">local business flyer distribution</TextLink>.
-        </p>
-      </Section>
+          <p>
+            Other businesses: see <TextLink href="/industries/local-businesses">local business flyer distribution</TextLink>.
+          </p>
+        </Section>
+      </SectionGroup>
 
       <div className="max-w-[1344px] mx-auto px-[clamp(20px,4vw,48px)] pt-10 pb-[clamp(76px,8.4vw,124px)]">
         <Callout title="Bentleigh and nearby suburbs">

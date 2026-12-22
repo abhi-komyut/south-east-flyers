@@ -8,6 +8,7 @@ import {
   SITE_URL,
   PageHero,
   Section,
+  SectionGroup,
   Callout,
   TextLink,
   JsonLd,
@@ -92,42 +93,44 @@ export default function TargetedFlyerDistribution() {
         image={{ src: "/images/redesign/walker-ebike.jpg", alt: "An e-bike distributor delivering flyers on a residential street" }}
       />
 
-      <Section title="What is targeted flyer distribution?" first>
-        <p className="text-lg text-ink">
-          Targeted distribution simply means deciding where your flyers are delivered rather than spreading them
-          thinly across a whole city. You tell us the areas you want to reach, and we concentrate the campaign
-          there, so your budget goes toward the households most likely to care about your offer.
-        </p>
-        <p>
-          We keep this honest: our targeting is based on the areas you choose, suburbs, postcodes and defined
-          residential pockets. If you have a particular type of customer in mind, tell us and we&rsquo;ll help
-          match the area to it, but we won&rsquo;t promise household-level demographic precision we can&rsquo;t
-          deliver.
-        </p>
-      </Section>
+      <SectionGroup photo={{ src: "/images/redesign/hero-street.jpg", alt: "A walker checking flyers beside a brick letterbox on a leafy street" }}>
+        <Section title="What is targeted flyer distribution?" first>
+          <p className="text-lg text-ink">
+            Targeted distribution simply means deciding where your flyers are delivered rather than spreading them
+            thinly across a whole city. You tell us the areas you want to reach, and we concentrate the campaign
+            there, so your budget goes toward the households most likely to care about your offer.
+          </p>
+          <p>
+            We keep this honest: our targeting is based on the areas you choose, suburbs, postcodes and defined
+            residential pockets. If you have a particular type of customer in mind, tell us and we&rsquo;ll help
+            match the area to it, but we won&rsquo;t promise household-level demographic precision we can&rsquo;t
+            deliver.
+          </p>
+        </Section>
+      </SectionGroup>
 
-      <section aria-labelledby="ways-title" className="max-w-[1344px] mx-auto px-[clamp(20px,4vw,48px)] section-pad flex flex-wrap gap-12 gap-x-[88px] items-stretch">
-        <Reveal className="flex-[1_1_400px] rounded-card overflow-hidden min-h-[460px]">
+      <section aria-labelledby="ways-title" className="on-dark grid bg-teal-deep text-white lg:grid-cols-2">
+        <Reveal className="relative min-h-[380px] overflow-hidden lg:order-2 lg:min-h-[760px]">
           <Image
             src="/images/redesign/suburb-map.jpg"
             alt="Map of Melbourne's suburbs showing the areas South East Flyers covers"
             width={700}
             height={460}
-            className="w-full h-full object-cover"
+            className="absolute inset-0 h-full w-full object-cover"
           />
         </Reveal>
-        <Reveal delay={100} className="flex-[1.15_1_440px] flex flex-col gap-9 justify-center">
-          <h2 id="ways-title" className="m-0 font-display text-[clamp(32px,3.4vw,46px)] leading-[1.1]">
+        <Reveal delay={100} className="flex flex-col justify-center gap-[clamp(32px,3.6vw,52px)] px-[clamp(20px,4vw,48px)] py-[clamp(56px,7vw,104px)] lg:pl-[max(48px,calc((100vw-1248px)/2))] lg:pr-[clamp(48px,6vw,96px)]">
+          <h2 id="ways-title" className="m-0 font-display text-[clamp(36px,5vw,72px)] leading-[1.02]">
             Ways to define your distribution area
           </h2>
           <dl className="m-0 flex flex-col gap-7">
             {targeting.map((t) => (
-              <div key={t.title} className="flex gap-[18px]">
-                <svg width="26" height="26" viewBox="0 0 24 24" fill="none" className="text-navy shrink-0 mt-0.5" stroke="currentColor" strokeWidth={1.7} strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+              <div key={t.title} className="flex gap-[18px] border-t border-white/25 pt-6">
+                <svg width="26" height="26" viewBox="0 0 24 24" fill="none" className="shrink-0 mt-0.5 text-cta-on-dark" stroke="currentColor" strokeWidth={1.7} strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
                   {t.icon}
                 </svg>
                 <div>
-                  <dt className="font-heading font-semibold text-lg mb-1.5">{t.title}</dt>
+                  <dt className="mb-1.5 text-[21px] font-semibold">{t.title}</dt>
                   <dd className="m-0 text-base leading-relaxed text-body">{t.body}</dd>
                 </div>
               </div>
@@ -136,18 +139,20 @@ export default function TargetedFlyerDistribution() {
         </Reveal>
       </section>
 
-      <Section title="Start with the streets that matter">
-        <p>
-          Most campaigns begin with the 1,000 to 2,500 homes closest to your shop, listing or base, then widen into the
-          suburbs that respond. A cafe might cover the streets around its strip; an agent farms the blocks near a
-          listing.
-        </p>
-        <p>
-          Name a suburb like <TextLink href="/melbourne/flyer-distribution-brighton">Brighton</TextLink> or a radius
-          from your door, and we map the streets most likely to reach your customers. See the full{" "}
-          <TextLink href="/melbourne/flyer-distribution-melbourne">Melbourne service area</TextLink> for every suburb.
-        </p>
-      </Section>
+      <SectionGroup lead={false}>
+        <Section title="Start with the streets that matter">
+          <p>
+            Most campaigns begin with the 1,000 to 2,500 homes closest to your shop, listing or base, then widen into the
+            suburbs that respond. A cafe might cover the streets around its strip; an agent farms the blocks near a
+            listing.
+          </p>
+          <p>
+            Name a suburb like <TextLink href="/melbourne/flyer-distribution-brighton">Brighton</TextLink> or a radius
+            from your door, and we map the streets most likely to reach your customers. See the full{" "}
+            <TextLink href="/melbourne/flyer-distribution-melbourne">Melbourne service area</TextLink> for every suburb.
+          </p>
+        </Section>
+      </SectionGroup>
 
       <div className="max-w-[1344px] mx-auto px-[clamp(20px,4vw,48px)] pt-10 pb-[clamp(76px,8.4vw,124px)]">
         <Callout title="Targeting across Melbourne">

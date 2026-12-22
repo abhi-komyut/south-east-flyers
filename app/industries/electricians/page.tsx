@@ -7,6 +7,7 @@ import {
   PageHero,
   FactsStrip,
   Section,
+  SectionGroup,
   Bullets,
   Callout,
   TextLink,
@@ -88,59 +89,61 @@ export default function Electricians() {
         ]}
       />
 
-      <Section title="Planned upgrades are where flyers pay off" first>
-        <p>
-          Electrical work splits into two kinds. Faults and outages are urgent and short; the household rings whoever
-          they can reach. Upgrades are different: a new switchboard, safety switches, a solar battery, an EV charger or
-          extra circuits for air conditioning. Owners think about those for weeks and often want two quotes.
-        </p>
-        <p>
-          Electrician flyers do their best work on the second kind. A flyer that arrives on its own, with one upgrade
-          and a clear offer, sits on the bench while the owner decides, and gets picked up when they are ready.
-        </p>
-        <p>
-          It is a small part of electrician marketing, the part that puts your name in the house before the decision.
-          For marketing for electricians beyond drops, ask us which suburbs and seasons pay off.
-        </p>
-      </Section>
+      <SectionGroup photo={{ src: "/images/redesign/ebike-lg.jpg", alt: "An e-bike distributor stopping at a letterbox on a residential street" }}>
+        <Section title="Planned upgrades are where flyers pay off" first>
+          <p>
+            Electrical work splits into two kinds. Faults and outages are urgent and short; the household rings whoever
+            they can reach. Upgrades are different: a new switchboard, safety switches, a solar battery, an EV charger or
+            extra circuits for air conditioning. Owners think about those for weeks and often want two quotes.
+          </p>
+          <p>
+            Electrician flyers do their best work on the second kind. A flyer that arrives on its own, with one upgrade
+            and a clear offer, sits on the bench while the owner decides, and gets picked up when they are ready.
+          </p>
+          <p>
+            It is a small part of electrician marketing, the part that puts your name in the house before the decision.
+            For marketing for electricians beyond drops, ask us which suburbs and seasons pay off.
+          </p>
+        </Section>
 
-      <Section title="Homes that need electrical upgrades">
-        <Bullets
-          items={[
-            <><strong>Older homes with original switchboards.</strong> Ceramic fuses and missing safety switches are common in houses built before the 1990s.</>,
-            <><strong>Streets of detached houses.</strong> They have roof space for solar and driveways for EV chargers, as in the house-lined streets of <TextLink href="/melbourne/flyer-distribution-glen-waverley">Glen Waverley</TextLink>.</>,
-            <><strong>Homes being renovated or sold.</strong> Rewiring and compliance work come up before sale and during renovations.</>,
-            <><strong>Long-term owners.</strong> Owners who have been in suburbs like <TextLink href="/melbourne/flyer-distribution-brighton">Brighton</TextLink> for decades invest in the house they plan to stay in.</>,
-          ]}
-        />
-      </Section>
+        <Section title="Homes that need electrical upgrades">
+          <Bullets
+            items={[
+              <><strong>Older homes with original switchboards.</strong> Ceramic fuses and missing safety switches are common in houses built before the 1990s.</>,
+              <><strong>Streets of detached houses.</strong> They have roof space for solar and driveways for EV chargers, as in the house-lined streets of <TextLink href="/melbourne/flyer-distribution-glen-waverley">Glen Waverley</TextLink>.</>,
+              <><strong>Homes being renovated or sold.</strong> Rewiring and compliance work come up before sale and during renovations.</>,
+              <><strong>Long-term owners.</strong> Owners who have been in suburbs like <TextLink href="/melbourne/flyer-distribution-brighton">Brighton</TextLink> for decades invest in the house they plan to stay in.</>,
+            ]}
+          />
+        </Section>
 
-      <Section title="What to put on an electrician flyer">
-        <p>
-          Pick the job you want more of and build the flyer around it. &ldquo;Switchboard upgrade from $X&rdquo; or
-          &ldquo;Free EV charger quote&rdquo; gets a better response than a list of every service you offer. Then add:
-        </p>
-        <Bullets
-          items={[
-            <>Your REC number, so households can check you are a registered electrical contractor</>,
-            <>A photo of a finished switchboard or install, not a stock lightning bolt</>,
-            <>The suburbs you cover and a phone number readable from across a room</>,
-            <>One line about emergency call-outs, if you offer them</>,
-          ]}
-        />
-      </Section>
+        <Section title="What to put on an electrician flyer">
+          <p>
+            Pick the job you want more of and build the flyer around it. &ldquo;Switchboard upgrade from $X&rdquo; or
+            &ldquo;Free EV charger quote&rdquo; gets a better response than a list of every service you offer. Then add:
+          </p>
+          <Bullets
+            items={[
+              <>Your REC number, so households can check you are a registered electrical contractor</>,
+              <>A photo of a finished switchboard or install, not a stock lightning bolt</>,
+              <>The suburbs you cover and a phone number readable from across a room</>,
+              <>One line about emergency call-outs, if you offer them</>,
+            ]}
+          />
+        </Section>
 
-      <Section title="Timing electrician drops">
-        <p>
-          Interest in solar, batteries and air conditioning builds through late winter and spring as owners plan for
-          summer, so those flyers belong in letterboxes from August to October. Safety switch, smoke alarm and heating
-          circuit checks suit autumn, before the heaters go on.
-        </p>
-        <p>
-          Between seasons, a drop around any job you are on keeps the van&rsquo;s visibility working for you: the
-          neighbours saw you there, and now they have your number.
-        </p>
-      </Section>
+        <Section title="Timing electrician drops">
+          <p>
+            Interest in solar, batteries and air conditioning builds through late winter and spring as owners plan for
+            summer, so those flyers belong in letterboxes from August to October. Safety switch, smoke alarm and heating
+            circuit checks suit autumn, before the heaters go on.
+          </p>
+          <p>
+            Between seasons, a drop around any job you are on keeps the van&rsquo;s visibility working for you: the
+            neighbours saw you there, and now they have your number.
+          </p>
+        </Section>
+      </SectionGroup>
 
       <div className="max-w-[1344px] mx-auto px-[clamp(20px,4vw,48px)] pt-10 pb-[clamp(76px,8.4vw,124px)]">
         <Callout title="Electricians across Melbourne">

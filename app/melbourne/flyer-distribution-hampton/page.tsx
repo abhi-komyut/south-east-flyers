@@ -7,6 +7,7 @@ import {
   PageHero,
   FactsStrip,
   Section,
+  SectionGroup,
   Callout,
   Bullets,
   TextLink,
@@ -81,7 +82,7 @@ export default function Hampton() {
         ]}
         h1="Flyer Distribution & Letterbox Drops in Hampton"
         lead="Get your flyers into letterboxes around Hampton Street and across 3188 with GPS-tracked flyer distribution."
-        image={{ src: "/images/redesign/map-teal.jpg", alt: "Map of Melbourne's suburbs showing the areas South East Flyers covers" }}
+        map={{ suburb: "Hampton", alt: "Map of Melbourne's suburbs showing the areas South East Flyers covers" }}
       />
 
       <FactsStrip
@@ -93,43 +94,45 @@ export default function Hampton() {
         ]}
       />
 
-      <Section title="Flyer distribution around Hampton Street" first>
-        <p>
-          Hampton Street runs from the station down towards the beach and carries most of the suburb&rsquo;s shops,
-          cafes and clinics. A targeted letterbox campaign across Hampton can reach up to 7,900 homes. Flyer distribution in Hampton follows the street from the station down to the beach.
-        </p>
-      </Section>
+      <SectionGroup photo={{ src: "/images/redesign/hero-street.jpg", alt: "A walker checking flyers beside a brick letterbox on a leafy street" }}>
+        <Section title="Flyer distribution around Hampton Street" first>
+          <p>
+            Hampton Street runs from the station down towards the beach and carries most of the suburb&rsquo;s shops,
+            cafes and clinics. A targeted letterbox campaign across Hampton can reach up to 7,900 homes. Flyer distribution in Hampton follows the street from the station down to the beach.
+          </p>
+        </Section>
 
-      <Section title="Letterbox drops for Hampton agents and trades">
-        <p>
-          Hampton is a strong area for agents working its family homes, and for the{" "}
-          <TextLink href="/industries/builders">builders</TextLink> and{" "}
-          <TextLink href="/industries/carpenters">carpenters</TextLink> rebuilding and extending them. Hampton Street
-          cafes draw steady trade. Start with the streets around your shop, then widen the run.
-        </p>
-      </Section>
+        <Section title="Letterbox drops for Hampton agents and trades">
+          <p>
+            Hampton is a strong area for agents working its family homes, and for the{" "}
+            <TextLink href="/industries/builders">builders</TextLink> and{" "}
+            <TextLink href="/industries/carpenters">carpenters</TextLink> rebuilding and extending them. Hampton Street
+            cafes draw steady trade. Start with the streets around your shop, then widen the run.
+          </p>
+        </Section>
 
-      <Section title="Rebuilt homes keep the trades busy">
-        <p>
-          The streets between Hampton Street and the beach are full of family homes, many rebuilt in recent years.
-          Owners spend on gardens, pools, decks and second storeys, so a late-winter drop lands before the summer rush.
-        </p>
-      </Section>
+        <Section title="Rebuilt homes keep the trades busy">
+          <p>
+            The streets between Hampton Street and the beach are full of family homes, many rebuilt in recent years.
+            Owners spend on gardens, pools, decks and second storeys, so a late-winter drop lands before the summer rush.
+          </p>
+        </Section>
 
-      <Section title="Who uses letterbox drops in Hampton">
-        <Bullets
-          items={[
-            <>Cafes, restaurants and shops on Hampton Street</>,
-            <>Landscapers, pool services and outdoor trades before summer</>,
-            <><TextLink href="/industries/real-estate">Real estate agents</TextLink> working bayside family homes</>,
-            <>Gyms, physios and health practices near the station</>,
-            <><TextLink href="/industries/cleaning">Cleaners</TextLink>, <TextLink href="/industries/plumbers">plumbers</TextLink> and other <TextLink href="/industries/home-services">home services</TextLink></>,
-          ]}
-        />
-        <p>
-          Other businesses: see <TextLink href="/industries/local-businesses">local business flyer distribution</TextLink>.
-        </p>
-      </Section>
+        <Section title="Who uses letterbox drops in Hampton">
+          <Bullets
+            items={[
+              <>Cafes, restaurants and shops on Hampton Street</>,
+              <>Landscapers, pool services and outdoor trades before summer</>,
+              <><TextLink href="/industries/real-estate">Real estate agents</TextLink> working bayside family homes</>,
+              <>Gyms, physios and health practices near the station</>,
+              <><TextLink href="/industries/cleaning">Cleaners</TextLink>, <TextLink href="/industries/plumbers">plumbers</TextLink> and other <TextLink href="/industries/home-services">home services</TextLink></>,
+            ]}
+          />
+          <p>
+            Other businesses: see <TextLink href="/industries/local-businesses">local business flyer distribution</TextLink>.
+          </p>
+        </Section>
+      </SectionGroup>
 
       <div className="max-w-[1344px] mx-auto px-[clamp(20px,4vw,48px)] pt-10 pb-[clamp(76px,8.4vw,124px)]">
         <Callout title="Hampton and nearby suburbs">

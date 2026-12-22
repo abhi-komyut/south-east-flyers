@@ -37,7 +37,7 @@ export default function ClientFilter({ heading }: { heading: string }) {
   return (
     <div className="flex flex-col gap-9">
       <div className="flex flex-wrap justify-between items-center gap-5">
-        <h2 className="m-0 font-display text-[clamp(30px,3vw,40px)] leading-[1.1]">{heading}</h2>
+        <h2 className="m-0 font-display max-w-[640px] text-[clamp(36px,5vw,72px)] leading-[1.02]">{heading}</h2>
         <div role="group" aria-label="Filter by industry" className="flex flex-wrap gap-2.5">
           {TABS.map((t) => (
             <button
@@ -54,9 +54,9 @@ export default function ClientFilter({ heading }: { heading: string }) {
           ))}
         </div>
       </div>
-      <ul className="list-none m-0 p-0 grid gap-4" style={{ gridTemplateColumns: "repeat(auto-fill, minmax(240px, 1fr))" }}>
+      <ul className="m-0 grid list-none grid-cols-2 overflow-hidden rounded-card border border-line p-0 md:grid-cols-3 lg:grid-cols-4">
         {shown.map((c) => (
-          <li key={c.name} className="bg-white rounded-card h-[168px] flex flex-col items-center justify-center gap-[18px] p-6">
+          <li key={c.name} className="-mb-px -mr-px flex h-[clamp(170px,17vw,230px)] flex-col items-center justify-center gap-[18px] border-b border-r border-line p-5 transition-colors duration-300 hover:bg-cream">
             <Image src={c.src} alt={c.name} width={160} height={c.height} style={{ height: c.height, width: "auto", maxWidth: "80%", opacity: 0.88 }} />
             <span className="font-heading text-[13px] font-medium text-muted">{c.name}</span>
           </li>

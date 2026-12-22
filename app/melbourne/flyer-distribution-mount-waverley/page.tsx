@@ -7,6 +7,7 @@ import {
   PageHero,
   FactsStrip,
   Section,
+  SectionGroup,
   Callout,
   Bullets,
   TextLink,
@@ -81,7 +82,7 @@ export default function MountWaverley() {
         ]}
         h1="Flyer Distribution & Letterbox Drops in Mount Waverley"
         lead="Get your flyers into letterboxes around Mount Waverley village and across 3149 with GPS-tracked flyer distribution."
-        image={{ src: "/images/redesign/map-teal.jpg", alt: "Map of Melbourne's suburbs showing the areas South East Flyers covers" }}
+        map={{ suburb: "Mount Waverley", alt: "Map of Melbourne's suburbs showing the areas South East Flyers covers" }}
       />
 
       <FactsStrip
@@ -93,43 +94,45 @@ export default function MountWaverley() {
         ]}
       />
 
-      <Section title="Flyer distribution around Mount Waverley village" first>
-        <p>
-          Mount Waverley is a family suburb in the City of Monash, with two stations on the Glen Waverley line, a
-          village strip by the station and another around Pinewood. A targeted letterbox campaign across Mount Waverley
-          can reach up to 13,900 homes, best planned in stages. Flyer distribution in Mount Waverley reaches both village strips and the school-zone streets between.
-        </p>
-      </Section>
+      <SectionGroup photo={{ src: "/images/redesign/ebike-lg.jpg", alt: "An e-bike distributor stopping at a letterbox on a residential street" }}>
+        <Section title="Flyer distribution around Mount Waverley village" first>
+          <p>
+            Mount Waverley is a family suburb in the City of Monash, with two stations on the Glen Waverley line, a
+            village strip by the station and another around Pinewood. A targeted letterbox campaign across Mount Waverley
+            can reach up to 13,900 homes, best planned in stages. Flyer distribution in Mount Waverley reaches both village strips and the school-zone streets between.
+          </p>
+        </Section>
 
-      <Section title="Letterbox drops for builders, schools and shops">
-        <p>
-          Mount Waverley is a strong area for builders and renovators, with post-war homes being rebuilt on big blocks,
-          and for the tutoring, music and swim schools its families use. The village and Pinewood shops do well too.
-          Start nearest your base, then widen the run.
-        </p>
-      </Section>
+        <Section title="Letterbox drops for builders, schools and shops">
+          <p>
+            Mount Waverley is a strong area for builders and renovators, with post-war homes being rebuilt on big blocks,
+            and for the tutoring, music and swim schools its families use. The village and Pinewood shops do well too.
+            Start nearest your base, then widen the run.
+          </p>
+        </Section>
 
-      <Section title="Bilingual flyers reach more homes">
-        <p>
-          Like Glen Waverley next door, many households speak Mandarin or Cantonese. A flyer with a key line in Chinese
-          reaches more of the suburb.
-        </p>
-      </Section>
+        <Section title="Bilingual flyers reach more homes">
+          <p>
+            Like Glen Waverley next door, many households speak Mandarin or Cantonese. A flyer with a key line in Chinese
+            reaches more of the suburb.
+          </p>
+        </Section>
 
-      <Section title="Who uses letterbox drops in Mount Waverley">
-        <Bullets
-          items={[
-            <>Builders, renovators and knockdown-rebuild specialists</>,
-            <>Tutoring centres, music schools and kids&rsquo; programs</>,
-            <><TextLink href="/industries/real-estate">Real estate agents</TextLink> working family homes in school zones</>,
-            <>Cafes, restaurants and takeaway around the village strips and Pinewood</>,
-            <><TextLink href="/industries/healthcare">Dentists, GPs and physios</TextLink> serving local families</>,
-          ]}
-        />
-        <p>
-          Other businesses: see <TextLink href="/industries/local-businesses">local business flyer distribution</TextLink>.
-        </p>
-      </Section>
+        <Section title="Who uses letterbox drops in Mount Waverley">
+          <Bullets
+            items={[
+              <>Builders, renovators and knockdown-rebuild specialists</>,
+              <>Tutoring centres, music schools and kids&rsquo; programs</>,
+              <><TextLink href="/industries/real-estate">Real estate agents</TextLink> working family homes in school zones</>,
+              <>Cafes, restaurants and takeaway around the village strips and Pinewood</>,
+              <><TextLink href="/industries/healthcare">Dentists, GPs and physios</TextLink> serving local families</>,
+            ]}
+          />
+          <p>
+            Other businesses: see <TextLink href="/industries/local-businesses">local business flyer distribution</TextLink>.
+          </p>
+        </Section>
+      </SectionGroup>
 
       <div className="max-w-[1344px] mx-auto px-[clamp(20px,4vw,48px)] pt-10 pb-[clamp(76px,8.4vw,124px)]">
         <Callout title="Mount Waverley and nearby suburbs">

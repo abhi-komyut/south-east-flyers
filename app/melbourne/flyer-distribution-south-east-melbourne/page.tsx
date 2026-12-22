@@ -8,6 +8,7 @@ import {
   PageHero,
   FactsStrip,
   Section,
+  SectionGroup,
   Callout,
   TextLink,
   JsonLd,
@@ -137,7 +138,7 @@ export default function SouthEastMelbourne() {
         ]}
         h1="Letterbox Drops Across South East & Eastern Melbourne"
         lead="Get your flyers into letterboxes across 56 key suburbs with GPS-tracked flyer distribution, from St Kilda to Box Hill."
-        image={{ src: "/images/redesign/map-teal.jpg", alt: "Map of Melbourne's suburbs showing the areas South East Flyers covers" }}
+        map={{ alt: "Map of Melbourne's suburbs showing the areas South East Flyers covers" }}
       />
 
       <FactsStrip
@@ -149,60 +150,62 @@ export default function SouthEastMelbourne() {
         ]}
       />
 
-      <Section title="Flyer distribution in south east Melbourne, by council" first>
-        <p>
-          We work in Melbourne&rsquo;s south-east and east, from Port Melbourne and St Kilda along the bay to
-          Beaumaris, inland through Caulfield and Glen Waverley, and north-east to Kew, Box Hill and Vermont. That is
-          the area our walkers and e-bike riders cover every week.
-        </p>
-        <p>
-          You can cover one suburb, a few streets around your shop, or a mix of suburbs across council lines. Our flyer
-          distribution across south-east Melbourne runs council by council, and every flyer is delivered on its own,
-          wherever the homes are, with a GPS report for every run.
-        </p>
-      </Section>
+      <SectionGroup photo={{ src: "/images/redesign/walker-foot.jpg", alt: "A walker delivering flyers on a residential street" }}>
+        <Section title="Flyer distribution in south east Melbourne, by council" first>
+          <p>
+            We work in Melbourne&rsquo;s south-east and east, from Port Melbourne and St Kilda along the bay to
+            Beaumaris, inland through Caulfield and Glen Waverley, and north-east to Kew, Box Hill and Vermont. That is
+            the area our walkers and e-bike riders cover every week.
+          </p>
+          <p>
+            You can cover one suburb, a few streets around your shop, or a mix of suburbs across council lines. Our flyer
+            distribution across south-east Melbourne runs council by council, and every flyer is delivered on its own,
+            wherever the homes are, with a GPS report for every run.
+          </p>
+        </Section>
 
-      <Section title="Suburbs we cover, by council">
-        <p>
-          Suburbs with their own page are linked. Every suburb listed is part of our service area, so ask for a quote
-          for any of them.
-        </p>
-        <div className="flex flex-col gap-8 mt-2">
-          {councils.map((c) => (
-            <div key={c.name} className="pt-5 border-t border-[rgba(16,48,47,0.16)]">
-              <h3 className="m-0 mb-2 font-heading font-semibold text-lg">City of {c.name}</h3>
-              <p className="m-0 mb-3 text-[15px] text-body">{c.note}</p>
-              <ul className="m-0 p-0 list-none flex flex-wrap gap-x-5 gap-y-2 text-[15px]">
-                {c.suburbs.map((s) => (
-                  <li key={s}>
-                    {suburbPages[s] ? (
-                      <Link href={suburbPages[s]} className="text-navy underline underline-offset-2">
-                        {s}
-                      </Link>
-                    ) : (
-                      s
-                    )}
-                  </li>
-                ))}
-              </ul>
-            </div>
-          ))}
-        </div>
-      </Section>
+        <Section title="Suburbs we cover, by council">
+          <p>
+            Suburbs with their own page are linked. Every suburb listed is part of our service area, so ask for a quote
+            for any of them.
+          </p>
+          <div className="flex flex-col gap-8 mt-2">
+            {councils.map((c) => (
+              <div key={c.name} className="pt-5 border-t border-[rgba(16,48,47,0.16)]">
+                <h3 className="m-0 mb-2 font-heading font-semibold text-lg">City of {c.name}</h3>
+                <p className="m-0 mb-3 text-[15px] text-body">{c.note}</p>
+                <ul className="m-0 p-0 list-none flex flex-wrap gap-x-5 gap-y-2 text-[15px]">
+                  {c.suburbs.map((s) => (
+                    <li key={s}>
+                      {suburbPages[s] ? (
+                        <Link href={suburbPages[s]} className="text-navy underline underline-offset-2">
+                          {s}
+                        </Link>
+                      ) : (
+                        s
+                      )}
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            ))}
+          </div>
+        </Section>
 
-      <Section title="Choosing where to start">
-        <p>
-          Most businesses get the best results close to home. A shop or clinic usually starts with the 1,000 to 2,500
-          homes nearest its door. A trade starts around its base or a current job, then widens to the suburbs that
-          call back.
-        </p>
-        <p>
-          Agents work the streets around each listing. Builders and renovators look for older houses on wide blocks,
-          which are common in Monash and parts of Glen Eira. See the{" "}
-          <TextLink href="/industries/home-services">home services</TextLink> and{" "}
-          <TextLink href="/industries/real-estate">real estate</TextLink> pages for how each trade picks its streets.
-        </p>
-      </Section>
+        <Section title="Choosing where to start">
+          <p>
+            Most businesses get the best results close to home. A shop or clinic usually starts with the 1,000 to 2,500
+            homes nearest its door. A trade starts around its base or a current job, then widens to the suburbs that
+            call back.
+          </p>
+          <p>
+            Agents work the streets around each listing. Builders and renovators look for older houses on wide blocks,
+            which are common in Monash and parts of Glen Eira. See the{" "}
+            <TextLink href="/industries/home-services">home services</TextLink> and{" "}
+            <TextLink href="/industries/real-estate">real estate</TextLink> pages for how each trade picks its streets.
+          </p>
+        </Section>
+      </SectionGroup>
 
       <div className="max-w-[1344px] mx-auto px-[clamp(20px,4vw,48px)] pt-10 pb-[clamp(76px,8.4vw,124px)]">
         <Callout title="South-east and eastern Melbourne">

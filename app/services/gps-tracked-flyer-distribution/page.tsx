@@ -8,6 +8,7 @@ import {
   SITE_URL,
   PageHero,
   Section,
+  SectionGroup,
   Callout,
   TextLink,
   JsonLd,
@@ -97,51 +98,53 @@ export default function GpsTrackedFlyerDistribution() {
         image={{ src: "/images/redesign/delivery-real.jpg", alt: "A South East Flyers walker posting a flyer into a brick letterbox at number 51" }}
       />
 
-      <Section title="How our GPS tracking works" first>
-        <p className="text-lg text-ink">
-          When our distributors are out delivering your flyers, they record their route in real time using the
-          Strava app. That gives us, and you, a clear record of the streets and areas that were covered during
-          your campaign.
-        </p>
-        <p>
-          To be clear about what this shows: GPS tracking records the route the distributor travelled and the
-          streets they covered. It gives you real visibility and accountability over where your campaign went. We
-          don&rsquo;t claim it proves that every individual letterbox received a flyer, but you get a genuine,
-          mapped record of the distribution rather than taking it on trust.
-        </p>
-        <p>
-          The finished report is a simple summary and route map you can forward straight to a client or vendor, which
-          is why agents use it in their vendor reports.
-        </p>
-        <p>
-          If you arrived from an{" "}
-          <TextLink href="/blog/gps-tracking-flyer-distribution-melbourne">article about GPS tracking</TextLink>, this
-          is the service page to book from. The blog post explains the idea; this page is where the work is done.
-        </p>
-      </Section>
+      <SectionGroup photo={{ src: "/images/redesign/ebike-lg.jpg", alt: "An e-bike distributor stopping at a letterbox on a residential street" }}>
+        <Section title="How our GPS tracking works" first>
+          <p className="text-lg text-ink">
+            When our distributors are out delivering your flyers, they record their route in real time using the
+            Strava app. That gives us, and you, a clear record of the streets and areas that were covered during
+            your campaign.
+          </p>
+          <p>
+            To be clear about what this shows: GPS tracking records the route the distributor travelled and the
+            streets they covered. It gives you real visibility and accountability over where your campaign went. We
+            don&rsquo;t claim it proves that every individual letterbox received a flyer, but you get a genuine,
+            mapped record of the distribution rather than taking it on trust.
+          </p>
+          <p>
+            The finished report is a simple summary and route map you can forward straight to a client or vendor, which
+            is why agents use it in their vendor reports.
+          </p>
+          <p>
+            If you arrived from an{" "}
+            <TextLink href="/blog/gps-tracking-flyer-distribution-melbourne">article about GPS tracking</TextLink>, this
+            is the service page to book from. The blog post explains the idea; this page is where the work is done.
+          </p>
+        </Section>
+      </SectionGroup>
 
-      <section aria-labelledby="see-title" className="max-w-[1344px] mx-auto px-[clamp(20px,4vw,48px)] section-pad flex flex-wrap gap-12 gap-x-[88px] items-stretch">
-        <Reveal className="flex-[1_1_400px] rounded-card overflow-hidden min-h-[460px]">
+      <section aria-labelledby="see-title" className="on-dark grid bg-teal-deep text-white lg:grid-cols-2">
+        <Reveal className="relative min-h-[380px] overflow-hidden lg:order-2 lg:min-h-[760px]">
           <Image
             src="/images/redesign/walker-street.jpg"
             alt="A walker checking his flyers beside a brick letterbox on a leafy street"
             width={700}
             height={460}
-            className="w-full h-full object-cover"
+            className="absolute inset-0 h-full w-full object-cover"
           />
         </Reveal>
-        <Reveal delay={100} className="flex-[1.15_1_440px] flex flex-col gap-9 justify-center">
-          <h2 id="see-title" className="m-0 font-display text-[clamp(32px,3.4vw,46px)] leading-[1.1]">
+        <Reveal delay={100} className="flex flex-col justify-center gap-[clamp(32px,3.6vw,52px)] px-[clamp(20px,4vw,48px)] py-[clamp(56px,7vw,104px)] lg:pl-[max(48px,calc((100vw-1248px)/2))] lg:pr-[clamp(48px,6vw,96px)]">
+          <h2 id="see-title" className="m-0 font-display text-[clamp(36px,5vw,72px)] leading-[1.02]">
             What you can see
           </h2>
           <dl className="m-0 flex flex-col gap-7">
             {tracked.map((t) => (
-              <div key={t.title} className="flex gap-[18px]">
-                <svg width="26" height="26" viewBox="0 0 24 24" fill="none" className="text-navy shrink-0 mt-0.5" stroke="currentColor" strokeWidth={1.7} strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+              <div key={t.title} className="flex gap-[18px] border-t border-white/25 pt-6">
+                <svg width="26" height="26" viewBox="0 0 24 24" fill="none" className="shrink-0 mt-0.5 text-cta-on-dark" stroke="currentColor" strokeWidth={1.7} strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
                   {t.icon}
                 </svg>
                 <div>
-                  <dt className="font-heading font-semibold text-lg mb-1.5">{t.title}</dt>
+                  <dt className="mb-1.5 text-[21px] font-semibold">{t.title}</dt>
                   <dd className="m-0 text-base leading-relaxed text-body">{t.body}</dd>
                 </div>
               </div>
@@ -150,7 +153,7 @@ export default function GpsTrackedFlyerDistribution() {
         </Reveal>
       </section>
 
-      <div className="max-w-[1344px] mx-auto px-[clamp(20px,4vw,48px)] pb-[clamp(80px,9vw,128px)]">
+      <div className="max-w-[1344px] mx-auto px-[clamp(20px,4vw,48px)] section-pad">
         <Callout title="Proof with every drop">
           <p className="m-0">
             Every drop is exclusive, with no other advertisers&rsquo; flyers in the run, and GPS-tracked so you see the

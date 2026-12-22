@@ -7,6 +7,7 @@ import {
   PageHero,
   FactsStrip,
   Section,
+  SectionGroup,
   Callout,
   Bullets,
   TextLink,
@@ -81,7 +82,7 @@ export default function Malvern() {
         ]}
         h1="Flyer Distribution & Letterbox Drops in Malvern"
         lead="Get your flyers into letterboxes between Glenferrie Road and High Street, and across 3144, with GPS-tracked flyer distribution."
-        image={{ src: "/images/redesign/map-teal.jpg", alt: "Map of Melbourne's suburbs showing the areas South East Flyers covers" }}
+        map={{ suburb: "Malvern", alt: "Map of Melbourne's suburbs showing the areas South East Flyers covers" }}
       />
 
       <FactsStrip
@@ -93,45 +94,47 @@ export default function Malvern() {
         ]}
       />
 
-      <Section title="Flyer distribution around Glenferrie Road, Malvern" first>
-        <p>
-          Malvern sits in the City of Stonnington, its shops along Glenferrie Road and the High Street boutiques it
-          shares with Armadale, with trams on Glenferrie, Wattletree and High Street. A targeted letterbox campaign
-          across Malvern can reach up to 4,800 homes. A flyer distribution run in Malvern covers the period streets off Glenferrie, Wattletree and High.
-        </p>
-      </Section>
+      <SectionGroup photo={{ src: "/images/redesign/walker-foot.jpg", alt: "A walker delivering flyers on a residential street" }}>
+        <Section title="Flyer distribution around Glenferrie Road, Malvern" first>
+          <p>
+            Malvern sits in the City of Stonnington, its shops along Glenferrie Road and the High Street boutiques it
+            shares with Armadale, with trams on Glenferrie, Wattletree and High Street. A targeted letterbox campaign
+            across Malvern can reach up to 4,800 homes. A flyer distribution run in Malvern covers the period streets off Glenferrie, Wattletree and High.
+          </p>
+        </Section>
 
-      <Section title="Letterbox drops for Malvern's trades and shops">
-        <p>
-          Malvern is a strong area for <TextLink href="/industries/roofing">roofers</TextLink>,{" "}
-          <TextLink href="/industries/electricians">electricians</TextLink>,{" "}
-          <TextLink href="/industries/plumbers">plumbers</TextLink> and painters on its period homes, and for the
-          Glenferrie Road and High Street shops. Start with the streets around your shop or clinic, or cover the whole
-          suburb in one run.
-        </p>
-      </Section>
+        <Section title="Letterbox drops for Malvern's trades and shops">
+          <p>
+            Malvern is a strong area for <TextLink href="/industries/roofing">roofers</TextLink>,{" "}
+            <TextLink href="/industries/electricians">electricians</TextLink>,{" "}
+            <TextLink href="/industries/plumbers">plumbers</TextLink> and painters on its period homes, and for the
+            Glenferrie Road and High Street shops. Start with the streets around your shop or clinic, or cover the whole
+            suburb in one run.
+          </p>
+        </Section>
 
-      <Section title="Period homes keep the trades busy">
-        <p>
-          Malvern&rsquo;s Victorian and Edwardian houses need constant work on roofs, wiring and gardens. A photo of a
-          restored roof on a similar house does more than any discount.
-        </p>
-      </Section>
+        <Section title="Period homes keep the trades busy">
+          <p>
+            Malvern&rsquo;s Victorian and Edwardian houses need constant work on roofs, wiring and gardens. A photo of a
+            restored roof on a similar house does more than any discount.
+          </p>
+        </Section>
 
-      <Section title="Who uses letterbox drops in Malvern">
-        <Bullets
-          items={[
-            <>Trades and restoration specialists working on period homes</>,
-            <><TextLink href="/industries/real-estate">Real estate agents</TextLink> farming Malvern&rsquo;s heritage streets</>,
-            <><TextLink href="/industries/healthcare">Health practices</TextLink> near Cabrini and Glenferrie Road</>,
-            <>Cafes, restaurants and boutiques on Glenferrie Road and High Street</>,
-            <>Tutors and kids&rsquo; programs serving local families</>,
-          ]}
-        />
-        <p>
-          Other businesses: see <TextLink href="/industries/local-businesses">local business flyer distribution</TextLink>.
-        </p>
-      </Section>
+        <Section title="Who uses letterbox drops in Malvern">
+          <Bullets
+            items={[
+              <>Trades and restoration specialists working on period homes</>,
+              <><TextLink href="/industries/real-estate">Real estate agents</TextLink> farming Malvern&rsquo;s heritage streets</>,
+              <><TextLink href="/industries/healthcare">Health practices</TextLink> near Cabrini and Glenferrie Road</>,
+              <>Cafes, restaurants and boutiques on Glenferrie Road and High Street</>,
+              <>Tutors and kids&rsquo; programs serving local families</>,
+            ]}
+          />
+          <p>
+            Other businesses: see <TextLink href="/industries/local-businesses">local business flyer distribution</TextLink>.
+          </p>
+        </Section>
+      </SectionGroup>
 
       <div className="max-w-[1344px] mx-auto px-[clamp(20px,4vw,48px)] pt-10 pb-[clamp(76px,8.4vw,124px)]">
         <Callout title="Malvern and nearby suburbs">

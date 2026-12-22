@@ -7,6 +7,7 @@ import {
   PageHero,
   FactsStrip,
   Section,
+  SectionGroup,
   Bullets,
   Steps,
   Callout,
@@ -89,70 +90,72 @@ export default function Plumbers() {
         ]}
       />
 
-      <Section title="Why plumbing flyers still get calls" first>
-        <p>
-          Nobody shops around for a plumber when water is coming through the ceiling. They call the number they can
-          find fastest: the one on the fridge, in the kitchen drawer, or on the flyer that arrived last week. Plumber
-          flyers work because they are already in the house when the emergency starts.
-        </p>
-        <p>
-          That only happens if the flyer gets noticed. A plumbing flyer folded inside a supermarket catalogue is easy to
-          miss. Ours are delivered exclusively, so yours is the only thing the walker puts in
-          that letterbox.
-        </p>
-        <p>
-          It is a small part of plumbing marketing, but the part that puts your number in the house before the
-          emergency, not after.
-        </p>
-      </Section>
+      <SectionGroup photo={{ src: "/images/redesign/walker-foot.jpg", alt: "A walker delivering flyers on a residential street" }}>
+        <Section title="Why plumbing flyers still get calls" first>
+          <p>
+            Nobody shops around for a plumber when water is coming through the ceiling. They call the number they can
+            find fastest: the one on the fridge, in the kitchen drawer, or on the flyer that arrived last week. Plumber
+            flyers work because they are already in the house when the emergency starts.
+          </p>
+          <p>
+            That only happens if the flyer gets noticed. A plumbing flyer folded inside a supermarket catalogue is easy to
+            miss. Ours are delivered exclusively, so yours is the only thing the walker puts in
+            that letterbox.
+          </p>
+          <p>
+            It is a small part of plumbing marketing, but the part that puts your number in the house before the
+            emergency, not after.
+          </p>
+        </Section>
 
-      <Section title="What to put on a plumbing flyer">
-        <p>The plumbing flyers that bring in calls tend to share a few things:</p>
-        <Bullets
-          items={[
-            <><strong>The problem in big type.</strong> &ldquo;Blocked drain?&rdquo; or &ldquo;No hot water?&rdquo; reads faster than your business name.</>,
-            <><strong>A phone number readable from across the kitchen</strong>, plus your after-hours availability.</>,
-            <><strong>Your licence or registration number</strong>, which tells households you are qualified.</>,
-            <><strong>The suburbs you cover</strong>, so people know you are close.</>,
-            <><strong>A reason to keep it</strong>, such as a fixed call-out fee, a discount code or a tear-off strip.</>,
-          ]}
-        />
-      </Section>
+        <Section title="What to put on a plumbing flyer">
+          <p>The plumbing flyers that bring in calls tend to share a few things:</p>
+          <Bullets
+            items={[
+              <><strong>The problem in big type.</strong> &ldquo;Blocked drain?&rdquo; or &ldquo;No hot water?&rdquo; reads faster than your business name.</>,
+              <><strong>A phone number readable from across the kitchen</strong>, plus your after-hours availability.</>,
+              <><strong>Your licence or registration number</strong>, which tells households you are qualified.</>,
+              <><strong>The suburbs you cover</strong>, so people know you are close.</>,
+              <><strong>A reason to keep it</strong>, such as a fixed call-out fee, a discount code or a tear-off strip.</>,
+            ]}
+          />
+        </Section>
 
-      <Section title="Where and when to drop">
-        <p>
-          Start with the streets closest to your base, where you can reach a job fastest and make the most margin.
-          Older homes with original pipes and established trees tend to need more drain and pipe work, so they are a
-          good place to begin.
-        </p>
-        <p>
-          Timing helps too. Hot water and gas heating calls pick up as Melbourne gets cold, and autumn leaves fill
-          gutters and drains. A drop in late autumn catches both. Between seasons, a drop every few months keeps your
-          number in the house for the emergencies that happen any time.
-        </p>
-      </Section>
+        <Section title="Where and when to drop">
+          <p>
+            Start with the streets closest to your base, where you can reach a job fastest and make the most margin.
+            Older homes with original pipes and established trees tend to need more drain and pipe work, so they are a
+            good place to begin.
+          </p>
+          <p>
+            Timing helps too. Hot water and gas heating calls pick up as Melbourne gets cold, and autumn leaves fill
+            gutters and drains. A drop in late autumn catches both. Between seasons, a drop every few months keeps your
+            number in the house for the emergencies that happen any time.
+          </p>
+        </Section>
 
-      <Section title="Drops around the jobs you are already on">
-        <p>
-          When your van is parked in a street, the neighbours notice. A 1,000-flyer drop in the surrounding streets,
-          mentioning that you are working nearby, turns that visibility into the next booking. Give us the job address
-          and we will quote for the streets around it.
-        </p>
-      </Section>
+        <Section title="Drops around the jobs you are already on">
+          <p>
+            When your van is parked in a street, the neighbours notice. A 1,000-flyer drop in the surrounding streets,
+            mentioning that you are working nearby, turns that visibility into the next booking. Give us the job address
+            and we will quote for the streets around it.
+          </p>
+        </Section>
 
-      <Section title="A first three months for a plumbing drop">
-        <Steps
-          steps={[
-            { title: "Month one: 1,000 to 2,500 homes", body: "Cover the streets nearest your base. Note every caller who mentions the flyer." },
-            { title: "Month two: a neighbour drop", body: "Pick a job you are on and cover the streets around it with the same flyer." },
-            { title: "Month three: repeat what worked", body: "Go back to the streets that called, and add the next suburb along." },
-          ]}
-        />
-        <p>
-          By the end of three months you will know your cost per call from letterbox drops, and which areas are worth
-          covering every season.
-        </p>
-      </Section>
+        <Section title="A first three months for a plumbing drop">
+          <Steps
+            steps={[
+              { title: "Month one: 1,000 to 2,500 homes", body: "Cover the streets nearest your base. Note every caller who mentions the flyer." },
+              { title: "Month two: a neighbour drop", body: "Pick a job you are on and cover the streets around it with the same flyer." },
+              { title: "Month three: repeat what worked", body: "Go back to the streets that called, and add the next suburb along." },
+            ]}
+          />
+          <p>
+            By the end of three months you will know your cost per call from letterbox drops, and which areas are worth
+            covering every season.
+          </p>
+        </Section>
+      </SectionGroup>
 
       <div className="max-w-[1344px] mx-auto px-[clamp(20px,4vw,48px)] pt-10 pb-[clamp(76px,8.4vw,124px)]">
         <Callout title="Plumbers across Melbourne">
