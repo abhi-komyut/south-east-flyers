@@ -39,8 +39,8 @@ export default function Header() {
           <Image
             src="/images/redesign/sef-logo.png"
             alt="South East Flyers and Marketing Solutions"
-            width={168}
-            height={42}
+            width={820}
+            height={188}
             className="h-[42px] w-auto"
             priority
           />

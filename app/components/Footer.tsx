@@ -10,8 +10,8 @@ export default function Footer() {
             <Image
               src="/images/redesign/sef-logo.png"
               alt="South East Flyers and Marketing Solutions"
-              width={176}
-              height={44}
+              width={820}
+              height={188}
               className="h-11 w-auto self-start"
             />
             <p className="m-0 text-[15px] leading-relaxed text-body max-w-[320px]">
