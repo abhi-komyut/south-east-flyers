@@ -133,19 +133,45 @@ export default function Home() {
       {/* Client reviews, copied word for word from Google -- see clientReviews above */}
       <section aria-labelledby="reviews-title" className="py-[clamp(64px,8vw,104px)] px-[clamp(20px,4vw,48px)]">
         <div className="max-w-[1144px] mx-auto flex flex-col gap-10">
-          <h2 id="reviews-title" className="m-0 font-display font-medium text-[clamp(30px,3.2vw,42px)] leading-[1.1] tracking-[-0.015em]">
-            What our clients say
-          </h2>
-          <div className="flex flex-wrap gap-8">
+          <div className="flex flex-col gap-3">
+            <h2 id="reviews-title" className="m-0 font-display font-medium text-[clamp(30px,3.2vw,42px)] leading-[1.1] tracking-[-0.015em]">
+              What our clients say
+            </h2>
+            <p className="m-0 text-[15px] text-muted">Word for word from our Google reviews.</p>
+          </div>
+          <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
             {clientReviews.map((review) => (
-              <figure key={review.name} className="flex-[1_1_300px] flex flex-col gap-4 pt-6 border-t border-line">
-                <div aria-hidden="true" className="text-navy text-lg leading-none tracking-[0.1em]">
-                  ★★★★★
+              <figure
+                key={review.name}
+                className="flex h-full flex-col gap-4 rounded-card bg-cream p-7 sm:p-8"
+              >
+                <div className="flex items-center gap-1 text-cta" aria-label="Rated 5 out of 5 stars">
+                  {Array.from({ length: 5 }).map((_, i) => (
+                    <svg key={i} width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                      <path d="M12 2.5l2.72 5.86 6.43.62-4.84 4.28 1.4 6.3L12 16.9l-5.71 3.17 1.4-6.3L2.85 9.48l6.43-.62z" />
+                    </svg>
+                  ))}
                 </div>
-                <blockquote className="m-0 text-base leading-relaxed text-body">
+                <blockquote className="m-0 text-[16px] leading-relaxed text-body line-clamp-[9]">
                   &ldquo;{review.quote}&rdquo;
                 </blockquote>
-                <figcaption className="font-heading font-semibold text-sm text-ink">{review.name}</figcaption>
+                <figcaption className="mt-auto flex items-center gap-3 pt-3">
+                  <span
+                    aria-hidden="true"
+                    className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-navy font-heading text-sm font-bold uppercase text-white"
+                  >
+                    {review.name.charAt(0)}
+                  </span>
+                  <span className="flex flex-col leading-tight">
+                    <span className="font-heading text-[15px] font-semibold text-ink">{review.name}</span>
+                    <span className="mt-0.5 inline-flex items-center gap-1.5 text-[12px] text-muted">
+                      <span aria-hidden="true" className="flex h-3.5 w-3.5 items-center justify-center rounded-full bg-[#4285F4] text-[8px] font-bold leading-none text-white">
+                        G
+                      </span>
+                      Google review
+                    </span>
+                  </span>
+                </figcaption>
               </figure>
             ))}
           </div>
