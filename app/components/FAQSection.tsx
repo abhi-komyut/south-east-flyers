@@ -42,7 +42,7 @@ export default function FAQSection({
       />
       <div className="max-w-[1144px] mx-auto flex flex-wrap gap-12 gap-x-[88px]">
         <Reveal className="flex-[1_1_300px] flex flex-col gap-[18px]">
-          <h2 className="m-0 font-display font-medium text-[clamp(32px,3.4vw,44px)] leading-[1.1] tracking-[-0.015em]">
+          <h2 className="m-0 font-display font-medium text-[clamp(32px,3.4vw,44px)] leading-[1.1] tracking-[-0.02em]">
             {title}
           </h2>
           {subtitle && <p className="m-0 text-base leading-relaxed text-body">{subtitle}</p>}

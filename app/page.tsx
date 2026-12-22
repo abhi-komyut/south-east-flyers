@@ -134,7 +134,7 @@ export default function Home() {
       <section aria-labelledby="reviews-title" className="py-[clamp(64px,8vw,104px)] px-[clamp(20px,4vw,48px)]">
         <div className="max-w-[1144px] mx-auto flex flex-col gap-10">
           <div className="flex flex-col gap-3">
-            <h2 id="reviews-title" className="m-0 font-display font-medium text-[clamp(30px,3.2vw,42px)] leading-[1.1] tracking-[-0.015em]">
+            <h2 id="reviews-title" className="m-0 font-display font-medium text-[clamp(34px,3.6vw,50px)] leading-[1.1] tracking-[-0.02em]">
               What our clients say
             </h2>
             <p className="m-0 text-[15px] text-muted">Word for word from our Google reviews.</p>
@@ -193,7 +193,7 @@ export default function Home() {
       <section aria-labelledby="exclusive-title" className="bg-cream py-[clamp(80px,9vw,128px)] px-[clamp(20px,4vw,48px)]">
         <div className="max-w-[1144px] mx-auto flex flex-wrap gap-14 gap-x-20 items-center">
           <Reveal className="flex-[1_1_380px] flex flex-col gap-[22px]">
-            <h2 id="exclusive-title" className="m-0 font-display font-medium text-[clamp(34px,3.6vw,50px)] leading-[1.1] tracking-[-0.015em]">
+            <h2 id="exclusive-title" className="m-0 font-display font-medium text-[clamp(34px,3.6vw,50px)] leading-[1.1] tracking-[-0.02em]">
               Exclusive letterbox drops, never bundled
             </h2>
             <p className="m-0 text-[17px] leading-[1.7] text-body max-w-[470px]">
@@ -263,7 +263,7 @@ export default function Home() {
         <div className="max-w-[1144px] mx-auto flex flex-wrap gap-14 gap-x-[88px] items-center">
           <RouteMap className="flex-[1.15_1_440px]" />
           <Reveal delay={100} className="flex-[1_1_380px] flex flex-col gap-[22px]">
-            <h2 id="gps-title" className="m-0 font-display font-medium text-[clamp(34px,3.6vw,50px)] leading-[1.1] tracking-[-0.015em]">
+            <h2 id="gps-title" className="m-0 font-display font-medium text-[clamp(34px,3.6vw,50px)] leading-[1.1] tracking-[-0.02em]">
               Proof of delivery, street by street
             </h2>
             <p className="m-0 text-[17px] leading-[1.7] text-body max-w-[460px]">
@@ -294,7 +294,7 @@ export default function Home() {
       <section aria-labelledby="results-title" className="bg-cream py-[clamp(80px,9vw,128px)] px-[clamp(20px,4vw,48px)]">
         <div className="max-w-[1144px] mx-auto flex flex-col gap-11">
           <Reveal className="flex flex-col gap-4 max-w-[640px]">
-            <h2 id="results-title" className="m-0 font-display font-medium text-[clamp(34px,3.6vw,50px)] leading-[1.1] tracking-[-0.015em]">
+            <h2 id="results-title" className="m-0 font-display font-medium text-[clamp(34px,3.6vw,50px)] leading-[1.1] tracking-[-0.02em]">
               Proof it still works
             </h2>
             <p className="m-0 text-[17px] leading-[1.7] text-body">
@@ -336,7 +336,7 @@ export default function Home() {
       <section aria-labelledby="team-title" className="px-[clamp(20px,4vw,48px)] pb-[clamp(80px,9vw,128px)]">
         <div className="max-w-[1144px] mx-auto flex flex-col gap-11">
           <Reveal className="flex flex-col gap-4 max-w-[640px]">
-            <h2 id="team-title" className="m-0 font-display font-medium text-[clamp(34px,3.6vw,50px)] leading-[1.1] tracking-[-0.015em]">
+            <h2 id="team-title" className="m-0 font-display font-medium text-[clamp(34px,3.6vw,50px)] leading-[1.1] tracking-[-0.02em]">
               Real people on Melbourne footpaths
             </h2>
             <p className="m-0 text-[17px] leading-[1.7] text-body">
@@ -346,27 +346,27 @@ export default function Home() {
           <div className="flex flex-wrap gap-5">
             <Reveal as="figure" className="group flex-[2_1_460px] flex flex-col gap-3">
               <div className="rounded-card overflow-hidden h-[540px]">
-                <Image src="/images/redesign/walker-ebike.jpg" alt="An e-bike distributor stopping at a letterbox on a quiet residential street" width={920} height={540} className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-[1.035]" />
+                <Image src="/images/redesign/walker-ebike.jpg" alt="An e-bike distributor stopping at a letterbox on a quiet residential street" width={920} height={540} className="w-full h-full object-cover transition-transform duration-500 ease-[cubic-bezier(0.16,1,0.3,1)] group-hover:scale-[1.035]" />
               </div>
               <figcaption className="text-sm text-muted">E-bike riders for fast, wide suburb coverage</figcaption>
             </Reveal>
             <div className="flex-[1_1_280px] flex flex-col gap-5">
               <Reveal as="figure" delay={80} className="group flex flex-col gap-3">
                 <div className="rounded-card overflow-hidden h-[238px]">
-                  <Image src="/images/redesign/letterbox-hand.jpg" alt="A hand posting a real estate flyer into a steel letterbox" width={460} height={238} className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-[1.035]" />
+                  <Image src="/images/redesign/letterbox-hand.jpg" alt="A hand posting a real estate flyer into a steel letterbox" width={460} height={238} className="w-full h-full object-cover transition-transform duration-500 ease-[cubic-bezier(0.16,1,0.3,1)] group-hover:scale-[1.035]" />
                 </div>
                 <figcaption className="text-sm text-muted">One flyer per letterbox</figcaption>
               </Reveal>
               <Reveal as="figure" delay={160} className="group flex flex-col gap-3">
                 <div className="rounded-card overflow-hidden h-[238px]">
-                  <Image src="/images/redesign/walker-street.jpg" alt="A walker checking his flyers beside a brick letterbox on a leafy street" width={460} height={238} className="w-full h-full object-cover object-[50%_35%] transition-transform duration-500 group-hover:scale-[1.035]" />
+                  <Image src="/images/redesign/walker-street.jpg" alt="A walker checking his flyers beside a brick letterbox on a leafy street" width={460} height={238} className="w-full h-full object-cover object-[50%_35%] transition-transform duration-500 ease-[cubic-bezier(0.16,1,0.3,1)] group-hover:scale-[1.035]" />
                 </div>
                 <figcaption className="text-sm text-muted">Walkers, street by street</figcaption>
               </Reveal>
             </div>
             <Reveal as="figure" delay={240} className="group flex-[1_1_240px] flex flex-col gap-3">
               <div className="rounded-card overflow-hidden h-[540px]">
-                <Image src="/images/redesign/delivery-real.jpg" alt="A South East Flyers distributor delivering to a brick letterbox on a Melbourne footpath" width={460} height={540} className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-[1.035]" />
+                <Image src="/images/redesign/delivery-real.jpg" alt="A South East Flyers distributor delivering to a brick letterbox on a Melbourne footpath" width={460} height={540} className="w-full h-full object-cover transition-transform duration-500 ease-[cubic-bezier(0.16,1,0.3,1)] group-hover:scale-[1.035]" />
               </div>
               <figcaption className="text-sm text-muted">On the job in Melbourne&rsquo;s south-east</figcaption>
             </Reveal>
@@ -388,7 +388,7 @@ export default function Home() {
       <section aria-labelledby="industries-title" className="bg-cream py-[clamp(80px,9vw,128px)] px-[clamp(20px,4vw,48px)]">
         <div className="max-w-[1144px] mx-auto flex flex-col gap-12">
           <Reveal>
-            <h2 id="industries-title" className="m-0 font-display font-medium text-[clamp(34px,3.6vw,50px)] leading-[1.1] tracking-[-0.015em] max-w-[640px]">
+            <h2 id="industries-title" className="m-0 font-display font-medium text-[clamp(34px,3.6vw,50px)] leading-[1.1] tracking-[-0.02em] max-w-[640px]">
               Flyer distribution for Melbourne&rsquo;s local businesses
             </h2>
           </Reveal>
@@ -396,10 +396,10 @@ export default function Home() {
             <Reveal as="div" className="group flex-[1.45_1_400px]">
               <Link href="/industries/real-estate" className="flex flex-col gap-[18px] no-underline text-ink">
                 <div className="rounded-card overflow-hidden h-[520px]">
-                  <Image src="/images/redesign/ind-realestate.jpg" alt="A real estate agent standing in front of a For Sale sign" width={700} height={520} className="w-full h-full object-cover object-[50%_30%] transition-transform duration-500 group-hover:scale-[1.035]" />
+                  <Image src="/images/redesign/ind-realestate.jpg" alt="A real estate agent standing in front of a For Sale sign" width={700} height={520} className="w-full h-full object-cover object-[50%_30%] transition-transform duration-500 ease-[cubic-bezier(0.16,1,0.3,1)] group-hover:scale-[1.035]" />
                 </div>
                 <div className="flex flex-col gap-2">
-                  <h3 className="m-0 font-heading font-semibold text-xl">Real estate</h3>
+                  <h3 className="m-0 font-heading font-semibold text-xl transition-colors group-hover:text-navy">Real estate</h3>
                   <p className="m-0 text-base leading-snug text-body max-w-[440px]">Just listed, just sold and appraisal drops around every listing, timed to your open homes.</p>
                 </div>
               </Link>
@@ -408,10 +408,10 @@ export default function Home() {
               <Reveal as="div" delay={80} className="group">
                 <Link href="/industries/home-services" className="flex gap-5 items-start flex-wrap no-underline text-ink">
                   <div className="flex-[0_0_168px] h-[210px] rounded-card overflow-hidden">
-                    <Image src="/images/redesign/ind-trades.jpg" alt="A roofer in hi-vis working on a tiled Melbourne roof" width={168} height={210} className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-[1.035]" />
+                    <Image src="/images/redesign/ind-trades.jpg" alt="A roofer in hi-vis working on a tiled Melbourne roof" width={168} height={210} className="w-full h-full object-cover transition-transform duration-500 ease-[cubic-bezier(0.16,1,0.3,1)] group-hover:scale-[1.035]" />
                   </div>
                   <div className="flex-[1_1_160px] flex flex-col gap-2 pt-1.5">
-                    <h3 className="m-0 font-heading font-semibold text-lg">Trades and home services</h3>
+                    <h3 className="m-0 font-heading font-semibold text-lg transition-colors group-hover:text-navy">Trades and home services</h3>
                     <p className="m-0 text-base leading-snug text-body">Roofers, plumbers and electricians reaching the streets they already work in.</p>
                   </div>
                 </Link>
@@ -419,10 +419,10 @@ export default function Home() {
               <Reveal as="div" delay={160} className="group">
                 <Link href="/industries/healthcare" className="flex gap-5 items-start flex-wrap no-underline text-ink">
                   <div className="flex-[0_0_168px] h-[210px] rounded-card overflow-hidden">
-                    <Image src="/images/redesign/ind-health.jpg" alt="A dentist in her clinic" width={168} height={210} className="w-full h-full object-cover object-[50%_25%] transition-transform duration-500 group-hover:scale-[1.035]" />
+                    <Image src="/images/redesign/ind-health.jpg" alt="A dentist in her clinic" width={168} height={210} className="w-full h-full object-cover object-[50%_25%] transition-transform duration-500 ease-[cubic-bezier(0.16,1,0.3,1)] group-hover:scale-[1.035]" />
                   </div>
                   <div className="flex-[1_1_160px] flex flex-col gap-2 pt-1.5">
-                    <h3 className="m-0 font-heading font-semibold text-lg">Healthcare</h3>
+                    <h3 className="m-0 font-heading font-semibold text-lg transition-colors group-hover:text-navy">Healthcare</h3>
                     <p className="m-0 text-base leading-snug text-body">Dental and allied health clinics introducing themselves to nearby households.</p>
                   </div>
                 </Link>

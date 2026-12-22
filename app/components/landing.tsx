@@ -225,7 +225,7 @@ export function Section({
       as="section"
       className={`max-w-[1144px] mx-auto px-[clamp(20px,4vw,48px)] flex flex-col gap-3 ${first ? "" : "pt-14 border-t border-line"}`}
     >
-      <h2 className="m-0 font-display font-medium text-[clamp(28px,2.8vw,38px)] leading-[1.15]">
+      <h2 className="m-0 font-display font-medium text-[clamp(28px,2.8vw,38px)] leading-[1.15] tracking-[-0.02em]">
         {title}
       </h2>
       <div className="max-w-[68ch] flex flex-col gap-[18px] text-[17px] leading-[1.75] text-body">
@@ -290,7 +290,7 @@ export function StepsBand({
     <section className="bg-teal-deep text-white py-[clamp(72px,8vw,112px)] px-[clamp(20px,4vw,48px)]">
       <div className="max-w-[1144px] mx-auto flex flex-col gap-12">
         <Reveal>
-          <h2 className="m-0 font-display font-medium text-[clamp(32px,3.4vw,44px)] leading-[1.1] max-w-[620px]">
+          <h2 className="m-0 font-display font-medium text-[clamp(32px,3.4vw,44px)] leading-[1.1] tracking-[-0.02em] max-w-[620px]">
             {title}
           </h2>
         </Reveal>
@@ -301,7 +301,7 @@ export function StepsBand({
                 {String(i + 1).padStart(2, "0")}
               </span>
               <h3 className="m-0 font-heading font-semibold text-[19px] leading-snug">{s.title}</h3>
-              <p className="m-0 text-[15px] leading-relaxed text-white/80">{s.body}</p>
+              <p className="m-0 text-base leading-relaxed text-white/85">{s.body}</p>
             </Reveal>
           ))}
         </ol>

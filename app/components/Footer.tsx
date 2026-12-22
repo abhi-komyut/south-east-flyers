@@ -17,7 +17,7 @@ export default function Footer() {
             <p className="m-0 text-[15px] leading-relaxed text-body max-w-[320px]">
               Exclusive, GPS-tracked letterbox distribution across Melbourne&rsquo;s south-east and eastern suburbs.
             </p>
-            <a href="tel:0402824070" className="font-heading font-semibold text-[17px] text-ink no-underline [font-variant-numeric:tabular-nums]">
+            <a href="tel:0402824070" className="font-heading font-semibold text-[17px] text-ink no-underline transition-colors hover:text-navy [font-variant-numeric:tabular-nums]">
               0402 824 070
             </a>
             <a href="mailto:abhiram@southeastflyers.com.au" className="text-[15px] text-body no-underline break-all">
@@ -27,42 +27,42 @@ export default function Footer() {
 
           <nav aria-label="Services" className="flex-[1_1_160px] flex flex-col gap-3 text-[15px]">
             <h3 className="m-0 mb-1 font-heading font-semibold text-sm">Services</h3>
-            <Link href="/services/flyer-distribution" className="text-body no-underline">Flyer distribution</Link>
-            <Link href="/services/letterbox-distribution" className="text-body no-underline">Letterbox drop</Link>
-            <Link href="/services/targeted-flyer-distribution" className="text-body no-underline">Targeted distribution</Link>
-            <Link href="/services/gps-tracked-flyer-distribution" className="text-body no-underline">GPS-tracked distribution</Link>
-            <Link href="/services/catalogue-delivery" className="text-body no-underline">Catalogue delivery</Link>
-            <Link href="/services/pamphlet-delivery" className="text-body no-underline">Pamphlet delivery</Link>
+            <Link href="/services/flyer-distribution" className="text-body no-underline transition-colors hover:text-navy">Flyer distribution</Link>
+            <Link href="/services/letterbox-distribution" className="text-body no-underline transition-colors hover:text-navy">Letterbox drop</Link>
+            <Link href="/services/targeted-flyer-distribution" className="text-body no-underline transition-colors hover:text-navy">Targeted distribution</Link>
+            <Link href="/services/gps-tracked-flyer-distribution" className="text-body no-underline transition-colors hover:text-navy">GPS-tracked distribution</Link>
+            <Link href="/services/catalogue-delivery" className="text-body no-underline transition-colors hover:text-navy">Catalogue delivery</Link>
+            <Link href="/services/pamphlet-delivery" className="text-body no-underline transition-colors hover:text-navy">Pamphlet delivery</Link>
           </nav>
 
           <nav aria-label="Suburbs" className="flex-[1_1_160px] flex flex-col gap-3 text-[15px]">
             <h3 className="m-0 mb-1 font-heading font-semibold text-sm">Suburbs</h3>
-            <Link href="/melbourne/flyer-distribution-brighton" className="text-body no-underline">Brighton</Link>
-            <Link href="/melbourne/flyer-distribution-kew" className="text-body no-underline">Kew</Link>
-            <Link href="/melbourne/flyer-distribution-glen-waverley" className="text-body no-underline">Glen Waverley</Link>
-            <Link href="/melbourne/flyer-distribution-box-hill" className="text-body no-underline">Box Hill</Link>
-            <Link href="/melbourne/flyer-distribution-south-east-melbourne" className="text-body no-underline">South-east Melbourne</Link>
-            <Link href="/melbourne/flyer-distribution-melbourne" className="text-body no-underline">All Melbourne suburbs</Link>
+            <Link href="/melbourne/flyer-distribution-brighton" className="text-body no-underline transition-colors hover:text-navy">Brighton</Link>
+            <Link href="/melbourne/flyer-distribution-kew" className="text-body no-underline transition-colors hover:text-navy">Kew</Link>
+            <Link href="/melbourne/flyer-distribution-glen-waverley" className="text-body no-underline transition-colors hover:text-navy">Glen Waverley</Link>
+            <Link href="/melbourne/flyer-distribution-box-hill" className="text-body no-underline transition-colors hover:text-navy">Box Hill</Link>
+            <Link href="/melbourne/flyer-distribution-south-east-melbourne" className="text-body no-underline transition-colors hover:text-navy">South-east Melbourne</Link>
+            <Link href="/melbourne/flyer-distribution-melbourne" className="text-body no-underline transition-colors hover:text-navy">All Melbourne suburbs</Link>
           </nav>
 
           <nav aria-label="Company" className="flex-[1_1_160px] flex flex-col gap-3 text-[15px]">
             <h3 className="m-0 mb-1 font-heading font-semibold text-sm">Company</h3>
-            <Link href="/letterbox-drop-cost" className="text-body no-underline">Letterbox drop cost</Link>
-            <Link href="/portfolio" className="text-body no-underline">Our clients</Link>
-            <Link href="/blog" className="text-body no-underline">Blog</Link>
-            <Link href="/contact" className="text-body no-underline">Contact</Link>
+            <Link href="/letterbox-drop-cost" className="text-body no-underline transition-colors hover:text-navy">Letterbox drop cost</Link>
+            <Link href="/portfolio" className="text-body no-underline transition-colors hover:text-navy">Our clients</Link>
+            <Link href="/blog" className="text-body no-underline transition-colors hover:text-navy">Blog</Link>
+            <Link href="/contact" className="text-body no-underline transition-colors hover:text-navy">Contact</Link>
           </nav>
         </div>
 
         <div className="flex flex-wrap gap-x-6 gap-y-2 pt-[26px] border-t border-line text-[13px] text-muted">
-          <Link href="/" className="text-body no-underline">Flyer distribution Melbourne</Link>
-          <Link href="/services/letterbox-distribution" className="text-body no-underline">Letterbox drops Melbourne</Link>
+          <Link href="/" className="text-body no-underline transition-colors hover:text-navy">Flyer distribution Melbourne</Link>
+          <Link href="/services/letterbox-distribution" className="text-body no-underline transition-colors hover:text-navy">Letterbox drops Melbourne</Link>
         </div>
 
         <div className="flex flex-wrap justify-between gap-4 text-[13px] text-muted">
           <p className="m-0">&copy; {new Date().getFullYear()} South East Flyers and Marketing Solutions</p>
           <div className="flex gap-[22px]">
-            <a href="https://www.linkedin.com/company/south-east-flyers-and-marketing-solutions" target="_blank" rel="noopener noreferrer" className="text-body no-underline">LinkedIn</a>
+            <a href="https://www.linkedin.com/company/south-east-flyers-and-marketing-solutions" target="_blank" rel="noopener noreferrer" className="text-body no-underline transition-colors hover:text-navy">LinkedIn</a>
           </div>
         </div>
       </div>

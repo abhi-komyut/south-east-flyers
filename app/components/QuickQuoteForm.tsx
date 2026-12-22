@@ -62,7 +62,7 @@ export default function QuickQuoteForm({
     <section id="quote" aria-labelledby="quote-title" className="bg-navy text-white py-[clamp(80px,9vw,120px)] px-[clamp(20px,4vw,48px)]">
       <div className="max-w-[1144px] mx-auto flex flex-wrap gap-14 gap-x-[88px] items-center">
         <Reveal className="flex-[1_1_400px] flex flex-col gap-6">
-          <h2 id="quote-title" className="m-0 font-display font-medium text-[clamp(36px,4vw,56px)] leading-[1.08] tracking-[-0.015em]">
+          <h2 id="quote-title" className="m-0 font-display font-medium text-[clamp(36px,4vw,56px)] leading-[1.08] tracking-[-0.02em]">
             {heading}
           </h2>
           <p className="m-0 text-[17px] leading-[1.7] text-white/85 max-w-[460px]">{lead}</p>
