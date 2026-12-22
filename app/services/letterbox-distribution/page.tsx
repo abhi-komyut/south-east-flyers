@@ -115,9 +115,8 @@ export default function LetterboxDistribution() {
         <p>
           South East Flyers plans and delivers the drop for you. You provide the flyers and choose the areas; we
           handle route planning, door-to-door delivery, GPS tracking and reporting. Campaigns start from 1,000
-          flyers, scaling up for larger runs across{" "}
-          <TextLink href="/melbourne/flyer-distribution-melbourne">Melbourne</TextLink>&rsquo;s south-east and
-          eastern suburbs.
+          flyers, scaling up for larger runs across Melbourne&rsquo;s south-east and east. See the{" "}
+          <TextLink href="/melbourne/flyer-distribution-melbourne">suburbs we cover</TextLink>.
         </p>
       </Section>
 

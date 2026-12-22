@@ -110,9 +110,8 @@ export default function FlyerDistribution() {
         <p>
           South East Flyers handles the distribution end to end. You supply the flyers; we plan the routes, deliver
           them across your target area, track each run and report back on where they went. We scale from a small test
-          run to metro-wide pushes across{" "}
-          <TextLink href="/melbourne/flyer-distribution-melbourne">Melbourne</TextLink>&rsquo;s south-east and eastern
-          suburbs.
+          run to metro-wide pushes across Melbourne&rsquo;s south-east and east. See the{" "}
+          <TextLink href="/melbourne/flyer-distribution-melbourne">suburbs we cover</TextLink>.
         </p>
         <p>
           This is also the page for leaflet distribution and for flyer delivery if you already have the print ready.

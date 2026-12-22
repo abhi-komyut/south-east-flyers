@@ -77,7 +77,7 @@ export default function Bentleigh() {
       <PageHero
         crumbs={[
           { name: "Home", href: "/" },
-          { name: "Melbourne", href: "/melbourne/flyer-distribution-melbourne" },
+          { name: "Melbourne suburbs", href: "/melbourne/flyer-distribution-melbourne" },
           { name: "Bentleigh" },
         ]}
         h1="Flyer Distribution & Letterbox Drops in Bentleigh"

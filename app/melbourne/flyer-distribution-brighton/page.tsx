@@ -77,7 +77,7 @@ export default function Brighton() {
       <PageHero
         crumbs={[
           { name: "Home", href: "/" },
-          { name: "Melbourne", href: "/melbourne/flyer-distribution-melbourne" },
+          { name: "Melbourne suburbs", href: "/melbourne/flyer-distribution-melbourne" },
           { name: "Brighton" },
         ]}
         h1="Bayside letterbox drops in Brighton"

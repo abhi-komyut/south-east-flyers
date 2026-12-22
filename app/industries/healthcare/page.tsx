@@ -154,8 +154,8 @@ export default function Healthcare() {
         <p>
           Campaigns run through our <TextLink href="/services/letterbox-distribution">letterbox drop</TextLink>{" "}
           and <TextLink href="/services/targeted-flyer-distribution">targeted distribution</TextLink> services, are{" "}
-          <TextLink href="/services/gps-tracked-flyer-distribution">GPS-tracked</TextLink>, and cover the suburbs on
-          our <TextLink href="/melbourne/flyer-distribution-melbourne">Melbourne</TextLink> page.
+          <TextLink href="/services/gps-tracked-flyer-distribution">GPS-tracked</TextLink>, and run across the{" "}
+          <TextLink href="/melbourne/flyer-distribution-melbourne">suburbs we cover</TextLink>.
         </p>
       </Section>
 
