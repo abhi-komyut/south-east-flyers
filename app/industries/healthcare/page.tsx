@@ -127,7 +127,7 @@ export default function Healthcare() {
             {useCases.map((uc) => (
               <div key={uc.title} className="flex flex-col gap-2.5 border-t border-white/30 pt-6">
                 <dt className="font-display text-[24px] leading-[1.2]">{uc.title}</dt>
-                <dd className="m-0 text-base leading-relaxed text-body">{uc.body}</dd>
+                <dd className="m-0 text-[17px] leading-relaxed text-body">{uc.body}</dd>
               </div>
             ))}
           </dl>

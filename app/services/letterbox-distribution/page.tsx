@@ -167,7 +167,7 @@ export default function LetterboxDistribution() {
                 </svg>
                 <dl className="m-0">
                   <dt className="mb-1.5 text-[21px] font-semibold">{f.title}</dt>
-                  <dd className="m-0 text-base leading-relaxed text-body">{f.body}</dd>
+                  <dd className="m-0 text-[17px] leading-relaxed text-body">{f.body}</dd>
                 </dl>
               </div>
             ))}

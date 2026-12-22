@@ -127,7 +127,7 @@ export default function LocalBusinesses() {
                 <dt className="font-display text-[24px] leading-[1.2]">
                   {b.href ? <TextLink href={b.href}>{b.name}</TextLink> : b.name}
                 </dt>
-                <dd className="m-0 text-[15px] leading-relaxed text-body">{b.note}</dd>
+                <dd className="m-0 text-[17px] leading-relaxed text-body">{b.note}</dd>
               </div>
             ))}
           </dl>

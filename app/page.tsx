@@ -135,7 +135,7 @@ export default function Home() {
                 How our letterbox drops work
               </Link>
             </div>
-            <table className="w-full border-separate border-spacing-0 text-left text-[15px] leading-[1.4] sm:text-[17px]">
+            <table className="w-full border-separate border-spacing-0 text-left text-[16px] leading-[1.4] sm:text-[17px]">
               <thead>
                 <tr>
                   <th scope="col" className="w-[30%] border-b border-line py-[18px] pr-3 font-semibold text-muted">The difference</th>

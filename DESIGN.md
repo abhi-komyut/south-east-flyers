@@ -24,8 +24,20 @@ CTA text is always `ink` on orange, never white (white fails WCAG AA).
 ## Typography
 
 Archivo for everything (`--font-archivo`). `.font-display` sets weight 650 and -0.028em tracking.
-H1 `clamp(38px, 4.7vw, 68px)`. Section H2 `clamp(34px, 4.3vw, 60px)`, editorial H2 up to 42px.
-Body 17 to 18px, line-height 1.55 to 1.65, max 68ch. Sentence case, no uppercase labels above headings.
+Sentence case, no uppercase labels above headings. One role ladder, applied by role not by page:
+
+| Role | Size | Use |
+|---|---|---|
+| `display` | `clamp(42px, 6.6vw, 96px)`, hero up to `clamp(52px, 9vw, 136px)` | Homepage and inner-page hero H1s |
+| `h1` | `clamp(38px, 4.7vw, 68px)` | Standard page H1 |
+| `h2` | `clamp(34px, 4.3vw, 60px)`, editorial up to 42px | Section headings |
+| `lead` | 17px to `clamp(17px, 1.45vw, 21px)`, LH 1.55–1.65 | Intro paragraph under a heading |
+| `body` | **17px, LH 1.65** (dense tables may floor at 16px) | All reading copy: paragraphs, FAQ answers, use-case notes |
+| `label` | 15px, weight 600 | Form labels, nav, buttons, review source |
+| `caption` | 14px | Figure captions, map disclaimers |
+| `micro` | 13px | Footer legal, breadcrumbs, "no spam" microcopy |
+
+Body is one size everywhere (17px) — never drop reading prose to `text-base`/16px or 15px. Measure stays 62–72ch.
 
 ## Space and shape
 

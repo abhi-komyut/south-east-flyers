@@ -94,7 +94,7 @@ export default function LetterboxDropCost() {
                 {quantities.map((q) => (
                   <tr key={q} className="border-t border-line">
                     <td className="py-[18px] pr-4 font-display text-xl text-navy [font-variant-numeric:tabular-nums]">{q.toLocaleString("en-AU")}</td>
-                    <td className="py-[18px] pl-4 text-[15px] text-body">
+                    <td className="py-[18px] pl-4 text-[16px] text-body">
                       {q === 1000 && "Test run, or the streets around one listing or shop"}
                       {q === 2500 && "A tight radius around your business"}
                       {q === 5000 && "Half of a typical suburb"}
@@ -130,12 +130,12 @@ export default function LetterboxDropCost() {
                 </svg>
                 <dl className="m-0">
                   <dt className="mb-1.5 text-[21px] font-semibold">{f.title}</dt>
-                  <dd className="m-0 text-base leading-relaxed text-body">{f.body}</dd>
+                  <dd className="m-0 text-[17px] leading-relaxed text-body">{f.body}</dd>
                 </dl>
               </div>
             ))}
           </div>
-          <p className="m-0 pt-6 border-t border-white/30 text-base leading-relaxed text-body max-w-[820px]">
+          <p className="m-0 pt-6 border-t border-white/30 text-[17px] leading-relaxed text-body max-w-[820px]">
             Printing is not included. We distribute but don&rsquo;t print, so you can use any print shop and have the
             flyers sent to us. A leaflet distribution price quote always separates the two, so you know exactly
             what you are paying us for.

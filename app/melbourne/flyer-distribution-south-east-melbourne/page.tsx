@@ -173,7 +173,7 @@ export default function SouthEastMelbourne() {
             {councils.map((c) => (
               <div key={c.name} className="pt-5 border-t border-[rgba(16,48,47,0.16)]">
                 <h3 className="m-0 mb-2 font-heading font-semibold text-lg">City of {c.name}</h3>
-                <p className="m-0 mb-3 text-[15px] text-body">{c.note}</p>
+                <p className="m-0 mb-3 text-[17px] text-body">{c.note}</p>
                 <ul className="m-0 p-0 list-none flex flex-wrap gap-x-5 gap-y-2 text-[15px]">
                   {c.suburbs.map((s) => (
                     <li key={s}>

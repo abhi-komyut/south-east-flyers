@@ -45,7 +45,7 @@ export default function FAQSection({
           <h2 className="m-0 font-display text-[clamp(34px,4.3vw,60px)] leading-[1.1]">
             {title}
           </h2>
-          {subtitle && <p className="m-0 text-base leading-relaxed text-body">{subtitle}</p>}
+          {subtitle && <p className="m-0 text-[17px] leading-relaxed text-body">{subtitle}</p>}
         </Reveal>
         <div className="flex-[1.6_1_480px]">
           {items.map((faq, index) => (

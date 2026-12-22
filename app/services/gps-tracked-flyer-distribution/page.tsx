@@ -145,7 +145,7 @@ export default function GpsTrackedFlyerDistribution() {
                 </svg>
                 <div>
                   <dt className="mb-1.5 text-[21px] font-semibold">{t.title}</dt>
-                  <dd className="m-0 text-base leading-relaxed text-body">{t.body}</dd>
+                  <dd className="m-0 text-[17px] leading-relaxed text-body">{t.body}</dd>
                 </div>
               </div>
             ))}

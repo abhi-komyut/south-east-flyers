@@ -113,7 +113,7 @@ export default function PortfolioContent() {
               {commitments.map((c) => (
                 <div key={c.title} className="border-t border-white/25 pt-6">
                   <dt className="mb-1.5 text-[21px] font-semibold">{c.title}</dt>
-                  <dd className="m-0 text-base leading-relaxed text-[#D3E6E6]">{c.description}</dd>
+                  <dd className="m-0 text-[17px] leading-relaxed text-[#D3E6E6]">{c.description}</dd>
                 </div>
               ))}
             </dl>
