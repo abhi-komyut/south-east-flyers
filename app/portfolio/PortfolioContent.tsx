@@ -12,20 +12,20 @@ const steps = [
   {
     number: "02",
     title: "We distribute",
-    description: "Our trained walkers and e-bike riders deliver your flyers street by street, tracked live via Strava.",
+    description: "Our walkers and e-bike riders deliver your flyers street by street, recording each route in Strava.",
   },
   {
     number: "03",
     title: "Get your report",
-    description: "Receive a detailed GPS report showing every street covered, with route maps and delivery proof.",
+    description: "Receive a GPS report with the route map and the streets covered.",
   },
 ];
 
 const commitments = [
   {
-    title: "High-volume daily distribution",
+    title: "Fast starts when you need them",
     description:
-      "We distribute flyers every day across Melbourne's south-east and eastern suburbs, so your campaign reaches a wide audience on schedule.",
+      "Urgent campaigns can start within 48 hours of your flyers arriving, once the streets are confirmed.",
   },
   {
     title: "No Junk Mail compliance",
@@ -129,7 +129,13 @@ export default function PortfolioContent() {
               Join our growing client list
             </h2>
             <p className="m-0 text-[17px] leading-[1.7] text-white/85 max-w-[520px]">
-              Get in touch to find out how we can deliver your next campaign.
+              Get in touch to find out how we can deliver your next campaign, or see how{" "}
+              <Link href="/services/letterbox-distribution" className="text-white underline">letterbox drops</Link> work,
+              what a{" "}
+              <Link href="/letterbox-drop-cost" className="text-white underline">letterbox drop costs</Link>, and the{" "}
+              <Link href="/melbourne/flyer-distribution-melbourne" className="text-white underline">suburbs we cover</Link>.
+              New to us? Start with our{" "}
+              <Link href="/" className="text-white underline">flyer distribution across Melbourne</Link>.
             </p>
           </div>
           <div className="flex flex-wrap gap-3.5">

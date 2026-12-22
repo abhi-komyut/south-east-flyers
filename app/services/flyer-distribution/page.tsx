@@ -131,7 +131,7 @@ export default function FlyerDistribution() {
           { title: "You provide the flyers", body: "You supply your printed flyers, leaflets, pamphlets or brochures. We're a distribution specialist: we don't print, we deliver." },
           { title: "We plan the campaign", body: "We agree on your target suburbs, confirm quantities and map the walking and e-bike routes that cover them." },
           { title: "Our team distributes", body: "On-foot walkers and e-bike distributors deliver door to door, one flyer per letterbox, skipping every “No Junk Mail” sign." },
-          { title: "You get tracking and a report", body: "Runs are tracked via the Strava app and you receive a report showing the streets covered and letterboxes delivered to." },
+          { title: "You get tracking and a report", body: "Runs are tracked via the Strava app and you receive a report with the route map and the streets covered." },
         ]}
       />
 

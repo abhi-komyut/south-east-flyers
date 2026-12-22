@@ -139,9 +139,11 @@ export default function BentleighEast() {
             Every drop is exclusive, with no other advertisers&rsquo; flyers in the run. We also cover{" "}
             <TextLink href="/melbourne/flyer-distribution-bentleigh">Bentleigh</TextLink> and{" "}
             <TextLink href="/melbourne/flyer-distribution-caulfield">Caulfield</TextLink>, so campaigns can be spread
-            across different suburbs. See the <TextLink href="/letterbox-drop-cost">letterbox drop cost</TextLink> page
-            or the rest of our <TextLink href="/melbourne/flyer-distribution-melbourne">Melbourne service area</TextLink>{" "}
-            to see how we can help you.
+            across different suburbs. See how{" "}
+            <TextLink href="/services/letterbox-distribution">letterbox drops</TextLink> work, what a{" "}
+            <TextLink href="/letterbox-drop-cost">letterbox drop costs</TextLink>, or the rest of our{" "}
+            <TextLink href="/melbourne/flyer-distribution-melbourne">Melbourne service area</TextLink>. New to us? Start
+            with our <TextLink href="/">flyer distribution across Melbourne</TextLink>.
           </p>
         </Callout>
       </div>

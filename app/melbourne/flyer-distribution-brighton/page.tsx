@@ -106,11 +106,11 @@ export default function Brighton() {
           Brighton sits in the City of Bayside. A Bayside letterbox drop can start here around Church Street and Bay
           Street, and can also take in nearby{" "}
           <TextLink href="/melbourne/flyer-distribution-brighton-east">Brighton East</TextLink>, Hampton and Sandringham
-          when you want a wider run. We already have pages for{" "}
+          when you want a wider run. Planning a drop centred on{" "}
           <TextLink href="/melbourne/flyer-distribution-hampton">Hampton</TextLink>,{" "}
-          <TextLink href="/melbourne/flyer-distribution-sandringham">Sandringham</TextLink> and{" "}
-          <TextLink href="/melbourne/flyer-distribution-st-kilda">St Kilda</TextLink>, use those if the job is centred
-          there. Every run is exclusive and GPS-tracked.
+          <TextLink href="/melbourne/flyer-distribution-sandringham">Sandringham</TextLink> or{" "}
+          <TextLink href="/melbourne/flyer-distribution-st-kilda">St Kilda</TextLink>? Each has its own page. Every run is
+          exclusive and GPS-tracked.
         </p>
       </Section>
 
