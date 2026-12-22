@@ -14,6 +14,7 @@ import {
 import QuickQuoteForm from "./components/QuickQuoteForm";
 import FAQSection from "./components/FAQSection";
 import Reveal from "./components/Reveal";
+import RouteMap from "./components/RouteMap";
 
 export const metadata: Metadata = buildMeta({
   title:
@@ -210,15 +211,7 @@ export default function Home() {
       {/* GPS proof */}
       <section aria-labelledby="gps-title" className="py-[clamp(80px,9vw,128px)] px-[clamp(20px,4vw,48px)]">
         <div className="max-w-[1144px] mx-auto flex flex-wrap gap-14 gap-x-[88px] items-center">
-          <Reveal className="flex-[1.15_1_440px] relative rounded-card overflow-hidden aspect-[1/0.86] bg-teal-deep/[0.06] ring-1 ring-navy/10">
-            <Image
-              src="/images/redesign/gps-strava.jpg"
-              alt="Three phone screens showing Strava route maps recorded during a South East Flyers letterbox run"
-              fill
-              sizes="(min-width: 1024px) 50vw, 100vw"
-              className="object-cover"
-            />
-          </Reveal>
+          <RouteMap className="flex-[1.15_1_440px]" />
           <Reveal delay={100} className="flex-[1_1_380px] flex flex-col gap-[22px]">
             <h2 id="gps-title" className="m-0 font-display font-medium text-[clamp(34px,3.6vw,50px)] leading-[1.1] tracking-[-0.015em]">
               Proof of delivery, street by street

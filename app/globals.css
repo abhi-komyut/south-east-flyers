@@ -184,3 +184,38 @@
   }
 }
 
+/* GPS route-line signature: the route draws on scroll, drops/markers pop in
+   behind it. Shown fully drawn and complete under reduced-motion. */
+.route-line {
+  stroke-dasharray: 1;
+}
+.route-drop,
+.route-finish {
+  transform-box: fill-box;
+  transform-origin: center;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .route-line {
+    stroke-dashoffset: 1;
+  }
+  .route-map.is-visible .route-line {
+    transition: stroke-dashoffset 2.3s cubic-bezier(0.16, 1, 0.3, 1);
+    stroke-dashoffset: 0;
+  }
+  .route-drop,
+  .route-finish {
+    opacity: 0;
+    transform: scale(0.4);
+  }
+  .route-map.is-visible .route-drop,
+  .route-map.is-visible .route-finish {
+    animation: route-pop 0.5s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+  }
+  @keyframes route-pop {
+    to {
+      opacity: 1;
+      transform: scale(1);
+    }
+  }
+}
+
