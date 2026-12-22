@@ -181,7 +181,7 @@ export default function Home() {
             </div>
             <figure className="route-stage m-0 mt-4 w-full rounded-card bg-white p-3.5 text-ink shadow-[0_30px_60px_-20px_rgba(0,20,20,0.7)] sm:absolute sm:right-0 sm:bottom-9 sm:mt-0 sm:w-[54%]">
               <RouteMap id="proof-route" className="h-auto w-full" />
-              <figcaption className="px-1 pt-3 pb-0.5 text-[15px] leading-snug">
+              <figcaption className="px-1 pt-3 pb-0.5 text-sm leading-snug">
                 Sample route · recorded on Strava
               </figcaption>
             </figure>
