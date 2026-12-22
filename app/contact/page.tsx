@@ -55,7 +55,7 @@ export default function Contact() {
           <p className="m-0 text-[clamp(17px,1.4vw,19px)] leading-relaxed text-white/85 max-w-[560px]">
             Call 0402 824 070, email abhiram@southeastflyers.com.au, or use the form. We quote letterbox drops and flyer
             distribution across Melbourne&rsquo;s south-east and eastern suburbs. Calls are taken Monday to Friday, 8am
-            to 6pm AEST, and we respond within 1 business day.
+            to 6pm AEST, and we respond within 1 hour.
           </p>
           </div>
           <div className="flex flex-1 flex-col gap-8">
@@ -121,7 +121,7 @@ export default function Contact() {
                 </svg>
                 <dl className="m-0">
                   <dt className="font-heading font-semibold text-[15px] text-white/75">Response time</dt>
-                  <dd className="mt-1 mb-0 text-base text-white">Within 1 business day. Calls Monday to Friday, 8am to 6pm AEST.</dd>
+                  <dd className="mt-1 mb-0 text-base text-white">Within 1 hour. Calls Monday to Friday, 8am to 6pm AEST.</dd>
                 </dl>
               </div>
             </div>
@@ -147,7 +147,7 @@ export default function Contact() {
                 </svg>
                 <h2 className="m-0 font-display font-medium text-[32px]">We&rsquo;ve opened WhatsApp</h2>
                 <p className="m-0 text-[17px] leading-[1.7] text-body">
-                  Send us your message on WhatsApp and we&rsquo;ll be in touch within 1 business day. If WhatsApp didn&rsquo;t open, tap below.
+                  Send us your message on WhatsApp and we&rsquo;ll be in touch within 1 hour. If WhatsApp didn&rsquo;t open, tap below.
                 </p>
                 <button
                   type="button"
