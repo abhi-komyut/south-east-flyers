@@ -181,7 +181,8 @@ export default function Home() {
             </Link>
           </Reveal>
           <Reveal delay={100} className="flex-[1.2_1_460px] bg-white rounded-card overflow-hidden ring-1 ring-line">
-            <div className="grid grid-cols-[minmax(0,1.05fr)_minmax(0,1fr)_minmax(0,1.05fr)] text-base leading-snug">
+            {/* sm+ : three-column table */}
+            <div className="hidden sm:grid grid-cols-[minmax(0,1.05fr)_minmax(0,1fr)_minmax(0,1.05fr)] text-base leading-snug">
               <div className="px-4 sm:px-6 py-5 font-heading text-[13px] font-semibold text-muted">The difference</div>
               <div className="px-4 sm:px-6 py-5 font-heading text-[13px] font-semibold text-muted">Bundled drops</div>
               <div className="px-4 sm:px-6 py-5 font-heading text-[13px] font-bold text-white bg-navy">South East Flyers</div>
@@ -202,6 +203,29 @@ export default function Home() {
                     </span>
                   </div>
                 </Fragment>
+              ))}
+            </div>
+            {/* mobile : stacked "theirs vs yours" per row */}
+            <div className="sm:hidden divide-y divide-line">
+              {comparisonRows.map((row) => (
+                <div key={row.feature} className="flex flex-col gap-3 p-5">
+                  <p className="m-0 font-heading font-semibold text-ink">{row.feature}</p>
+                  <div className="flex flex-col gap-2 text-[15px] leading-snug">
+                    <div className="flex items-baseline justify-between gap-4">
+                      <span className="shrink-0 font-heading text-[12px] font-semibold text-muted">Bundled drops</span>
+                      <span className="text-right text-muted">{row.bundled}</span>
+                    </div>
+                    <div className="flex items-baseline justify-between gap-3 rounded-input bg-navy/[0.09] px-3 py-2.5">
+                      <span className="shrink-0 font-heading text-[12px] font-bold text-navy">South East Flyers</span>
+                      <span className="flex items-baseline gap-1.5 text-right font-medium text-ink">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" className="shrink-0 translate-y-0.5 text-navy" stroke="currentColor" strokeWidth={2.4} strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                          <path d="M5 12.5l4.5 4.5L19 7.5" />
+                        </svg>
+                        {row.sef}
+                      </span>
+                    </div>
+                  </div>
+                </div>
               ))}
             </div>
           </Reveal>
