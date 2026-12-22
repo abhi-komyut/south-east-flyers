@@ -114,7 +114,7 @@ export default function Home() {
             South East Flyers is a local flyer distribution service for businesses across Melbourne&apos;s south-east and east, from Port Melbourne to Box Hill. Your flyer goes in on its own, never bundled with other advertisers, and every run is GPS-tracked, with a map of the streets covered. You supply the printed flyers; we deliver. Local flyer delivery starts at $180 per 1,000 flyers. Call 0402 824 070 or request a free quote. For <Link href="/services/letterbox-distribution" className="text-white underline underline-offset-2 hover:text-white/70">letterbox drops Melbourne</Link>, start here.
           </>
         }
-        image={{ src: "/images/redesign/hero-street.jpg", alt: "A walker checking his flyers beside a brick letterbox on a leafy street" }}
+        image={{ src: "/images/redesign/delivery-real.jpg", alt: "A walker checking his flyers beside a brick letterbox on a leafy street" }}
       />
       <QuoteBar />
 
