@@ -311,7 +311,7 @@ export function Callout({
 }) {
   return (
     <Reveal as="section" className="on-dark relative isolate flex flex-col gap-[clamp(28px,3vw,44px)] overflow-hidden rounded-card bg-teal-deep p-[clamp(28px,5vw,80px)] text-white">
-      <Image src="/images/redesign/map-teal.jpg" alt="" fill sizes="(min-width: 1248px) 1248px, 100vw" className="-z-10 object-cover opacity-70" />
+      <Image src="/images/redesign/melbourne-skyline.jpg" alt="" fill sizes="(min-width: 1248px) 1248px, 100vw" className="-z-10 object-cover opacity-70" />
       <span aria-hidden="true" className="absolute inset-0 -z-10 bg-[linear-gradient(90deg,#053F3F_30%,rgba(5,63,63,0.55))]" />
       <h2 className="m-0 max-w-[860px] font-display text-[clamp(34px,4.6vw,66px)] leading-[1.02]">{title}</h2>
       {figures && (
