@@ -21,7 +21,7 @@ const PAGE_PATH = "/melbourne/flyer-distribution-box-hill";
 // full-coverage cost estimate; Box Hill North and Box Hill South are separate).
 
 export const metadata: Metadata = buildMeta({
-    title: "Flyer Distribution Box Hill VIC 3128 | South East Flyers",
+    title: "Flyer Distribution Box Hill 3128 | 7,800 Homes",
     description: "Flyer distribution in Box Hill 3128, around Box Hill Central and the house streets. GPS-tracked drops checked block by block. Get a free quote.",
     path: PAGE_PATH,
     absoluteTitle: true,

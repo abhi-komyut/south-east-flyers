@@ -21,7 +21,7 @@ const PAGE_PATH = "/melbourne/flyer-distribution-mount-waverley";
 // full-coverage cost estimate).
 
 export const metadata: Metadata = buildMeta({
-    title: "Flyer Distribution Mount Waverley 3149 | South East Flyers",
+    title: "Flyer Distribution Mount Waverley 3149 | 13,900 Homes",
     description: "Flyer distribution in Mount Waverley 3149, around the village and Pinewood. GPS-tracked letterbox drops for builders, schools and shops. Free quote.",
     path: PAGE_PATH,
     absoluteTitle: true,

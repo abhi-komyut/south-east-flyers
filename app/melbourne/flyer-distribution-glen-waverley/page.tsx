@@ -22,7 +22,7 @@ const PAGE_PATH = "/melbourne/flyer-distribution-glen-waverley";
 // About 16,500 homes (household count used only for the full-coverage cost estimate).
 
 export const metadata: Metadata = buildMeta({
-    title: "Flyer Distribution Glen Waverley 3150 | South East Flyers",
+    title: "Flyer Distribution Glen Waverley 3150 | 16,500 Homes",
     description: "Flyer distribution in Glen Waverley 3150, around the Kingsway and The Glen. GPS-tracked letterbox drops, bilingual flyers welcome. Get a free quote.",
     path: PAGE_PATH,
     absoluteTitle: true,

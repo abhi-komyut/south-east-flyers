@@ -21,7 +21,7 @@ const PAGE_PATH = "/melbourne/flyer-distribution-hampton";
 // how much of the suburb a drop covers; Hampton East is a separate suburb).
 
 export const metadata: Metadata = buildMeta({
-    title: "Flyer Distribution Hampton VIC 3188 | South East Flyers",
+    title: "Flyer Distribution Hampton 3188 | 7,900 Homes",
     description: "Flyer distribution in Hampton 3188, along Hampton Street to the beach. GPS-tracked letterbox drops for agents, builders and cafes. Get a free quote.",
     path: PAGE_PATH,
     absoluteTitle: true,

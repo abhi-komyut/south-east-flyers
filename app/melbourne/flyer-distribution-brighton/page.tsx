@@ -22,7 +22,7 @@ const PAGE_PATH = "/melbourne/flyer-distribution-brighton";
 // About 10,500 homes (household count used only for the full-coverage cost estimate).
 
 export const metadata: Metadata = buildMeta({
-    title: "Bayside Letterbox Drop Brighton | South East Flyers",
+    title: "Bayside Letterbox Drop Brighton 3186 | 10,500 Homes",
     description: "Bayside letterbox drops in Brighton 3186, around Church Street and Bay Street. Exclusive, GPS-tracked delivery for agents, trades and cafes. Free quote.",
     path: PAGE_PATH,
     absoluteTitle: true,

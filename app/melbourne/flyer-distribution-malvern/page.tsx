@@ -21,7 +21,7 @@ const PAGE_PATH = "/melbourne/flyer-distribution-malvern";
 // full-coverage cost estimate; Malvern East is a separate suburb).
 
 export const metadata: Metadata = buildMeta({
-    title: "Flyer Distribution Malvern VIC 3144 | South East Flyers",
+    title: "Flyer Distribution Malvern 3144 | 4,800 Homes",
     description: "Flyer distribution in Malvern 3144, around Glenferrie Road and High Street. GPS-tracked letterbox drops for trades and shops. Get a free quote.",
     path: PAGE_PATH,
     absoluteTitle: true,

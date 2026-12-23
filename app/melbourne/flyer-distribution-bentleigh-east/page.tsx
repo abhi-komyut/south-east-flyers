@@ -21,7 +21,7 @@ const PAGE_PATH = "/melbourne/flyer-distribution-bentleigh-east";
 // describe how much of the suburb a drop covers).
 
 export const metadata: Metadata = buildMeta({
-    title: "Flyer Distribution Bentleigh East 3165 | South East Flyers",
+    title: "Flyer Distribution Bentleigh East 3165 | 12,000 Homes",
     description: "Flyer distribution in Bentleigh East 3165, around Centre Road and East Boundary Road. GPS-tracked letterbox drops to the door. Get a free quote.",
     path: PAGE_PATH,
     absoluteTitle: true,

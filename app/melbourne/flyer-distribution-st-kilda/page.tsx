@@ -20,7 +20,7 @@ const PAGE_PATH = "/melbourne/flyer-distribution-st-kilda";
 // About 14,100 homes (household count used only for the full-coverage cost estimate).
 
 export const metadata: Metadata = buildMeta({
-    title: "Flyer Distribution St Kilda VIC 3182 | South East Flyers",
+    title: "Flyer Distribution St Kilda 3182 | 14,100 Homes",
     description: "Flyer distribution in St Kilda 3182, around Fitzroy and Acland Streets. GPS-tracked letterbox drops you can check block by block. Get a free quote.",
     path: PAGE_PATH,
     absoluteTitle: true,

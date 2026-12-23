@@ -186,12 +186,9 @@ export default function LocalBusinesses() {
             <TextLink href="/melbourne/flyer-distribution-glen-waverley">Glen Waverley</TextLink> and{" "}
             <TextLink href="/melbourne/flyer-distribution-box-hill">Box Hill</TextLink>. Get a price on the{" "}
             <TextLink href="/letterbox-drop-cost">letterbox drop cost</TextLink> page, or see the full{" "}
-            <TextLink href="/melbourne/flyer-distribution-melbourne">Melbourne service area</TextLink>. For{" "}
-            <TextLink href="/">flyer distribution Melbourne</TextLink>, start on the homepage. For{" "}
-            <TextLink href="/services/letterbox-distribution">letterbox drops Melbourne</TextLink>, start on the
-            letterbox distribution page. For <TextLink href="/letterbox-drop-cost">letterbox drop</TextLink> and{" "}
-            <TextLink href="/letterbox-drop-cost">letter box drop</TextLink> pricing, start on the letterbox drop cost
-            page.
+            <TextLink href="/melbourne/flyer-distribution-melbourne">Melbourne service area</TextLink>. New to us? Start with our{" "}
+            <TextLink href="/">flyer distribution across Melbourne</TextLink>, or see how{" "}
+            <TextLink href="/services/letterbox-distribution">letterbox drops</TextLink> work.
           </p>
         </Callout>
       </div>

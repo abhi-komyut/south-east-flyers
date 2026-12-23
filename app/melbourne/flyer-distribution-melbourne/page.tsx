@@ -366,9 +366,9 @@ export default function FlyerDistributionMelbourne() {
             <TextLink href="/letterbox-drop-cost">letterbox drop cost</TextLink> page, see our{" "}
             <TextLink href="/services/pamphlet-delivery">pamphlet delivery</TextLink> page, browse the{" "}
             <TextLink href="/melbourne/flyer-distribution-south-east-melbourne">south-east Melbourne</TextLink> suburbs,
-            or see the <TextLink href="/industries">industries we work with</TextLink>. For{" "}
-            <TextLink href="/">flyer distribution Melbourne</TextLink>, start on the homepage. For{" "}
-            <TextLink href="/services/letterbox-distribution">letterbox drops Melbourne</TextLink>, start here.
+            or see the <TextLink href="/industries">industries we work with</TextLink>. New to us? Start with our{" "}
+            <TextLink href="/">flyer distribution across Melbourne</TextLink>, or see how{" "}
+            <TextLink href="/services/letterbox-distribution">letterbox drops</TextLink> work.
           </p>
         </Callout>
       </div>

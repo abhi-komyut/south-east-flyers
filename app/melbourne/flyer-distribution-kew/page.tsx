@@ -20,7 +20,7 @@ const PAGE_PATH = "/melbourne/flyer-distribution-kew";
 // About 10,600 homes (household count used only for the full-coverage cost estimate).
 
 export const metadata: Metadata = buildMeta({
-    title: "Flyer Distribution Kew VIC 3101 | South East Flyers",
+    title: "Flyer Distribution Kew 3101 | 10,600 Homes",
     description: "Flyer distribution in Kew 3101, around Kew Junction and the school streets. GPS-tracked letterbox drops checked block by block. Get a free quote.",
     path: PAGE_PATH,
     absoluteTitle: true,

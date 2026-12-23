@@ -21,7 +21,7 @@ const PAGE_PATH = "/melbourne/flyer-distribution-sandringham";
 // full-coverage cost estimate).
 
 export const metadata: Metadata = buildMeta({
-    title: "Flyer Distribution Sandringham VIC 3191 | South East Flyers",
+    title: "Flyer Distribution Sandringham 3191 | 4,900 Homes",
     description: "Flyer distribution in Sandringham 3191, around the village and the beach. Cover the whole compact suburb in one GPS-tracked run. Get a free quote.",
     path: PAGE_PATH,
     absoluteTitle: true,

@@ -22,7 +22,7 @@ const PAGE_PATH = "/melbourne/flyer-distribution-camberwell";
 // About 9,000 homes (household count used only for the full-coverage cost estimate).
 
 export const metadata: Metadata = buildMeta({
-    title: "Flyer Distribution Camberwell VIC 3124 | South East Flyers",
+    title: "Flyer Distribution Camberwell 3124 | 9,000 Homes",
     description: "Flyer distribution in Camberwell 3124, from Camberwell Junction to the surrounding streets. Exclusive, GPS-tracked, never bundled, from 1,000 flyers.",
     path: PAGE_PATH,
     absoluteTitle: true,

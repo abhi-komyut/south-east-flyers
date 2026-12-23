@@ -22,7 +22,7 @@ const PAGE_PATH = "/melbourne/flyer-distribution-bentleigh";
 // About 7,500 homes (household count used only for the full-coverage cost estimate).
 
 export const metadata: Metadata = buildMeta({
-    title: "Flyer Distribution Bentleigh VIC 3204 | South East Flyers",
+    title: "Flyer Distribution Bentleigh 3204 | 7,500 Homes",
     description: "Flyer distribution in Bentleigh 3204, around Centre Road and the family streets. GPS-tracked letterbox drops straight to the door. Get a free quote.",
     path: PAGE_PATH,
     absoluteTitle: true,

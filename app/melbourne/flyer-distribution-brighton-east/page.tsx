@@ -21,7 +21,7 @@ const PAGE_PATH = "/melbourne/flyer-distribution-brighton-east";
 // describe how much of the suburb a drop covers).
 
 export const metadata: Metadata = buildMeta({
-    title: "Flyer Distribution Brighton East 3187 | South East Flyers",
+    title: "Flyer Distribution Brighton East 3187 | 6,400 Homes",
     description: "Flyer distribution in Brighton East 3187, around Hawthorn Road and Dendy Park. GPS-tracked letterbox drops straight to the door. Get a free quote.",
     path: PAGE_PATH,
     absoluteTitle: true,

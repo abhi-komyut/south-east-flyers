@@ -22,7 +22,7 @@ const PAGE_PATH = "/melbourne/flyer-distribution-caulfield";
 // Caulfield South are separate suburbs we also cover).
 
 export const metadata: Metadata = buildMeta({
-    title: "Flyer Distribution Caulfield VIC 3162 | South East Flyers",
+    title: "Flyer Distribution Caulfield 3162 | 2,400 Homes",
     description: "Flyer distribution in Caulfield 3162, around Glen Huntly Road and the racecourse. Cover the whole suburb in one GPS-tracked run. Get a free quote.",
     path: PAGE_PATH,
     absoluteTitle: true,

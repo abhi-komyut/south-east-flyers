@@ -20,7 +20,7 @@ const PAGE_PATH = "/melbourne/flyer-distribution-hawthorn";
 // About 11,900 homes (household count used only for the full-coverage cost estimate).
 
 export const metadata: Metadata = buildMeta({
-    title: "Flyer Distribution Hawthorn VIC 3122 | South East Flyers",
+    title: "Flyer Distribution Hawthorn 3122 | 11,900 Homes",
     description: "Flyer distribution in Hawthorn 3122, around Glenferrie Road and Swinburne. GPS-tracked letterbox drops checked block by block. Get a free quote.",
     path: PAGE_PATH,
     absoluteTitle: true,

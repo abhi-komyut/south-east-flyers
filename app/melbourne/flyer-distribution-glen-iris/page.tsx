@@ -21,7 +21,7 @@ const PAGE_PATH = "/melbourne/flyer-distribution-glen-iris";
 // describe how much of the suburb a drop covers).
 
 export const metadata: Metadata = buildMeta({
-    title: "Flyer Distribution Glen Iris VIC 3146 | South East Flyers",
+    title: "Flyer Distribution Glen Iris 3146 | 11,300 Homes",
     description: "Flyer distribution in Glen Iris 3146, from High Street to Burke Road. GPS-tracked letterbox drops checked block by block. Get a fast free quote.",
     path: PAGE_PATH,
     absoluteTitle: true,

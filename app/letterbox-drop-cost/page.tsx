@@ -194,11 +194,11 @@ export default function LetterboxDropCost() {
         <Callout title="What your quote covers">
           <p className="m-0">
             Every drop is exclusive, with no other advertisers&rsquo; flyers in the run. See how{" "}
-            <TextLink href="/services/letterbox-distribution">letterbox drops Melbourne</TextLink> work, send your
+            <TextLink href="/services/letterbox-distribution">letterbox drops</TextLink> work, send your
             quantity and suburbs for a price, see where we deliver on the{" "}
             <TextLink href="/melbourne/flyer-distribution-melbourne">Melbourne service area</TextLink>, or start with a
-            single suburb like <TextLink href="/melbourne/flyer-distribution-brighton">Brighton</TextLink>. For{" "}
-            <TextLink href="/">flyer distribution Melbourne</TextLink>, start on the homepage.
+            single suburb like <TextLink href="/melbourne/flyer-distribution-brighton">Brighton</TextLink>. New to us? Start with our{" "}
+            <TextLink href="/">flyer distribution across Melbourne</TextLink>.
           </p>
         </Callout>
       </div>
