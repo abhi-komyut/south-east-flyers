@@ -17,7 +17,7 @@ export const posts: BlogPost[] = [
     title: "Why Letterbox Drops Still Work in 2026",
     slug: "why-letterbox-drops-still-work-in-2026",
     excerpt:
-      "In a world dominated by digital marketing, letterbox drops continue to deliver impressive results. Discover why letterbox advertising remains one of the most effective ways to reach local customers.",
+      "Why letterbox drops still reach local customers in 2026: suburb-level targeting, a flyer that stays on the kitchen bench, and no ad blockers.",
     date: "2026-05-20",
     image: "/blog/letterbox-drops.jpg",
     content: `
@@ -25,13 +25,13 @@ export const posts: BlogPost[] = [
 
 <h2>The Tangible Advantage of Letterbox Marketing</h2>
 
-<p>Unlike digital ads that disappear with a scroll, letterbox marketing puts a physical piece of communication directly into the hands of potential customers. Research consistently shows that printed materials are remembered more easily than digital content. A flyer on the kitchen bench stays visible for days, acting as a constant reminder of your brand.</p>
+<p>Unlike digital ads that disappear with a scroll, letterbox marketing puts a physical piece of communication directly into the hands of potential customers. A flyer on the kitchen bench stays visible for days, acting as a constant reminder of your brand.</p>
 
 <p>Letterbox advertising works because it's personal. When a homeowner opens their letterbox, they engage with every piece of mail. There's no ad-blocker for the letterbox. This means your message has a guaranteed opportunity to be seen — something digital channels struggle to promise.</p>
 
 <h2>Hyper-Local Targeting Without the Tech</h2>
 
-<p>One of the greatest strengths of letterbox drops is the ability to target specific suburbs and postcodes. Whether you're a local café in Caulfield or a trades business servicing Dandenong, flyer distribution lets you focus your spend exactly where your customers live.</p>
+<p>One of the greatest strengths of letterbox drops is the ability to target specific suburbs and postcodes. Whether you're a local café in Caulfield or a trades business servicing Noble Park, flyer distribution lets you focus your spend exactly where your customers live.</p>
 
 <p>This hyper-local approach means zero wasted impressions. Every flyer goes to a real household in your service area — no bots, no click fraud, and no wasted ad spend on audiences hundreds of kilometres away.</p>
 

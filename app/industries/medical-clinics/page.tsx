@@ -60,7 +60,7 @@ const serviceLd = {
   audience: { "@type": "BusinessAudience", name: "GP clinics and medical centres" },
   url: `${SITE_URL}${PAGE_PATH}`,
   provider: { "@id": `${SITE_URL}/#organization` },
-  areaServed: { "@type": "City", name: "Melbourne", addressCountry: "AU" },
+  areaServed: { "@type": "City", name: "Melbourne", containedInPlace: { "@type": "State", name: "Victoria" } },
 };
 
 export default function MedicalClinics() {

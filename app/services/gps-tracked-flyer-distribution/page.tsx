@@ -82,7 +82,7 @@ const serviceLd = {
     "GPS-tracked flyer distribution across Melbourne's south-east and eastern suburbs. Distribution runs are tracked via the Strava app, with a report of the routes and streets covered.",
   url: `${SITE_URL}${PAGE_PATH}`,
   provider: { "@id": `${SITE_URL}/#organization` },
-  areaServed: [{ "@type": "City", name: "Melbourne", addressCountry: "AU" }],
+  areaServed: [{ "@type": "City", name: "Melbourne", containedInPlace: { "@type": "State", name: "Victoria" } }],
 };
 
 export default function GpsTrackedFlyerDistribution() {
@@ -116,9 +116,8 @@ export default function GpsTrackedFlyerDistribution() {
             is why agents use it in their vendor reports.
           </p>
           <p>
-            If you arrived from an{" "}
-            <TextLink href="/blog/gps-tracking-flyer-distribution-melbourne">article about GPS tracking</TextLink>, this
-            is the service page to book from. The blog post explains the idea; this page is where the work is done.
+            To see what each report includes, read{" "}
+            <TextLink href="/blog/gps-tracking-flyer-distribution-melbourne">what a GPS flyer-drop report shows</TextLink>.
           </p>
         </Section>
       </SectionGroup>

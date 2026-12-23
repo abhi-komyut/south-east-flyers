@@ -19,7 +19,7 @@ const PAGE_PATH = "/industries/healthcare";
 
 export const metadata: Metadata = buildMeta({
     title: "Flyer Distribution for Healthcare",
-    description: "Flyer and letterbox distribution for healthcare businesses across Melbourne's south-east and eastern suburbs. Build local awareness for new practices, clinics and services. GPS-tracked. Get a free quote.",
+    description: "Letterbox flyers for new and established healthcare practices across Melbourne's south-east and east. Exclusive, GPS-tracked delivery, from 1,000 flyers.",
     path: PAGE_PATH,
 });
 
@@ -74,7 +74,7 @@ const serviceLd = {
     "Flyer and letterbox distribution for healthcare businesses across Melbourne's south-east and eastern suburbs. Local-area awareness for practices, clinics and services, GPS-tracked.",
   url: `${SITE_URL}${PAGE_PATH}`,
   provider: { "@id": `${SITE_URL}/#organization` },
-  areaServed: [{ "@type": "City", name: "Melbourne", addressCountry: "AU" }],
+  areaServed: [{ "@type": "City", name: "Melbourne", containedInPlace: { "@type": "State", name: "Victoria" } }],
 };
 
 export default function Healthcare() {

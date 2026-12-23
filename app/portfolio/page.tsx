@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import PortfolioContent from "./PortfolioContent";
-import { buildMeta } from "../components/landing";
+import { buildMeta, JsonLd } from "../components/landing";
 
 export const metadata: Metadata = buildMeta({
   title: "Our Clients",
@@ -10,5 +10,10 @@ export const metadata: Metadata = buildMeta({
 });
 
 export default function Portfolio() {
-  return <PortfolioContent />;
+  return (
+    <>
+      <JsonLd data={{ "@context": "https://schema.org", ...{ "@type": "BreadcrumbList", itemListElement: [{ "@type": "ListItem", position: 1, name: "Home", item: "https://www.southeastflyers.com.au/" }, { "@type": "ListItem", position: 2, name: "Our clients", item: "https://www.southeastflyers.com.au/portfolio" }] } }} />
+      <PortfolioContent />
+    </>
+  );
 }

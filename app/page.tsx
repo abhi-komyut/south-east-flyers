@@ -11,8 +11,7 @@ import RouteMap from "./components/RouteMap";
 import SuburbFinder from "./components/SuburbFinder";
 
 export const metadata: Metadata = buildMeta({
-  title:
-    "Local Flyer Distribution | South East Flyers, Letterbox Distribution Melbourne",
+  title: "Flyer Distribution Melbourne | South East Flyers",
   description:
     "Local flyer distribution in Melbourne's south-east and east. Exclusive, GPS-tracked letterbox drops, never bundled. From $180 per 1,000 flyers. Free quote.",
   path: "/",
@@ -45,7 +44,7 @@ const jsonLd = {
   areaServed: {
     "@type": "Place",
     name: "South-east and eastern Melbourne",
-    containedInPlace: { "@type": "City", name: "Melbourne", addressCountry: "AU" },
+    containedInPlace: { "@type": "City", name: "Melbourne", containedInPlace: { "@type": "State", name: "Victoria" } },
   },
   serviceType: [
     "Flyer Distribution",

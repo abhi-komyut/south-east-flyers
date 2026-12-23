@@ -19,7 +19,7 @@ const PAGE_PATH = "/industries/electricians";
 
 export const metadata: Metadata = buildMeta({
     title: "Electrician Flyers Melbourne | South East Flyers",
-    description: "Electrician flyers for switchboard, safety switch, solar and EV charger work, delivered on their own across Melbourne's south-east. Exclusive delivery, from 1,000 flyers.",
+    description: "Electrician flyers for switchboard, safety switch, solar and EV charger work, delivered on their own across Melbourne's south-east. From 1,000 flyers.",
     path: PAGE_PATH,
     absoluteTitle: true,
 });
@@ -60,7 +60,7 @@ const serviceLd = {
   audience: { "@type": "BusinessAudience", name: "Electrical contractors" },
   url: `${SITE_URL}${PAGE_PATH}`,
   provider: { "@id": `${SITE_URL}/#organization` },
-  areaServed: { "@type": "City", name: "Melbourne", addressCountry: "AU" },
+  areaServed: { "@type": "City", name: "Melbourne", containedInPlace: { "@type": "State", name: "Victoria" } },
 };
 
 export default function Electricians() {

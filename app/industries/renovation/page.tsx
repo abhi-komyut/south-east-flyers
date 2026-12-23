@@ -19,7 +19,7 @@ const PAGE_PATH = "/industries/renovation";
 
 export const metadata: Metadata = buildMeta({
     title: "Renovation Flyers Melbourne | South East Flyers",
-    description: "Renovation flyers for kitchen, bathroom and whole-home renovators, delivered on their own to older homes in Melbourne's south-east. Exclusive delivery, from 1,000 flyers.",
+    description: "Renovation flyers for kitchen, bathroom and whole-home renovators, delivered on their own to older homes in Melbourne's south-east. From 1,000 flyers.",
     path: PAGE_PATH,
     absoluteTitle: true,
 });
@@ -60,7 +60,7 @@ const serviceLd = {
   audience: { "@type": "BusinessAudience", name: "Renovation businesses" },
   url: `${SITE_URL}${PAGE_PATH}`,
   provider: { "@id": `${SITE_URL}/#organization` },
-  areaServed: { "@type": "City", name: "Melbourne", addressCountry: "AU" },
+  areaServed: { "@type": "City", name: "Melbourne", containedInPlace: { "@type": "State", name: "Victoria" } },
 };
 
 export default function Renovation() {

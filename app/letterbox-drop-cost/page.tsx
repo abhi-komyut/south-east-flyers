@@ -61,7 +61,7 @@ const serviceLd = {
   serviceType: "Flyer distribution",
   url: `${SITE_URL}${PAGE_PATH}`,
   provider: { "@id": `${SITE_URL}/#organization` },
-  areaServed: { "@type": "City", name: "Melbourne", addressCountry: "AU" },
+  areaServed: { "@type": "City", name: "Melbourne", containedInPlace: { "@type": "State", name: "Victoria" } },
 };
 
 export default function LetterboxDropCost() {
@@ -137,7 +137,7 @@ export default function LetterboxDropCost() {
           </div>
           <p className="m-0 pt-6 border-t border-white/30 text-[17px] leading-relaxed text-body max-w-[820px]">
             Printing is not included. We distribute but don&rsquo;t print, so you can use any print shop and have the
-            flyers sent to us. A leaflet distribution price quote always separates the two, so you know exactly
+            flyers sent to us. Your quote covers delivery only, so you know exactly
             what you are paying us for.
           </p>
         </Reveal>

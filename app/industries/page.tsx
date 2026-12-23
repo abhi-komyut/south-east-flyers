@@ -104,7 +104,7 @@ const serviceLd = {
   serviceType: "Flyer distribution",
   url: `${SITE_URL}${PAGE_PATH}`,
   provider: { "@id": `${SITE_URL}/#organization` },
-  areaServed: { "@type": "City", name: "Melbourne", addressCountry: "AU" },
+  areaServed: { "@type": "City", name: "Melbourne", containedInPlace: { "@type": "State", name: "Victoria" } },
 };
 
 function IndustryGrid({ items }: { items: { title: string; href: string; body: string; icon: keyof typeof ICONS }[] }) {

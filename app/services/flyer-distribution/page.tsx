@@ -83,7 +83,7 @@ const serviceLd = {
     "Professional residential flyer and leaflet distribution across Melbourne's south-east and eastern suburbs. GPS-tracked, no junk mail compliant, delivered individually with campaign reporting.",
   url: `${SITE_URL}${PAGE_PATH}`,
   provider: { "@id": `${SITE_URL}/#organization` },
-  areaServed: [{ "@type": "City", name: "Melbourne", addressCountry: "AU" }],
+  areaServed: [{ "@type": "City", name: "Melbourne", containedInPlace: { "@type": "State", name: "Victoria" } }],
 };
 
 export default function FlyerDistribution() {

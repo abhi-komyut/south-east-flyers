@@ -77,7 +77,7 @@ const serviceLd = {
     "Targeted flyer distribution across Melbourne's south-east and eastern suburbs. Define your distribution area by suburb, postcode or defined streets, with GPS tracking and campaign reporting.",
   url: `${SITE_URL}${PAGE_PATH}`,
   provider: { "@id": `${SITE_URL}/#organization` },
-  areaServed: [{ "@type": "City", name: "Melbourne", addressCountry: "AU" }],
+  areaServed: [{ "@type": "City", name: "Melbourne", containedInPlace: { "@type": "State", name: "Victoria" } }],
 };
 
 export default function TargetedFlyerDistribution() {

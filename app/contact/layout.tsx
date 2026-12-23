@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { buildMeta } from "../components/landing";
+import { buildMeta, JsonLd } from "../components/landing";
 
 export const metadata: Metadata = buildMeta({
   title: "Contact Us | Get a Letterbox Quote | South East Flyers",
@@ -10,5 +10,18 @@ export const metadata: Metadata = buildMeta({
 });
 
 export default function ContactLayout({ children }: { children: React.ReactNode }) {
-  return children;
+  return (
+    <>
+      <JsonLd
+        data={{
+          "@context": "https://schema.org",
+          "@graph": [
+            { "@type": "ContactPage", "@id": "https://www.southeastflyers.com.au/contact#webpage", url: "https://www.southeastflyers.com.au/contact", name: "Contact South East Flyers", isPartOf: { "@id": "https://www.southeastflyers.com.au/#website" }, about: { "@id": "https://www.southeastflyers.com.au/#organization" }, inLanguage: "en-AU" },
+            { "@type": "BreadcrumbList", itemListElement: [{ "@type": "ListItem", position: 1, name: "Home", item: "https://www.southeastflyers.com.au/" }, { "@type": "ListItem", position: 2, name: "Contact", item: "https://www.southeastflyers.com.au/contact" }] },
+          ],
+        }}
+      />
+      {children}
+    </>
+  );
 }

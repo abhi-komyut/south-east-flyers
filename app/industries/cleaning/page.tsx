@@ -19,7 +19,7 @@ const PAGE_PATH = "/industries/cleaning";
 
 export const metadata: Metadata = buildMeta({
     title: "House Cleaning Flyers Melbourne | South East Flyers",
-    description: "House cleaning flyers delivered on their own to the streets on your cleaning routes in Melbourne's south-east. GPS-tracked, exclusive delivery, from 1,000 flyers.",
+    description: "House cleaning flyers delivered on their own to the streets on your cleaning routes in Melbourne's south-east. GPS-tracked, from 1,000 flyers.",
     path: PAGE_PATH,
     absoluteTitle: true,
 });
@@ -60,7 +60,7 @@ const serviceLd = {
   audience: { "@type": "BusinessAudience", name: "House cleaning and bathroom cleaning businesses" },
   url: `${SITE_URL}${PAGE_PATH}`,
   provider: { "@id": `${SITE_URL}/#organization` },
-  areaServed: { "@type": "City", name: "Melbourne", addressCountry: "AU" },
+  areaServed: { "@type": "City", name: "Melbourne", containedInPlace: { "@type": "State", name: "Victoria" } },
 };
 
 export default function Cleaning() {

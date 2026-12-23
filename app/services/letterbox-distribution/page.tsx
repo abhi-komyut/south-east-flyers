@@ -93,7 +93,7 @@ const serviceLd = {
     "Letterbox distribution and letterbox drops across Melbourne's south-east and eastern suburbs. Suburb-level targeting, no junk mail compliant, GPS-tracked with campaign reporting.",
   url: `${SITE_URL}${PAGE_PATH}`,
   provider: { "@id": `${SITE_URL}/#organization` },
-  areaServed: [{ "@type": "City", name: "Melbourne", addressCountry: "AU" }],
+  areaServed: [{ "@type": "City", name: "Melbourne", containedInPlace: { "@type": "State", name: "Victoria" } }],
 };
 
 export default function LetterboxDistribution() {
