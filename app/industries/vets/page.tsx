@@ -163,7 +163,8 @@ export default function Vets() {
             <TextLink href="/melbourne/flyer-distribution-sandringham">Sandringham</TextLink> and{" "}
             <TextLink href="/melbourne/flyer-distribution-bentleigh">Bentleigh</TextLink> hold the most dogs. Get a price
             on the <TextLink href="/letterbox-drop-cost">letterbox drop cost</TextLink> page, or see{" "}
-            <TextLink href="/industries/pet-groomers">dog groomers</TextLink> for another pet business.
+            <TextLink href="/industries/pet-groomers">dog groomers</TextLink> for another pet business and{" "}
+            <TextLink href="/industries/healthcare">healthcare</TextLink> for dental and GP clinics.
           </p>
         </Callout>
       </div>

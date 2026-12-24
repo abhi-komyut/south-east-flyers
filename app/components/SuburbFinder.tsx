@@ -60,7 +60,7 @@ export default function SuburbFinder({ title, intro, titleId = "suburbs-title" }
                 />
               );
               return s.page ? (
-                <Link key={s.name} href={pagePath(s.name)} tabIndex={-1}>{shape}</Link>
+                <Link key={s.name} href={pagePath(s.name)} tabIndex={-1} aria-label={`Flyer distribution ${s.name}`}>{shape}</Link>
               ) : (
                 <g key={s.name}>{shape}</g>
               );

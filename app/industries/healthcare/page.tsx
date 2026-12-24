@@ -135,11 +135,12 @@ export default function Healthcare() {
       </div>
 
       <SectionGroup lead={false}>
-        <Section title="Clinics we deliver for">
+        <Section title="Dental, GP and vet clinics">
           <p>
             We run drops for <TextLink href="/industries/dentists">dental clinics</TextLink>,{" "}
             <TextLink href="/industries/medical-clinics">GP and medical centres</TextLink> and{" "}
-            <TextLink href="/industries/vets">vet clinics</TextLink>. Each reaches the households closest to the practice.
+            <TextLink href="/industries/vets">vet clinics</TextLink>. Each has its own page on how that kind of practice
+            plans a drop to the households closest to it.
           </p>
           <p>
             Family suburbs like <TextLink href="/melbourne/flyer-distribution-bentleigh">Bentleigh</TextLink>,{" "}
